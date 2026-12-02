@@ -1,0 +1,1351 @@
+path,original_path,md5,class,split,near_dup_group
+dfu/test/ulcer/ulcer_0000.jpg,Patches/Abnormal(Ulcer)/1.jpg,31a84c8b66e9c841205938ebbe45d08f,ulcer,test,0
+dfu/val/ulcer/ulcer_0001.jpg,Patches/Abnormal(Ulcer)/10.jpg,b7517a04e2d127ae3debc5d563dde6bf,ulcer,val,1
+dfu/train/ulcer/ulcer_0002.jpg,Patches/Abnormal(Ulcer)/100.jpg,7dbf26adfdf686cbb1918e468930ca72,ulcer,train,2
+dfu/val/ulcer/ulcer_0003.jpg,Patches/Abnormal(Ulcer)/101.jpg,d563b197d14f7265eec188620f5e01da,ulcer,val,3
+dfu/train/ulcer/ulcer_0004.jpg,Patches/Abnormal(Ulcer)/102.jpg,cfea383ad1dd363826d640db6aa6e0a6,ulcer,train,4
+dfu/test/ulcer/ulcer_0005.jpg,Patches/Abnormal(Ulcer)/103.jpg,768c2f291ab3949edf381583eb6eea3e,ulcer,test,5
+dfu/train/ulcer/ulcer_0006.jpg,Patches/Abnormal(Ulcer)/104.jpg,f1dfc1c1bb2d9b3d54cdb7c693e8cfb0,ulcer,train,6
+dfu/train/ulcer/ulcer_0007.jpg,Patches/Abnormal(Ulcer)/105.jpg,32f33fd6db29352103750ab2abe17785,ulcer,train,7
+dfu/train/ulcer/ulcer_0008.jpg,Patches/Abnormal(Ulcer)/106.jpg,25f93ee036f27032f5bdd1a2e80c287a,ulcer,train,8
+dfu/test/ulcer/ulcer_0009.jpg,Patches/Abnormal(Ulcer)/107.jpg,8fc40bc684a11ec50d48cb46acdbdce5,ulcer,test,9
+dfu/train/ulcer/ulcer_0010.jpg,Patches/Abnormal(Ulcer)/108.jpg,c0ac1949f2c2b1457ea8f2216b23a37a,ulcer,train,10
+dfu/train/ulcer/ulcer_0011.jpg,Patches/Abnormal(Ulcer)/109.jpg,960478c09e149c5ebd2e3dda17464116,ulcer,train,11
+dfu/train/ulcer/ulcer_0012.jpg,Patches/Abnormal(Ulcer)/11.jpg,d4e76efd0299a59bcbd8eae6aaf14585,ulcer,train,12
+dfu/test/ulcer/ulcer_0013.jpg,Patches/Abnormal(Ulcer)/110.jpg,0e8e769f68d8a429a3eff5b00b414120,ulcer,test,13
+dfu/train/ulcer/ulcer_0014.jpg,Patches/Abnormal(Ulcer)/111.jpg,2f487ec881070c097fae5c0c27506ecb,ulcer,train,14
+dfu/test/ulcer/ulcer_0015.jpg,Patches/Abnormal(Ulcer)/112.jpg,aca78eded84823233258d588ca28fe3e,ulcer,test,15
+dfu/train/ulcer/ulcer_0016.jpg,Patches/Abnormal(Ulcer)/113.jpg,62e7acc872536b309da450ba613a506a,ulcer,train,16
+dfu/train/ulcer/ulcer_0017.jpg,Patches/Abnormal(Ulcer)/114.jpg,c8830cc842da642d0ae763b8b3bae14e,ulcer,train,17
+dfu/train/ulcer/ulcer_0018.jpg,Patches/Abnormal(Ulcer)/115.jpg,9b440b6066e89c923432e9eb95b70b10,ulcer,train,18
+dfu/train/ulcer/ulcer_0019.jpg,Patches/Abnormal(Ulcer)/116.jpg,d722343c1e9584ab02b55bf41c660062,ulcer,train,19
+dfu/train/ulcer/ulcer_0020.jpg,Patches/Abnormal(Ulcer)/117.jpg,80983590dcaf183024628293d3a62f6c,ulcer,train,20
+dfu/train/ulcer/ulcer_0021.jpg,Patches/Abnormal(Ulcer)/118.jpg,7647ebcad185a40a6a236aede3f27d32,ulcer,train,21
+dfu/test/ulcer/ulcer_0022.jpg,Patches/Abnormal(Ulcer)/119.jpg,8447438d8f5746599da5e703a4339ca9,ulcer,test,22
+dfu/val/ulcer/ulcer_0023.jpg,Patches/Abnormal(Ulcer)/12.jpg,0efd84fae92247cdeb3521741959fabf,ulcer,val,23
+dfu/train/ulcer/ulcer_0024.jpg,Patches/Abnormal(Ulcer)/120.jpg,a7f4725df52f9c0be2833b014cd95019,ulcer,train,24
+dfu/train/ulcer/ulcer_0025.jpg,Patches/Abnormal(Ulcer)/121.jpg,6083e82a4114d4425ebfd90111c6c1cd,ulcer,train,25
+dfu/train/ulcer/ulcer_0026.jpg,Patches/Abnormal(Ulcer)/122.jpg,324ba14dc8676e7b781cfdbaa4c9f49e,ulcer,train,26
+dfu/train/ulcer/ulcer_0027.jpg,Patches/Abnormal(Ulcer)/123.jpg,7d57263c87252226113816e5b800cb28,ulcer,train,27
+dfu/train/ulcer/ulcer_0028.jpg,Patches/Abnormal(Ulcer)/124.jpg,4d365008ecb9fa9925d4908f5914685c,ulcer,train,28
+dfu/train/ulcer/ulcer_0029.jpg,Patches/Abnormal(Ulcer)/125.jpg,e6669882de4771b84c534f3b22eebbf7,ulcer,train,29
+dfu/train/ulcer/ulcer_0030.jpg,Patches/Abnormal(Ulcer)/126.jpg,20ca5891d2e374d2cc67bcb1d75d5d4b,ulcer,train,30
+dfu/train/ulcer/ulcer_0031.jpg,Patches/Abnormal(Ulcer)/127.jpg,fcf594d595ea0c0e95b4e48eaa94e54b,ulcer,train,31
+dfu/val/ulcer/ulcer_0032.jpg,Patches/Abnormal(Ulcer)/128.jpg,c88027fbcde6a71d79c7f7537febf5ba,ulcer,val,32
+dfu/train/ulcer/ulcer_0033.jpg,Patches/Abnormal(Ulcer)/129.jpg,420ac7118131801a6b4266458272305b,ulcer,train,33
+dfu/train/ulcer/ulcer_0034.jpg,Patches/Abnormal(Ulcer)/13.jpg,ccbdf9cbe9864ea6ffa6339680c4981d,ulcer,train,34
+dfu/test/ulcer/ulcer_0035.jpg,Patches/Abnormal(Ulcer)/130.jpg,29948c6cf4b0f0a31ec7effe365b4c85,ulcer,test,35
+dfu/val/ulcer/ulcer_0036.jpg,Patches/Abnormal(Ulcer)/131.jpg,411ea64392f20f7d44797836dce8e023,ulcer,val,36
+dfu/train/ulcer/ulcer_0037.jpg,Patches/Abnormal(Ulcer)/132.jpg,1b80c80c09f7a1602f52ad30be2f55c8,ulcer,train,37
+dfu/train/ulcer/ulcer_0038.jpg,Patches/Abnormal(Ulcer)/133.jpg,9c16ab345fae4a25c6acf235022198ed,ulcer,train,38
+dfu/train/ulcer/ulcer_0039.jpg,Patches/Abnormal(Ulcer)/134.jpg,ef4c5fab8cd6993367daf42e59304aff,ulcer,train,39
+dfu/test/ulcer/ulcer_0040.jpg,Patches/Abnormal(Ulcer)/135.jpg,d034552bb80617eb9d84f7c6bf67914f,ulcer,test,40
+dfu/train/ulcer/ulcer_0041.jpg,Patches/Abnormal(Ulcer)/136.jpg,237f04c9aa237e1f7d9751545fa3c42a,ulcer,train,41
+dfu/train/ulcer/ulcer_0042.jpg,Patches/Abnormal(Ulcer)/137.jpg,805c4eafcc895995bf432fdd303ad4f0,ulcer,train,42
+dfu/train/ulcer/ulcer_0043.jpg,Patches/Abnormal(Ulcer)/138.jpg,5fb9a8e668ee1838ec918f07f4fe039b,ulcer,train,43
+dfu/train/ulcer/ulcer_0044.jpg,Patches/Abnormal(Ulcer)/139.jpg,84ed1cc86ddc32ccd40e5669cac1f438,ulcer,train,44
+dfu/train/ulcer/ulcer_0045.jpg,Patches/Abnormal(Ulcer)/14.jpg,fa7fdf6f77bcff4bd8831f8dc0efdd7e,ulcer,train,45
+dfu/val/ulcer/ulcer_0046.jpg,Patches/Abnormal(Ulcer)/140.jpg,ff749ea9688485dafa9bf941cf955e26,ulcer,val,46
+dfu/val/ulcer/ulcer_0047.jpg,Patches/Abnormal(Ulcer)/141.jpg,768ec9c61ff2c861c1f9d9bc71d48c05,ulcer,val,47
+dfu/train/ulcer/ulcer_0048.jpg,Patches/Abnormal(Ulcer)/142.jpg,94e169d538043457097f66e86088c34c,ulcer,train,48
+dfu/val/ulcer/ulcer_0049.jpg,Patches/Abnormal(Ulcer)/143.jpg,69fff2c317595f68c43d5699b5701597,ulcer,val,49
+dfu/train/ulcer/ulcer_0050.jpg,Patches/Abnormal(Ulcer)/144.jpg,6aa62152489208acf8b899f75c71fe74,ulcer,train,50
+dfu/val/ulcer/ulcer_0051.jpg,Patches/Abnormal(Ulcer)/145.jpg,d1460731cc7be0586c1feb1d95b7fc61,ulcer,val,51
+dfu/test/ulcer/ulcer_0052.jpg,Patches/Abnormal(Ulcer)/146.jpg,092b2e90129690163ca67cd854a6e329,ulcer,test,52
+dfu/train/ulcer/ulcer_0053.jpg,Patches/Abnormal(Ulcer)/147.jpg,0168c870df9351495edb044026b2824c,ulcer,train,53
+dfu/test/ulcer/ulcer_0054.jpg,Patches/Abnormal(Ulcer)/148.jpg,9590345915ec57146d17e5cd0eaf484f,ulcer,test,54
+dfu/train/ulcer/ulcer_0055.jpg,Patches/Abnormal(Ulcer)/149.jpg,50a738a269a7ca92ba98f39a0be7e0d6,ulcer,train,55
+dfu/train/ulcer/ulcer_0056.jpg,Patches/Abnormal(Ulcer)/15.jpg,ae2c4b74119a12dbb6c0f0b529d8295e,ulcer,train,299
+dfu/val/ulcer/ulcer_0057.jpg,Patches/Abnormal(Ulcer)/150.jpg,46571033502ed3c096a7b468d60ea76a,ulcer,val,57
+dfu/val/ulcer/ulcer_0058.jpg,Patches/Abnormal(Ulcer)/151.jpg,9abc06495e3b2d17e874786ab357fe56,ulcer,val,58
+dfu/train/ulcer/ulcer_0059.jpg,Patches/Abnormal(Ulcer)/152.jpg,2f5f9ed2e6a9db8311d88cbd34c21813,ulcer,train,59
+dfu/train/ulcer/ulcer_0060.jpg,Patches/Abnormal(Ulcer)/153.jpg,f890c7e5c487a450b446cdfe4df2496b,ulcer,train,60
+dfu/val/ulcer/ulcer_0061.jpg,Patches/Abnormal(Ulcer)/154.jpg,8b499171d6111e98526ffc8d588c5046,ulcer,val,61
+dfu/train/ulcer/ulcer_0062.jpg,Patches/Abnormal(Ulcer)/155.jpg,469cbe4d984d1ff5d42abfd104284726,ulcer,train,62
+dfu/val/ulcer/ulcer_0063.jpg,Patches/Abnormal(Ulcer)/156.jpg,b96ee62c7014b9164216cff78be98d17,ulcer,val,63
+dfu/test/ulcer/ulcer_0064.jpg,Patches/Abnormal(Ulcer)/157.jpg,58fa74f1dc10ae0c3efa1a0db357b345,ulcer,test,64
+dfu/val/ulcer/ulcer_0065.jpg,Patches/Abnormal(Ulcer)/158.jpg,eac45b8631b82510f41d8121cdbee473,ulcer,val,65
+dfu/train/ulcer/ulcer_0066.jpg,Patches/Abnormal(Ulcer)/159.jpg,5cd7b971024dd2a956f6a73fa639e582,ulcer,train,66
+dfu/train/ulcer/ulcer_0067.jpg,Patches/Abnormal(Ulcer)/16.jpg,68c4edd11992d235e73700cbd7865ce9,ulcer,train,67
+dfu/train/ulcer/ulcer_0068.jpg,Patches/Abnormal(Ulcer)/160.jpg,7de4c2f7dcc201c1981dc036c14f5537,ulcer,train,68
+dfu/train/ulcer/ulcer_0069.jpg,Patches/Abnormal(Ulcer)/161.jpg,bdd67ede159c00453ad56a9134b66892,ulcer,train,69
+dfu/val/ulcer/ulcer_0070.jpg,Patches/Abnormal(Ulcer)/162.jpg,c58037e54986c304e844cb6709e89535,ulcer,val,70
+dfu/val/ulcer/ulcer_0071.jpg,Patches/Abnormal(Ulcer)/163.jpg,b52ce7a4d67069e9a5d1975dc0d5edd8,ulcer,val,71
+dfu/train/ulcer/ulcer_0072.jpg,Patches/Abnormal(Ulcer)/164.jpg,cb775c6a7038d5a092dfe086a40074f9,ulcer,train,72
+dfu/test/ulcer/ulcer_0073.jpg,Patches/Abnormal(Ulcer)/165.jpg,ef3fca33e681fb94b54378c43e24fd09,ulcer,test,73
+dfu/train/ulcer/ulcer_0074.jpg,Patches/Abnormal(Ulcer)/166.jpg,c2e79d7e4ecb67c6a74b0908bd1a07ec,ulcer,train,74
+dfu/train/ulcer/ulcer_0075.jpg,Patches/Abnormal(Ulcer)/167.jpg,4513e16bb1081738839049c59373e1b2,ulcer,train,75
+dfu/train/ulcer/ulcer_0076.jpg,Patches/Abnormal(Ulcer)/168.jpg,108e17a618685af67d654d99375c96b0,ulcer,train,76
+dfu/train/ulcer/ulcer_0077.jpg,Patches/Abnormal(Ulcer)/169.jpg,763454a68bbc18869dcf56cbeca3040b,ulcer,train,77
+dfu/train/ulcer/ulcer_0078.jpg,Patches/Abnormal(Ulcer)/17.jpg,27d12362ae3959fa2865f1060562f806,ulcer,train,344
+dfu/test/ulcer/ulcer_0079.jpg,Patches/Abnormal(Ulcer)/170.jpg,ec4b87d3c53f81de8c23ed90b61943f9,ulcer,test,79
+dfu/train/ulcer/ulcer_0080.jpg,Patches/Abnormal(Ulcer)/171.jpg,2efc43d4e5b3b47333355de9cc54e218,ulcer,train,80
+dfu/val/ulcer/ulcer_0081.jpg,Patches/Abnormal(Ulcer)/172.jpg,cfccce62ec9a725fff001f75d16d3789,ulcer,val,81
+dfu/test/ulcer/ulcer_0082.jpg,Patches/Abnormal(Ulcer)/173.jpg,43a41b7849df78a10d86996e646f5fce,ulcer,test,82
+dfu/val/ulcer/ulcer_0083.jpg,Patches/Abnormal(Ulcer)/174.jpg,848986c85bd4ee3c87871549244c8888,ulcer,val,83
+dfu/test/ulcer/ulcer_0084.jpg,Patches/Abnormal(Ulcer)/175.jpg,fb7d4223ad28adfe1bf9c285edc06f95,ulcer,test,84
+dfu/train/ulcer/ulcer_0085.jpg,Patches/Abnormal(Ulcer)/176.jpg,2ce54e3f49c66889300e16e76af6a421,ulcer,train,85
+dfu/train/ulcer/ulcer_0086.jpg,Patches/Abnormal(Ulcer)/177.jpg,508accc0d57d45059170b7d023b82e5c,ulcer,train,86
+dfu/val/ulcer/ulcer_0087.jpg,Patches/Abnormal(Ulcer)/178.jpg,33c375e48ef5de4e85168b27a7497ea8,ulcer,val,87
+dfu/train/ulcer/ulcer_0088.jpg,Patches/Abnormal(Ulcer)/179.jpg,aca371e74738773cea6036b1392f87e4,ulcer,train,88
+dfu/train/ulcer/ulcer_0089.jpg,Patches/Abnormal(Ulcer)/18.jpg,1043bb96b6386fb682d05af6bc4e9df2,ulcer,train,89
+dfu/train/ulcer/ulcer_0090.jpg,Patches/Abnormal(Ulcer)/180.jpg,316b5350f1c1044623c029b163137dee,ulcer,train,90
+dfu/val/ulcer/ulcer_0091.jpg,Patches/Abnormal(Ulcer)/181.jpg,b0ee425d92eb03979dc9a13cc0e333cf,ulcer,val,91
+dfu/train/ulcer/ulcer_0092.jpg,Patches/Abnormal(Ulcer)/182.jpg,a984f8e4b87f57ed51a8f0ad3d5a8e17,ulcer,train,92
+dfu/train/ulcer/ulcer_0093.jpg,Patches/Abnormal(Ulcer)/183.jpg,a1439314e4af383b012e49f8164384b4,ulcer,train,93
+dfu/train/ulcer/ulcer_0094.jpg,Patches/Abnormal(Ulcer)/184.jpg,9c177a9d5a8556092189db0a565b88c9,ulcer,train,94
+dfu/train/ulcer/ulcer_0095.jpg,Patches/Abnormal(Ulcer)/185.jpg,aa945af45e0f252cccc2de3ff7a79440,ulcer,train,95
+dfu/train/ulcer/ulcer_0096.jpg,Patches/Abnormal(Ulcer)/186.jpg,9e29e66b7853139d4abb6a25242fe158,ulcer,train,96
+dfu/train/ulcer/ulcer_0097.jpg,Patches/Abnormal(Ulcer)/187.jpg,99d721f7e6910275bca1aff721713b6d,ulcer,train,97
+dfu/val/ulcer/ulcer_0098.jpg,Patches/Abnormal(Ulcer)/188.jpg,f5b107a892ac32cb18b9397f6edde3db,ulcer,val,98
+dfu/train/ulcer/ulcer_0099.jpg,Patches/Abnormal(Ulcer)/189.jpg,f1fa6da9ff18d4ad600c70e845f58b5e,ulcer,train,99
+dfu/train/ulcer/ulcer_0100.jpg,Patches/Abnormal(Ulcer)/19.jpg,fbe803a25573fabd1bf17203d208a9c6,ulcer,train,100
+dfu/train/ulcer/ulcer_0101.jpg,Patches/Abnormal(Ulcer)/190.jpg,6ac68bc7f1cf069bc9ef60628dbdd6b8,ulcer,train,101
+dfu/val/ulcer/ulcer_0102.jpg,Patches/Abnormal(Ulcer)/191.jpg,c85a62694c41e2341d340e9ea24c1cfc,ulcer,val,102
+dfu/train/ulcer/ulcer_0103.jpg,Patches/Abnormal(Ulcer)/192.jpg,f5f09210b405c526b6b82f00abb407b3,ulcer,train,103
+dfu/train/ulcer/ulcer_0104.jpg,Patches/Abnormal(Ulcer)/193.jpg,5018c8601f8d0440a34573325e6ddf40,ulcer,train,104
+dfu/train/ulcer/ulcer_0105.jpg,Patches/Abnormal(Ulcer)/194.jpg,a063c8c0d6f2a4ac637560acd9019c7b,ulcer,train,105
+dfu/train/ulcer/ulcer_0106.jpg,Patches/Abnormal(Ulcer)/195.jpg,d7e28629937eec3de6f26a3a13e06717,ulcer,train,106
+dfu/val/ulcer/ulcer_0107.jpg,Patches/Abnormal(Ulcer)/196.jpg,8a72f49c841e358dc8c02d364fda80f8,ulcer,val,107
+dfu/test/ulcer/ulcer_0108.jpg,Patches/Abnormal(Ulcer)/197.jpg,c9600ff76a1bb6106308406d72a5261d,ulcer,test,108
+dfu/train/ulcer/ulcer_0109.jpg,Patches/Abnormal(Ulcer)/198.jpg,57b50f792d9431c7bc9ac7218162b563,ulcer,train,109
+dfu/val/ulcer/ulcer_0110.jpg,Patches/Abnormal(Ulcer)/2.jpg,66156995788d2e03326c2e8284a8f14b,ulcer,val,110
+dfu/train/ulcer/ulcer_0111.jpg,Patches/Abnormal(Ulcer)/20.jpg,29f254d1924a3d437e116142827c42c1,ulcer,train,111
+dfu/train/ulcer/ulcer_0112.jpg,Patches/Abnormal(Ulcer)/200.jpg,1dd384c48bb879ea4825e97e5d08d9c4,ulcer,train,112
+dfu/train/ulcer/ulcer_0113.jpg,Patches/Abnormal(Ulcer)/201.jpg,57aafe2c1b2426d153274311020d0c7c,ulcer,train,113
+dfu/test/ulcer/ulcer_0114.jpg,Patches/Abnormal(Ulcer)/202.jpg,278bf38e19a22fd6cff04e95675cc626,ulcer,test,114
+dfu/test/ulcer/ulcer_0115.jpg,Patches/Abnormal(Ulcer)/203.jpg,390492ea4ac133525afcf17f46c418e9,ulcer,test,115
+dfu/test/ulcer/ulcer_0116.jpg,Patches/Abnormal(Ulcer)/204.jpg,6487c9e5ebedc90e0865577a176e0444,ulcer,test,116
+dfu/test/ulcer/ulcer_0117.jpg,Patches/Abnormal(Ulcer)/205.jpg,bd443fd0478061641ac5521775de4cb8,ulcer,test,117
+dfu/train/ulcer/ulcer_0118.jpg,Patches/Abnormal(Ulcer)/206.jpg,b312d448a0c2161764aa7d2fd9aaf144,ulcer,train,118
+dfu/test/ulcer/ulcer_0119.jpg,Patches/Abnormal(Ulcer)/207.jpg,0865d79477cf1cdec4288991dbdbdf41,ulcer,test,119
+dfu/train/ulcer/ulcer_0120.jpg,Patches/Abnormal(Ulcer)/208.jpg,a1ff97d2648a6f8ba2f6d9f797fdc052,ulcer,train,120
+dfu/train/ulcer/ulcer_0121.jpg,Patches/Abnormal(Ulcer)/209.jpg,6c265b95fbf1f10b37c9b111b370f49d,ulcer,train,121
+dfu/val/ulcer/ulcer_0122.jpg,Patches/Abnormal(Ulcer)/21.jpg,7eeaa0ff77dfd80397736e7679ab56fc,ulcer,val,122
+dfu/test/ulcer/ulcer_0123.jpg,Patches/Abnormal(Ulcer)/210.jpg,c34c0cbb37b532c4d9c527e108132105,ulcer,test,123
+dfu/train/ulcer/ulcer_0124.jpg,Patches/Abnormal(Ulcer)/211.jpg,3f462f121b9c04f245489bfc6a7e8e45,ulcer,train,124
+dfu/train/ulcer/ulcer_0125.jpg,Patches/Abnormal(Ulcer)/212.jpg,97a8125cd826bab09eb11cc0cda31491,ulcer,train,125
+dfu/test/ulcer/ulcer_0126.jpg,Patches/Abnormal(Ulcer)/213.jpg,112812ee79aab3ff72cc64059cb6392d,ulcer,test,126
+dfu/train/ulcer/ulcer_0127.jpg,Patches/Abnormal(Ulcer)/214.jpg,b92b0cc532c71bd075ed2bbd6b5abe50,ulcer,train,127
+dfu/val/ulcer/ulcer_0128.jpg,Patches/Abnormal(Ulcer)/215.jpg,2ebbb145ab580d33e482b599ac0a785b,ulcer,val,128
+dfu/train/ulcer/ulcer_0129.jpg,Patches/Abnormal(Ulcer)/216.jpg,c4497075327927af4b1a675953995cc7,ulcer,train,129
+dfu/train/ulcer/ulcer_0130.jpg,Patches/Abnormal(Ulcer)/217.jpg,c60d6e3459732311cd9d61c982d155f9,ulcer,train,130
+dfu/train/ulcer/ulcer_0131.jpg,Patches/Abnormal(Ulcer)/218.jpg,f2967d99e4cbc177bd0d291c387a917f,ulcer,train,131
+dfu/train/ulcer/ulcer_0132.jpg,Patches/Abnormal(Ulcer)/219.jpg,b21aaccfc52e3142fe147cf6ae45b74a,ulcer,train,132
+dfu/train/ulcer/ulcer_0133.jpg,Patches/Abnormal(Ulcer)/22.jpg,7dea66703d0e5a3302f012d0e89accf3,ulcer,train,133
+dfu/test/ulcer/ulcer_0134.jpg,Patches/Abnormal(Ulcer)/220.jpg,c10df61737cda553ebfc638f6e4f9526,ulcer,test,134
+dfu/train/ulcer/ulcer_0135.jpg,Patches/Abnormal(Ulcer)/221.jpg,8a05bcfd13ce70a0fd09baf96c5cdea9,ulcer,train,135
+dfu/test/ulcer/ulcer_0136.jpg,Patches/Abnormal(Ulcer)/222.jpg,ca7b2c735e5680308508c4f639f96e37,ulcer,test,136
+dfu/val/ulcer/ulcer_0137.jpg,Patches/Abnormal(Ulcer)/223.jpg,dd70905cc49c3b8b8d1dfc45a1dc9586,ulcer,val,137
+dfu/val/ulcer/ulcer_0138.jpg,Patches/Abnormal(Ulcer)/224.jpg,65068a660ca7bb294e8b0bc05455ed0a,ulcer,val,138
+dfu/train/ulcer/ulcer_0139.jpg,Patches/Abnormal(Ulcer)/225.jpg,b6127a468db8f95a2c7b06c2fc1d183d,ulcer,train,139
+dfu/val/ulcer/ulcer_0140.jpg,Patches/Abnormal(Ulcer)/226.jpg,75e06e2b6d2f2f5770744b320cd1e590,ulcer,val,140
+dfu/train/ulcer/ulcer_0141.jpg,Patches/Abnormal(Ulcer)/227.jpg,e8cf3d4921cee6e98b7f8c545e00b52e,ulcer,train,141
+dfu/train/ulcer/ulcer_0142.jpg,Patches/Abnormal(Ulcer)/229.jpg,9dc103be7cf87cde386dbb365e8210a0,ulcer,train,142
+dfu/train/ulcer/ulcer_0143.jpg,Patches/Abnormal(Ulcer)/23.jpg,f5e75e7bb81db7bc13f0bf79d9d1bd7e,ulcer,train,143
+dfu/train/ulcer/ulcer_0144.jpg,Patches/Abnormal(Ulcer)/230.jpg,59c2267b60ab5bf4fa3abcafebb15658,ulcer,train,144
+dfu/train/ulcer/ulcer_0145.jpg,Patches/Abnormal(Ulcer)/231.jpg,7d4ffa1577aa6b2756603bbf6cdba658,ulcer,train,145
+dfu/train/ulcer/ulcer_0146.jpg,Patches/Abnormal(Ulcer)/232.jpg,7e9c0e70b2b4a79b80ce69d0a8813f8f,ulcer,train,146
+dfu/train/ulcer/ulcer_0147.jpg,Patches/Abnormal(Ulcer)/233.jpg,7b6afa6ad6897015d550e0265f68994b,ulcer,train,147
+dfu/val/ulcer/ulcer_0148.jpg,Patches/Abnormal(Ulcer)/234.jpg,8285a965e57708e281b966af417e248d,ulcer,val,148
+dfu/train/ulcer/ulcer_0149.jpg,Patches/Abnormal(Ulcer)/235.jpg,9405ee285c1cf874ba4c040b73cc072b,ulcer,train,149
+dfu/train/ulcer/ulcer_0150.jpg,Patches/Abnormal(Ulcer)/236.jpg,3e45042bb25c588e189dd928778a46a4,ulcer,train,150
+dfu/train/ulcer/ulcer_0151.jpg,Patches/Abnormal(Ulcer)/237.jpg,557afa89deb159f84d7ad4e20eaf33ae,ulcer,train,151
+dfu/val/ulcer/ulcer_0152.jpg,Patches/Abnormal(Ulcer)/238.jpg,d2937ae33a34aa1d9c43030aca83ce55,ulcer,val,152
+dfu/train/ulcer/ulcer_0153.jpg,Patches/Abnormal(Ulcer)/239.jpg,be22a46f0134f2cba5b365db6bece542,ulcer,train,153
+dfu/train/ulcer/ulcer_0154.jpg,Patches/Abnormal(Ulcer)/24.jpg,2ba9e9f87d5ea026818f8b072530faf9,ulcer,train,154
+dfu/train/ulcer/ulcer_0155.jpg,Patches/Abnormal(Ulcer)/240.jpg,b8c730b9acd7a1555b221f8f206ac064,ulcer,train,155
+dfu/train/ulcer/ulcer_0156.jpg,Patches/Abnormal(Ulcer)/241.jpg,1020e6141139cf820ea9c8956bf629c7,ulcer,train,156
+dfu/test/ulcer/ulcer_0157.jpg,Patches/Abnormal(Ulcer)/242.jpg,da117efe1f29d42e7e1c6bd00eee385e,ulcer,test,157
+dfu/train/ulcer/ulcer_0158.jpg,Patches/Abnormal(Ulcer)/243.jpg,bd5af98499cd68e1fd0a801559a9d8d4,ulcer,train,158
+dfu/train/ulcer/ulcer_0159.jpg,Patches/Abnormal(Ulcer)/244.jpg,cb7ac7606e59fedb97a0d39fce69de0b,ulcer,train,159
+dfu/train/ulcer/ulcer_0160.jpg,Patches/Abnormal(Ulcer)/245.jpg,2ae682eb923564b604142f7d07b7c1d3,ulcer,train,160
+dfu/train/ulcer/ulcer_0161.jpg,Patches/Abnormal(Ulcer)/246.jpg,ed1f41a99270d72b16cee3fe0bdaea0a,ulcer,train,161
+dfu/train/ulcer/ulcer_0162.jpg,Patches/Abnormal(Ulcer)/247.jpg,6bd758835a65a01a210a173c4068b5c1,ulcer,train,162
+dfu/train/ulcer/ulcer_0163.jpg,Patches/Abnormal(Ulcer)/248.jpg,405a84906721cb4d447f23b67e26ed7e,ulcer,train,163
+dfu/train/ulcer/ulcer_0164.jpg,Patches/Abnormal(Ulcer)/249.jpg,9c7609592f752f5748fa03419ef85a24,ulcer,train,164
+dfu/val/ulcer/ulcer_0165.jpg,Patches/Abnormal(Ulcer)/25.jpg,350d9865c5ea3283a3fe1aba6936f4fc,ulcer,val,165
+dfu/val/ulcer/ulcer_0166.jpg,Patches/Abnormal(Ulcer)/250.jpg,d30ce9a4ef15c845595d1735d22d5530,ulcer,val,166
+dfu/train/ulcer/ulcer_0167.jpg,Patches/Abnormal(Ulcer)/251.jpg,1bb09c65900b65e8c781adc3d7a626ba,ulcer,train,167
+dfu/train/ulcer/ulcer_0168.jpg,Patches/Abnormal(Ulcer)/252.jpg,ce1bb0aeff06c6311405b2520d06c545,ulcer,train,168
+dfu/train/ulcer/ulcer_0169.jpg,Patches/Abnormal(Ulcer)/253.jpg,7c4d560c7fd0ca423a1a96594b5d65e5,ulcer,train,169
+dfu/train/ulcer/ulcer_0170.jpg,Patches/Abnormal(Ulcer)/254.jpg,dd67b6341873c64f9089fd5b299d9981,ulcer,train,170
+dfu/train/ulcer/ulcer_0171.jpg,Patches/Abnormal(Ulcer)/255.jpg,ffbb45e60feb0771b7177674bbedaab4,ulcer,train,171
+dfu/test/ulcer/ulcer_0172.jpg,Patches/Abnormal(Ulcer)/256.jpg,de0eb357040deabd03f3a1e01b4ca0b5,ulcer,test,172
+dfu/train/ulcer/ulcer_0173.jpg,Patches/Abnormal(Ulcer)/257.jpg,daebbf4e2543ce6545dd222468c908f4,ulcer,train,173
+dfu/val/ulcer/ulcer_0174.jpg,Patches/Abnormal(Ulcer)/258.jpg,a71320e6cf75cb916542a33045bd0775,ulcer,val,174
+dfu/train/ulcer/ulcer_0175.jpg,Patches/Abnormal(Ulcer)/259.jpg,4425f5510f429c75d1ac97806706d200,ulcer,train,175
+dfu/test/ulcer/ulcer_0176.jpg,Patches/Abnormal(Ulcer)/26.jpg,ca3857b4a2421a2d8f84fc8f3b41d9f0,ulcer,test,176
+dfu/train/ulcer/ulcer_0177.jpg,Patches/Abnormal(Ulcer)/260.jpg,76e717fe1f992aebc329e14efbbb5d93,ulcer,train,177
+dfu/train/ulcer/ulcer_0178.jpg,Patches/Abnormal(Ulcer)/261.jpg,7f20013ebbc8e2ab7ade2894fa3957a7,ulcer,train,178
+dfu/train/ulcer/ulcer_0179.jpg,Patches/Abnormal(Ulcer)/262.jpg,6c4120c2b8e1931a9d9596f0afc30831,ulcer,train,179
+dfu/train/ulcer/ulcer_0180.jpg,Patches/Abnormal(Ulcer)/263.jpg,90c28fa992a065a4ffa8a09abefa04aa,ulcer,train,180
+dfu/test/ulcer/ulcer_0181.jpg,Patches/Abnormal(Ulcer)/264.jpg,74a8d5896dd98fedb6bd9f1215ea8c3f,ulcer,test,181
+dfu/train/ulcer/ulcer_0182.jpg,Patches/Abnormal(Ulcer)/265.jpg,c032abeaebb6d1efd9baca6d74989afc,ulcer,train,182
+dfu/train/ulcer/ulcer_0183.jpg,Patches/Abnormal(Ulcer)/266.jpg,74eaed0918bebda464302d4025aafe81,ulcer,train,183
+dfu/train/ulcer/ulcer_0184.jpg,Patches/Abnormal(Ulcer)/267.jpg,849a3eaf14e22870b53c1db90896d5a2,ulcer,train,184
+dfu/train/ulcer/ulcer_0185.jpg,Patches/Abnormal(Ulcer)/268.jpg,f94a582a3a7a1f41862f9692ecd27b70,ulcer,train,185
+dfu/test/ulcer/ulcer_0186.jpg,Patches/Abnormal(Ulcer)/269.jpg,8f5ab1cc1ad31a7a8e21e3ef4dbf31f4,ulcer,test,186
+dfu/train/ulcer/ulcer_0187.jpg,Patches/Abnormal(Ulcer)/27.jpg,366553ec7f3f974e6cffc193eeb424b0,ulcer,train,187
+dfu/train/ulcer/ulcer_0188.jpg,Patches/Abnormal(Ulcer)/270.jpg,b59f25eda46027ecbe6522748450259d,ulcer,train,188
+dfu/train/ulcer/ulcer_0189.jpg,Patches/Abnormal(Ulcer)/271.jpg,0c80db43225f1f5049152c3a299d1101,ulcer,train,189
+dfu/train/ulcer/ulcer_0190.jpg,Patches/Abnormal(Ulcer)/272.jpg,2366f170c757effc88dfdb0f56ae8996,ulcer,train,350
+dfu/train/ulcer/ulcer_0191.jpg,Patches/Abnormal(Ulcer)/273.jpg,38596e93b9dfc035b67efb0211b3e531,ulcer,train,191
+dfu/train/ulcer/ulcer_0192.jpg,Patches/Abnormal(Ulcer)/274.jpg,7421a0a13f2e05d5a378cec56b72fafd,ulcer,train,192
+dfu/train/ulcer/ulcer_0193.jpg,Patches/Abnormal(Ulcer)/275.jpg,110ccf837c486e3f6bcbdedc9a5e611d,ulcer,train,193
+dfu/test/ulcer/ulcer_0194.jpg,Patches/Abnormal(Ulcer)/276.jpg,016aeaddbc34b3ffa94f646306168f72,ulcer,test,194
+dfu/test/ulcer/ulcer_0195.jpg,Patches/Abnormal(Ulcer)/277.jpg,3a55f3842da4b4a55c336599f4a13a56,ulcer,test,195
+dfu/train/ulcer/ulcer_0196.jpg,Patches/Abnormal(Ulcer)/278.jpg,1a618079363ef98fd7c82aa9accb436d,ulcer,train,196
+dfu/train/ulcer/ulcer_0197.jpg,Patches/Abnormal(Ulcer)/279.jpg,49e983462c56fa43f3aac6a281762855,ulcer,train,197
+dfu/train/ulcer/ulcer_0198.jpg,Patches/Abnormal(Ulcer)/28.jpg,e0dba91537eab8bc5e6e4c72abb06184,ulcer,train,198
+dfu/train/ulcer/ulcer_0199.jpg,Patches/Abnormal(Ulcer)/280.jpg,a0214beb6039b608963ee258e110064a,ulcer,train,199
+dfu/train/ulcer/ulcer_0200.jpg,Patches/Abnormal(Ulcer)/281.jpg,733116e6bb83389e898ea9346c23f0a8,ulcer,train,200
+dfu/train/ulcer/ulcer_0201.jpg,Patches/Abnormal(Ulcer)/282.jpg,43da2e59e4e5e82a9ab64ad2aee7ab3e,ulcer,train,201
+dfu/test/ulcer/ulcer_0202.jpg,Patches/Abnormal(Ulcer)/283.jpg,a36c03f42eb203cc480b3d1f1e31fecc,ulcer,test,202
+dfu/train/ulcer/ulcer_0203.jpg,Patches/Abnormal(Ulcer)/284.jpg,0371088f10ea8c5c93b9ab5ae552d49a,ulcer,train,203
+dfu/val/ulcer/ulcer_0204.jpg,Patches/Abnormal(Ulcer)/288.jpg,6bb64b10c52e5ea11861f1a979afa36d,ulcer,val,204
+dfu/test/ulcer/ulcer_0205.jpg,Patches/Abnormal(Ulcer)/29.jpg,78efe63d0bd1cd093b2f652eae36ec2c,ulcer,test,205
+dfu/train/ulcer/ulcer_0206.jpg,Patches/Abnormal(Ulcer)/290.jpg,0dc48736800cac26925845d71dff0ec7,ulcer,train,206
+dfu/train/ulcer/ulcer_0207.jpg,Patches/Abnormal(Ulcer)/291.jpg,93a3fb368047fc886d7e1f7422862ae5,ulcer,train,207
+dfu/train/ulcer/ulcer_0208.jpg,Patches/Abnormal(Ulcer)/292.jpg,bb20bbcc01844a153caa277f5c635342,ulcer,train,208
+dfu/train/ulcer/ulcer_0209.jpg,Patches/Abnormal(Ulcer)/293.jpg,9035a1be0229b806563fd77f1b30a772,ulcer,train,209
+dfu/train/ulcer/ulcer_0210.jpg,Patches/Abnormal(Ulcer)/3.jpg,6e7407e343e8652acdb5111baf90e798,ulcer,train,210
+dfu/train/ulcer/ulcer_0211.jpg,Patches/Abnormal(Ulcer)/30.jpg,c164c46bba24d16eb2710b928412701a,ulcer,train,211
+dfu/train/ulcer/ulcer_0212.jpg,Patches/Abnormal(Ulcer)/301.jpg,12f5d295b9c6806c65b2bf3700a30f16,ulcer,train,212
+dfu/train/ulcer/ulcer_0213.jpg,Patches/Abnormal(Ulcer)/302.jpg,2e612668e817a099b70ecedb1938900f,ulcer,train,213
+dfu/val/ulcer/ulcer_0214.jpg,Patches/Abnormal(Ulcer)/303.jpg,876bcdede1595e544c8fd49491253ac9,ulcer,val,214
+dfu/train/ulcer/ulcer_0215.jpg,Patches/Abnormal(Ulcer)/304.jpg,d15ff5252f1742d8f54bb0b09887de02,ulcer,train,215
+dfu/val/ulcer/ulcer_0216.jpg,Patches/Abnormal(Ulcer)/305.jpg,8e76e266f110d0e50484837c4708f721,ulcer,val,216
+dfu/train/ulcer/ulcer_0217.jpg,Patches/Abnormal(Ulcer)/306.jpg,aa170f6b72e81211c33d7e441ffa8e0b,ulcer,train,217
+dfu/train/ulcer/ulcer_0218.jpg,Patches/Abnormal(Ulcer)/307.jpg,d271440088413573014bb9517f7ff889,ulcer,train,218
+dfu/train/ulcer/ulcer_0219.jpg,Patches/Abnormal(Ulcer)/308.jpg,3724eba1391595b31733bb91aee91e26,ulcer,train,219
+dfu/train/ulcer/ulcer_0220.jpg,Patches/Abnormal(Ulcer)/309.jpg,885f54791b4096cd712b4f6fc78ca06f,ulcer,train,220
+dfu/train/ulcer/ulcer_0221.jpg,Patches/Abnormal(Ulcer)/31.jpg,d91f3200180115090f9ce6bc56358486,ulcer,train,221
+dfu/val/ulcer/ulcer_0222.jpg,Patches/Abnormal(Ulcer)/310.jpg,4c1ee70a15aea6f4f5e1941d470a4c50,ulcer,val,222
+dfu/train/ulcer/ulcer_0223.jpg,Patches/Abnormal(Ulcer)/311.jpg,98e12d36bb4d39b7ef154569a87cef06,ulcer,train,223
+dfu/train/ulcer/ulcer_0224.jpg,Patches/Abnormal(Ulcer)/312.jpg,46643429867aecbdf8256e4ae428e31c,ulcer,train,224
+dfu/train/ulcer/ulcer_0225.jpg,Patches/Abnormal(Ulcer)/313.jpg,92882b67d68bda115ce51f2b2225748e,ulcer,train,225
+dfu/train/ulcer/ulcer_0226.jpg,Patches/Abnormal(Ulcer)/314.jpg,d521cc933819e9cd25f0af07c71ba36c,ulcer,train,226
+dfu/train/ulcer/ulcer_0227.jpg,Patches/Abnormal(Ulcer)/315.jpg,c59aa3b44aa892cf700523271b36742b,ulcer,train,227
+dfu/train/ulcer/ulcer_0228.jpg,Patches/Abnormal(Ulcer)/316.jpg,b2c4ca02fecd8bfb6cdeab60c3beb9f3,ulcer,train,228
+dfu/test/ulcer/ulcer_0229.jpg,Patches/Abnormal(Ulcer)/317.jpg,e3a762ea2ac9016b8f8c01a684321211,ulcer,test,229
+dfu/train/ulcer/ulcer_0230.jpg,Patches/Abnormal(Ulcer)/318.jpg,a0d0f34a95d293c7f3d657fe02ce8d77,ulcer,train,230
+dfu/test/ulcer/ulcer_0231.jpg,Patches/Abnormal(Ulcer)/319.jpg,0936c07adc7b3ae16f2024915d70c95b,ulcer,test,231
+dfu/val/ulcer/ulcer_0232.jpg,Patches/Abnormal(Ulcer)/32.jpg,d5829d7e34e325a429a467b65536c27e,ulcer,val,232
+dfu/train/ulcer/ulcer_0233.jpg,Patches/Abnormal(Ulcer)/320.jpg,5a440a85836a03a63dba8ca7e47ec209,ulcer,train,233
+dfu/train/ulcer/ulcer_0234.jpg,Patches/Abnormal(Ulcer)/321.jpg,06b896602b8aff208981354537418e3d,ulcer,train,234
+dfu/train/ulcer/ulcer_0235.jpg,Patches/Abnormal(Ulcer)/322.jpg,9861abd20943421bc48802335461a9b0,ulcer,train,235
+dfu/train/ulcer/ulcer_0236.jpg,Patches/Abnormal(Ulcer)/323.jpg,dd5eb3a50894b387c80d6b03392233a6,ulcer,train,236
+dfu/train/ulcer/ulcer_0237.jpg,Patches/Abnormal(Ulcer)/324.jpg,359369e7c7785f5af8ca1bba15a16ac4,ulcer,train,237
+dfu/train/ulcer/ulcer_0238.jpg,Patches/Abnormal(Ulcer)/325.jpg,4b40a52c547bc516afab817992b752e1,ulcer,train,238
+dfu/train/ulcer/ulcer_0239.jpg,Patches/Abnormal(Ulcer)/326.jpg,0d164810b4a08ddc7c36803d9c3cf98e,ulcer,train,239
+dfu/train/ulcer/ulcer_0240.jpg,Patches/Abnormal(Ulcer)/327.jpg,0b41e69bfb754841d438676179e3ae24,ulcer,train,240
+dfu/train/ulcer/ulcer_0241.jpg,Patches/Abnormal(Ulcer)/328.jpg,f4387f0bf5ca96a0b0460d3fd2ed3533,ulcer,train,241
+dfu/train/ulcer/ulcer_0242.jpg,Patches/Abnormal(Ulcer)/329.jpg,fe033d1b9f3b8cb296fa9d8ee218983d,ulcer,train,242
+dfu/train/ulcer/ulcer_0243.jpg,Patches/Abnormal(Ulcer)/33.jpg,42f299eaffbfd18bb155971fbd5a2860,ulcer,train,243
+dfu/train/ulcer/ulcer_0244.jpg,Patches/Abnormal(Ulcer)/330.jpg,d7e5e566262e4b7f2ba7375fe58d19d5,ulcer,train,244
+dfu/train/ulcer/ulcer_0245.jpg,Patches/Abnormal(Ulcer)/331.jpg,672b4c1da038525b1f30a07d2ea7a8c8,ulcer,train,245
+dfu/train/ulcer/ulcer_0246.jpg,Patches/Abnormal(Ulcer)/332.jpg,8a501a887454b0a9fc20482e1543f007,ulcer,train,246
+dfu/train/ulcer/ulcer_0247.jpg,Patches/Abnormal(Ulcer)/333.jpg,1fe1ba95eca9c116dbb7678992ebe6eb,ulcer,train,247
+dfu/test/ulcer/ulcer_0248.jpg,Patches/Abnormal(Ulcer)/334.jpg,f71cb08084d1165b9585621142f38b55,ulcer,test,248
+dfu/train/ulcer/ulcer_0249.jpg,Patches/Abnormal(Ulcer)/335.jpg,b1e472975ddd2f3933bf77a05dfc25b2,ulcer,train,249
+dfu/train/ulcer/ulcer_0250.jpg,Patches/Abnormal(Ulcer)/336.jpg,8dea7fa29ff7d3066f52833f9951ad02,ulcer,train,250
+dfu/train/ulcer/ulcer_0251.jpg,Patches/Abnormal(Ulcer)/337.jpg,605e0c05095996abd5e96ef42aa79e45,ulcer,train,251
+dfu/test/ulcer/ulcer_0252.jpg,Patches/Abnormal(Ulcer)/338.jpg,86a89889472a86ee7d19ef7458b02cee,ulcer,test,252
+dfu/train/ulcer/ulcer_0253.jpg,Patches/Abnormal(Ulcer)/339.jpg,09381ae2253cd43baa1861e6955d2061,ulcer,train,253
+dfu/train/ulcer/ulcer_0254.jpg,Patches/Abnormal(Ulcer)/34.jpg,63616a96792e39db3977cc76e2c29895,ulcer,train,254
+dfu/train/ulcer/ulcer_0255.jpg,Patches/Abnormal(Ulcer)/340.jpg,55482df673bf45be48232b47e149e470,ulcer,train,255
+dfu/test/ulcer/ulcer_0256.jpg,Patches/Abnormal(Ulcer)/341.jpg,07f38242175cfcf1a7a054103b63eb0e,ulcer,test,256
+dfu/train/ulcer/ulcer_0257.jpg,Patches/Abnormal(Ulcer)/342.jpg,31b65905030510dc63bcfc4505784d8d,ulcer,train,257
+dfu/val/ulcer/ulcer_0258.jpg,Patches/Abnormal(Ulcer)/343.jpg,ba23ce04fafb8801952298fbabc62f2f,ulcer,val,258
+dfu/train/ulcer/ulcer_0259.jpg,Patches/Abnormal(Ulcer)/344.jpg,e07ff7d8e857dd4a82b1eb9d8c6136b0,ulcer,train,259
+dfu/train/ulcer/ulcer_0260.jpg,Patches/Abnormal(Ulcer)/345.jpg,42d718b308b574147e7048ef4c21901b,ulcer,train,260
+dfu/train/ulcer/ulcer_0261.jpg,Patches/Abnormal(Ulcer)/346.jpg,a873876f66ad95f4bd82b2111100d38a,ulcer,train,261
+dfu/train/ulcer/ulcer_0262.jpg,Patches/Abnormal(Ulcer)/347.jpg,4beacd7bd8d408b18cb4c8db30ee6bf2,ulcer,train,262
+dfu/train/ulcer/ulcer_0263.jpg,Patches/Abnormal(Ulcer)/348.jpg,cfc000de076a2f7a07a0c5f93aad2b1b,ulcer,train,263
+dfu/train/ulcer/ulcer_0264.jpg,Patches/Abnormal(Ulcer)/349.jpg,393ed4d2d29d12b8f5cefd19f9c8b76f,ulcer,train,264
+dfu/train/ulcer/ulcer_0265.jpg,Patches/Abnormal(Ulcer)/35.jpg,37e2367f0554f39d93a793abc059e27a,ulcer,train,265
+dfu/train/ulcer/ulcer_0266.jpg,Patches/Abnormal(Ulcer)/350.jpg,4607af267dbcc09e199aed98132c5ee6,ulcer,train,266
+dfu/train/ulcer/ulcer_0267.jpg,Patches/Abnormal(Ulcer)/351.jpg,e1ca5310b63bd8f6027c4f3af7bd6c98,ulcer,train,267
+dfu/train/ulcer/ulcer_0268.jpg,Patches/Abnormal(Ulcer)/352.jpg,49f6b1abb13ed60bb00f9d3f74febec8,ulcer,train,268
+dfu/train/ulcer/ulcer_0269.jpg,Patches/Abnormal(Ulcer)/353.jpg,b7ebcb39001931ef3d45bfdaa9dc3690,ulcer,train,269
+dfu/test/ulcer/ulcer_0270.jpg,Patches/Abnormal(Ulcer)/354.jpg,5730356cc9b527864558de70c1986ec7,ulcer,test,270
+dfu/train/ulcer/ulcer_0271.jpg,Patches/Abnormal(Ulcer)/355.jpg,0eb3a57112a438ccf9a9c8caa2fb4ef3,ulcer,train,271
+dfu/train/ulcer/ulcer_0272.jpg,Patches/Abnormal(Ulcer)/356.jpg,543e146a0fe6284a4d28965bb5c1c294,ulcer,train,272
+dfu/train/ulcer/ulcer_0273.jpg,Patches/Abnormal(Ulcer)/357.jpg,46b8143c43924ac57d115a60719b7f71,ulcer,train,273
+dfu/test/ulcer/ulcer_0274.jpg,Patches/Abnormal(Ulcer)/358.jpg,2606ff3538e912422fb62a0cf98f3297,ulcer,test,274
+dfu/train/ulcer/ulcer_0275.jpg,Patches/Abnormal(Ulcer)/359.jpg,c00711255c904c70b535566803cdfd58,ulcer,train,275
+dfu/val/ulcer/ulcer_0276.jpg,Patches/Abnormal(Ulcer)/36.jpg,bc7418a95c1247d1d14db7bc73834a30,ulcer,val,276
+dfu/train/ulcer/ulcer_0277.jpg,Patches/Abnormal(Ulcer)/360.jpg,95310f39d547ece28257d4e4665f368c,ulcer,train,277
+dfu/train/ulcer/ulcer_0278.jpg,Patches/Abnormal(Ulcer)/361.jpg,38d2b1c2ed282d0d3dab4f19a90150d8,ulcer,train,278
+dfu/val/ulcer/ulcer_0279.jpg,Patches/Abnormal(Ulcer)/362.jpg,a4a5eb938d2d71ebded618bb2525325e,ulcer,val,279
+dfu/train/ulcer/ulcer_0280.jpg,Patches/Abnormal(Ulcer)/363.jpg,65b7a75ed786e22d904a9e7de772f651,ulcer,train,280
+dfu/train/ulcer/ulcer_0281.jpg,Patches/Abnormal(Ulcer)/364.jpg,5728dbe0c993dea17c3c9b72af06503d,ulcer,train,281
+dfu/val/ulcer/ulcer_0282.jpg,Patches/Abnormal(Ulcer)/365.jpg,f875e6e28d6ab5ff733b62ef7ea994de,ulcer,val,282
+dfu/train/ulcer/ulcer_0283.jpg,Patches/Abnormal(Ulcer)/366.jpg,28a40912ccb4e9bf0c57b75cf4119a67,ulcer,train,283
+dfu/train/ulcer/ulcer_0284.jpg,Patches/Abnormal(Ulcer)/367.jpg,89862f7e8f64fcf4641bc5766f1bc276,ulcer,train,284
+dfu/val/ulcer/ulcer_0285.jpg,Patches/Abnormal(Ulcer)/368.jpg,9fb1477608d21ce4f820e7b3af68c75e,ulcer,val,285
+dfu/train/ulcer/ulcer_0286.jpg,Patches/Abnormal(Ulcer)/369.jpg,822c86166eda565cc26c92b5a4d9626b,ulcer,train,286
+dfu/val/ulcer/ulcer_0287.jpg,Patches/Abnormal(Ulcer)/37.jpg,90f1a0829d59aded64c86520bcc760ae,ulcer,val,287
+dfu/train/ulcer/ulcer_0288.jpg,Patches/Abnormal(Ulcer)/370.jpg,cf2a7bbe3cd199777a639079c8272968,ulcer,train,288
+dfu/train/ulcer/ulcer_0289.jpg,Patches/Abnormal(Ulcer)/371.jpg,f2fb4512952a134a5cef4b0ed018c0aa,ulcer,train,289
+dfu/val/ulcer/ulcer_0290.jpg,Patches/Abnormal(Ulcer)/372.jpg,b9433365721b001d51c7343a3e0b5967,ulcer,val,290
+dfu/val/ulcer/ulcer_0291.jpg,Patches/Abnormal(Ulcer)/373.jpg,24caeabdc1403c5701081a04ada025e8,ulcer,val,291
+dfu/train/ulcer/ulcer_0292.jpg,Patches/Abnormal(Ulcer)/374.jpg,8b597cc1d546927ebe30c32bf95c2f64,ulcer,train,292
+dfu/train/ulcer/ulcer_0293.jpg,Patches/Abnormal(Ulcer)/375.jpg,2e238eb46e74088ec3e68a098157b91f,ulcer,train,293
+dfu/train/ulcer/ulcer_0294.jpg,Patches/Abnormal(Ulcer)/376.jpg,05fc078149876e8e9d4f85199b94a0fd,ulcer,train,294
+dfu/test/ulcer/ulcer_0295.jpg,Patches/Abnormal(Ulcer)/377.jpg,87f0765f7e01ec2ddfd06411d06d31a8,ulcer,test,295
+dfu/train/ulcer/ulcer_0296.jpg,Patches/Abnormal(Ulcer)/378.jpg,892f9d453f482ae05959868b6d7f0fcf,ulcer,train,296
+dfu/train/ulcer/ulcer_0297.jpg,Patches/Abnormal(Ulcer)/379.jpg,aa5fe15f383751f19016c958c85652c1,ulcer,train,297
+dfu/test/ulcer/ulcer_0298.jpg,Patches/Abnormal(Ulcer)/380.jpg,1da9df17ff1f6a98c6e499d425b8eb9c,ulcer,test,298
+dfu/train/ulcer/ulcer_0299.jpg,Patches/Abnormal(Ulcer)/39.jpg,7279bf07a98014baecf3ff19339cbc54,ulcer,train,299
+dfu/val/ulcer/ulcer_0300.jpg,Patches/Abnormal(Ulcer)/4.jpg,1c5fc7f1c6ce4d1657afc398fabb10d4,ulcer,val,300
+dfu/train/ulcer/ulcer_0301.jpg,Patches/Abnormal(Ulcer)/40.jpg,145e35a0d6365536c4093b9553dce52f,ulcer,train,301
+dfu/val/ulcer/ulcer_0302.jpg,Patches/Abnormal(Ulcer)/401.jpg,57cd833c2055ea87c5e85fee4aa660fd,ulcer,val,302
+dfu/test/ulcer/ulcer_0303.jpg,Patches/Abnormal(Ulcer)/402.jpg,20951ff6e271ad8ed341caef29aaea38,ulcer,test,303
+dfu/train/ulcer/ulcer_0304.jpg,Patches/Abnormal(Ulcer)/403.jpg,bdcaee3658a9bbb74c8e7fd5ef283068,ulcer,train,304
+dfu/train/ulcer/ulcer_0305.jpg,Patches/Abnormal(Ulcer)/404.jpg,9209f990a8e6fbaae04e3210b7a06748,ulcer,train,305
+dfu/test/ulcer/ulcer_0306.jpg,Patches/Abnormal(Ulcer)/405.jpg,bef52da818431d4b5c981effad6cdf6c,ulcer,test,306
+dfu/val/ulcer/ulcer_0307.jpg,Patches/Abnormal(Ulcer)/406.jpg,20f68dddb3a82e81c1cd0f4060e7b686,ulcer,val,307
+dfu/train/ulcer/ulcer_0308.jpg,Patches/Abnormal(Ulcer)/407.jpg,46452215688464f026714c36b04de46b,ulcer,train,308
+dfu/train/ulcer/ulcer_0309.jpg,Patches/Abnormal(Ulcer)/408.jpg,0465bb5a220fc4ca0025783a67870b6d,ulcer,train,309
+dfu/val/ulcer/ulcer_0310.jpg,Patches/Abnormal(Ulcer)/409.jpg,8c1ec04501b15f2d9ded64e19e4157e5,ulcer,val,310
+dfu/train/ulcer/ulcer_0311.jpg,Patches/Abnormal(Ulcer)/41.jpg,0d09d39cf6e757269971b959a38eefe0,ulcer,train,311
+dfu/train/ulcer/ulcer_0312.jpg,Patches/Abnormal(Ulcer)/410.jpg,4a6e31744f3b38df80c865bc77bd24c5,ulcer,train,312
+dfu/train/ulcer/ulcer_0313.jpg,Patches/Abnormal(Ulcer)/411.jpg,5ec4c56031767e8c4ffab9995ceea550,ulcer,train,313
+dfu/train/ulcer/ulcer_0314.jpg,Patches/Abnormal(Ulcer)/412.jpg,b46071d0731d007d65a960eb2ba14258,ulcer,train,314
+dfu/train/ulcer/ulcer_0315.jpg,Patches/Abnormal(Ulcer)/413.jpg,7a72a8d61cd2b95486679deade44f89d,ulcer,train,315
+dfu/train/ulcer/ulcer_0316.jpg,Patches/Abnormal(Ulcer)/414.jpg,e9e94ba1bcb1a35ed10c8b294b2f9303,ulcer,train,316
+dfu/val/ulcer/ulcer_0317.jpg,Patches/Abnormal(Ulcer)/415.jpg,f797164e1050d9f26e62ec9565796127,ulcer,val,317
+dfu/train/ulcer/ulcer_0318.jpg,Patches/Abnormal(Ulcer)/416.jpg,1622d0f93ddabb546e46317541137a09,ulcer,train,318
+dfu/train/ulcer/ulcer_0319.jpg,Patches/Abnormal(Ulcer)/417.jpg,e54433a889147c813b0f93e2d452d539,ulcer,train,319
+dfu/val/ulcer/ulcer_0320.jpg,Patches/Abnormal(Ulcer)/418.jpg,780ad1abf02bc09605dcc3c7b425b680,ulcer,val,320
+dfu/val/ulcer/ulcer_0321.jpg,Patches/Abnormal(Ulcer)/419.jpg,9a62a440dc68c4d881714edbe1e841f3,ulcer,val,321
+dfu/test/ulcer/ulcer_0322.jpg,Patches/Abnormal(Ulcer)/42.jpg,331e2cc269599db9c0e187185a959e3e,ulcer,test,322
+dfu/train/ulcer/ulcer_0323.jpg,Patches/Abnormal(Ulcer)/420.jpg,d17c4cb02b66f92d8cd337e692210228,ulcer,train,323
+dfu/train/ulcer/ulcer_0324.jpg,Patches/Abnormal(Ulcer)/421.jpg,559b49b4094311efa10d0cfae6ae3518,ulcer,train,324
+dfu/val/ulcer/ulcer_0325.jpg,Patches/Abnormal(Ulcer)/422.jpg,7b1105a8978ea1948805d46f5ecefa27,ulcer,val,325
+dfu/train/ulcer/ulcer_0326.jpg,Patches/Abnormal(Ulcer)/423.jpg,81e4075057623be27416e6536f5b64cc,ulcer,train,326
+dfu/train/ulcer/ulcer_0327.jpg,Patches/Abnormal(Ulcer)/424.jpg,ac18b3ac0268f3b9d625b3727733f3f3,ulcer,train,327
+dfu/test/ulcer/ulcer_0328.jpg,Patches/Abnormal(Ulcer)/425.jpg,6c0f23a9f2d465e85ee9fa299826feff,ulcer,test,328
+dfu/train/ulcer/ulcer_0329.jpg,Patches/Abnormal(Ulcer)/426.jpg,7bd2876e33c793bd8078bbeda5858136,ulcer,train,329
+dfu/val/ulcer/ulcer_0330.jpg,Patches/Abnormal(Ulcer)/427.jpg,e73c6cc20e60bc4d5656408ffcc2de1a,ulcer,val,330
+dfu/train/ulcer/ulcer_0331.jpg,Patches/Abnormal(Ulcer)/428.jpg,c016484d4f6d4227bc5b119d4f957a25,ulcer,train,331
+dfu/test/ulcer/ulcer_0332.jpg,Patches/Abnormal(Ulcer)/429.jpg,5f9306705954523e9686fd07825fef3a,ulcer,test,332
+dfu/val/ulcer/ulcer_0333.jpg,Patches/Abnormal(Ulcer)/43.jpg,eca4dc2711b61daec5dae87356b46325,ulcer,val,333
+dfu/test/ulcer/ulcer_0334.jpg,Patches/Abnormal(Ulcer)/430.jpg,1c46549a5675ab6fc75bd949de295fe3,ulcer,test,334
+dfu/train/ulcer/ulcer_0335.jpg,Patches/Abnormal(Ulcer)/431.jpg,6903c3460984bab95aa2e441f8c5e362,ulcer,train,335
+dfu/val/ulcer/ulcer_0336.jpg,Patches/Abnormal(Ulcer)/432.jpg,ae2e97a7b2f5b5814632a9d4597f2032,ulcer,val,336
+dfu/train/ulcer/ulcer_0337.jpg,Patches/Abnormal(Ulcer)/433.jpg,e75ceef377d4f28d09fe963e3db5870b,ulcer,train,337
+dfu/train/ulcer/ulcer_0338.jpg,Patches/Abnormal(Ulcer)/434.jpg,1105b69a4373f0a19648164ca01fea57,ulcer,train,338
+dfu/train/ulcer/ulcer_0339.jpg,Patches/Abnormal(Ulcer)/435.jpg,08139313f4f2767e8c7445c542d86c43,ulcer,train,339
+dfu/train/ulcer/ulcer_0340.jpg,Patches/Abnormal(Ulcer)/436.jpg,4f4970c872c145e507cd800026334383,ulcer,train,340
+dfu/train/ulcer/ulcer_0341.jpg,Patches/Abnormal(Ulcer)/437.jpg,fc99c8be13fc4c30c9dc75c003c3f30f,ulcer,train,341
+dfu/train/ulcer/ulcer_0342.jpg,Patches/Abnormal(Ulcer)/438.jpg,47d306766cf940a37c591b65b3872569,ulcer,train,342
+dfu/val/ulcer/ulcer_0343.jpg,Patches/Abnormal(Ulcer)/439.jpg,a4cfa017d0550f5140f957bd0b99d538,ulcer,val,343
+dfu/train/ulcer/ulcer_0344.jpg,Patches/Abnormal(Ulcer)/44.jpg,ce72db16534effaf3befd4a55a024fc6,ulcer,train,344
+dfu/train/ulcer/ulcer_0345.jpg,Patches/Abnormal(Ulcer)/440.jpg,6d6e02f7b7b508fa241cdfe9b6283608,ulcer,train,345
+dfu/train/ulcer/ulcer_0346.jpg,Patches/Abnormal(Ulcer)/441.jpg,c76313bd5885062d7baaffcfe9ffeff0,ulcer,train,346
+dfu/train/ulcer/ulcer_0347.jpg,Patches/Abnormal(Ulcer)/442.jpg,30a32bf3af8ff2205bad6f6668dbb101,ulcer,train,347
+dfu/val/ulcer/ulcer_0348.jpg,Patches/Abnormal(Ulcer)/443.jpg,add96cffa467b695ee32d2fd1d97d987,ulcer,val,348
+dfu/train/ulcer/ulcer_0349.jpg,Patches/Abnormal(Ulcer)/444.jpg,efed182ad959bfd1f27c945484104dce,ulcer,train,349
+dfu/train/ulcer/ulcer_0350.jpg,Patches/Abnormal(Ulcer)/445.jpg,e39736d483426372f8072b8d2271ea24,ulcer,train,350
+dfu/train/ulcer/ulcer_0351.jpg,Patches/Abnormal(Ulcer)/446.jpg,12950d68ec094cfd61cf41b377c7ff52,ulcer,train,351
+dfu/train/ulcer/ulcer_0352.jpg,Patches/Abnormal(Ulcer)/447.jpg,e89f873af1e71a4b1543be31a253d119,ulcer,train,352
+dfu/test/ulcer/ulcer_0353.jpg,Patches/Abnormal(Ulcer)/448.jpg,d192796495fbf5158992ea020d57543e,ulcer,test,353
+dfu/train/ulcer/ulcer_0354.jpg,Patches/Abnormal(Ulcer)/449.jpg,a309a6e5ff9274f12f7b4d0343fdc616,ulcer,train,354
+dfu/test/ulcer/ulcer_0355.jpg,Patches/Abnormal(Ulcer)/45.jpg,4331586a023969037d5bba420cf165b4,ulcer,test,355
+dfu/train/ulcer/ulcer_0356.jpg,Patches/Abnormal(Ulcer)/450.jpg,bef32e05c8027c9e4340ab7818bcc7e6,ulcer,train,356
+dfu/train/ulcer/ulcer_0357.jpg,Patches/Abnormal(Ulcer)/451.jpg,abbf722fdfe1425a7bcca7a112fb7a1b,ulcer,train,357
+dfu/train/ulcer/ulcer_0358.jpg,Patches/Abnormal(Ulcer)/452.jpg,7cf6ee6c3f7d3b9cba857037f25e9775,ulcer,train,358
+dfu/train/ulcer/ulcer_0359.jpg,Patches/Abnormal(Ulcer)/453.jpg,9aaca36c226a441639c938eef3b87ca3,ulcer,train,359
+dfu/train/ulcer/ulcer_0360.jpg,Patches/Abnormal(Ulcer)/454.jpg,f9631fab0e61289c17ad5cc093be3fb9,ulcer,train,360
+dfu/train/ulcer/ulcer_0361.jpg,Patches/Abnormal(Ulcer)/455.jpg,9be7ebe1efc7f2598c68247ad9c86bd2,ulcer,train,361
+dfu/train/ulcer/ulcer_0362.jpg,Patches/Abnormal(Ulcer)/456.jpg,0f15e9640e3812a86509584beff765f9,ulcer,train,362
+dfu/train/ulcer/ulcer_0363.jpg,Patches/Abnormal(Ulcer)/457.jpg,81f823cf24df40f845621dd478856c03,ulcer,train,363
+dfu/train/ulcer/ulcer_0364.jpg,Patches/Abnormal(Ulcer)/458.jpg,1fdfa95179ad72404e770fdf5e31f21e,ulcer,train,364
+dfu/test/ulcer/ulcer_0365.jpg,Patches/Abnormal(Ulcer)/459.jpg,09d9df7884137d1ff92ad5a4990812e8,ulcer,test,365
+dfu/train/ulcer/ulcer_0366.jpg,Patches/Abnormal(Ulcer)/460.jpg,d2925799d3cdb5016962f6fc9cd5e11f,ulcer,train,366
+dfu/test/ulcer/ulcer_0367.jpg,Patches/Abnormal(Ulcer)/461.jpg,f6d75a19e9c6d18d52ef2024a61e28d7,ulcer,test,367
+dfu/train/ulcer/ulcer_0368.jpg,Patches/Abnormal(Ulcer)/462.jpg,bb8a7a6298abb970aaf1884f7b488943,ulcer,train,368
+dfu/test/ulcer/ulcer_0369.jpg,Patches/Abnormal(Ulcer)/463.jpg,468be11d044345c4004564847f7f19d5,ulcer,test,369
+dfu/train/ulcer/ulcer_0370.jpg,Patches/Abnormal(Ulcer)/464.jpg,12d22be3a096247d3fb38101c7de0214,ulcer,train,370
+dfu/train/ulcer/ulcer_0371.jpg,Patches/Abnormal(Ulcer)/465.jpg,e8835416c2b4a89ba9745fd24a52113e,ulcer,train,371
+dfu/train/ulcer/ulcer_0372.jpg,Patches/Abnormal(Ulcer)/466.jpg,433572c78a4d66d7c86b78c0daed6ab2,ulcer,train,372
+dfu/train/ulcer/ulcer_0373.jpg,Patches/Abnormal(Ulcer)/467.jpg,ee2bc0f83c5f588a63c0582a29f5c9eb,ulcer,train,373
+dfu/train/ulcer/ulcer_0374.jpg,Patches/Abnormal(Ulcer)/468.jpg,bfff57adb8fdafa15924460b5f6e1ccb,ulcer,train,374
+dfu/train/ulcer/ulcer_0375.jpg,Patches/Abnormal(Ulcer)/469.jpg,5284c1a5d53b69563cd2e3e6de52c022,ulcer,train,375
+dfu/val/ulcer/ulcer_0376.jpg,Patches/Abnormal(Ulcer)/47.jpg,443efefcaecac9e31afc7dc52bc06dae,ulcer,val,376
+dfu/train/ulcer/ulcer_0377.jpg,Patches/Abnormal(Ulcer)/470.jpg,3e65e83926136559772388edf3c0d980,ulcer,train,377
+dfu/train/ulcer/ulcer_0378.jpg,Patches/Abnormal(Ulcer)/471.jpg,350ab5101ab1fe51daac2f20a8fc9caa,ulcer,train,378
+dfu/train/ulcer/ulcer_0379.jpg,Patches/Abnormal(Ulcer)/472.jpg,0e987d62791b1a136e15bec8eb949d75,ulcer,train,379
+dfu/train/ulcer/ulcer_0380.jpg,Patches/Abnormal(Ulcer)/473.jpg,fea6b54314f285543057c5f58cd5668a,ulcer,train,380
+dfu/train/ulcer/ulcer_0381.jpg,Patches/Abnormal(Ulcer)/474.jpg,ff53af4367ceb8a89f91076424e2ad0d,ulcer,train,381
+dfu/test/ulcer/ulcer_0382.jpg,Patches/Abnormal(Ulcer)/475.jpg,ac7ad16bcc9e48aae5bbbcde6ecdcd61,ulcer,test,382
+dfu/train/ulcer/ulcer_0383.jpg,Patches/Abnormal(Ulcer)/476.jpg,474f6824218d20e1d24916835ef4db2a,ulcer,train,383
+dfu/train/ulcer/ulcer_0384.jpg,Patches/Abnormal(Ulcer)/477.jpg,ab603eb1d448093e66df8d5b80e7ba49,ulcer,train,384
+dfu/train/ulcer/ulcer_0385.jpg,Patches/Abnormal(Ulcer)/478.jpg,3ad7e27e7278ecebe59df25154bfd85e,ulcer,train,385
+dfu/train/ulcer/ulcer_0386.jpg,Patches/Abnormal(Ulcer)/479.jpg,5d53caf51d1284544831ccb7e762b99a,ulcer,train,386
+dfu/val/ulcer/ulcer_0387.jpg,Patches/Abnormal(Ulcer)/480.jpg,5a042e759e9f9ddaa3d6d812a40ea832,ulcer,val,387
+dfu/train/ulcer/ulcer_0388.jpg,Patches/Abnormal(Ulcer)/481.jpg,4e8ee564da5d93ed6e8aac3124a2694b,ulcer,train,388
+dfu/test/ulcer/ulcer_0389.jpg,Patches/Abnormal(Ulcer)/482.jpg,71e070bff1b622ed0adc940888b207b1,ulcer,test,389
+dfu/test/ulcer/ulcer_0390.jpg,Patches/Abnormal(Ulcer)/483.jpg,1778cefc3f92a657902d6e20e8837af7,ulcer,test,390
+dfu/train/ulcer/ulcer_0391.jpg,Patches/Abnormal(Ulcer)/484.jpg,84ed6b02728c1629789adff58978af3e,ulcer,train,391
+dfu/test/ulcer/ulcer_0392.jpg,Patches/Abnormal(Ulcer)/485.jpg,f3450e1b344423e0338d4fa81b8eb5f3,ulcer,test,392
+dfu/train/ulcer/ulcer_0393.jpg,Patches/Abnormal(Ulcer)/486.jpg,157ca50676aea3a8bd3a0352cef9d6a4,ulcer,train,393
+dfu/train/ulcer/ulcer_0394.jpg,Patches/Abnormal(Ulcer)/487.jpg,c1ac18eb00419d0f6800cc0e85a70e52,ulcer,train,394
+dfu/val/ulcer/ulcer_0395.jpg,Patches/Abnormal(Ulcer)/488.jpg,893ef52faa0041698687833d26dbedaf,ulcer,val,395
+dfu/train/ulcer/ulcer_0396.jpg,Patches/Abnormal(Ulcer)/489.jpg,6b38e320241983e9eb4f0a05198ad330,ulcer,train,396
+dfu/train/ulcer/ulcer_0397.jpg,Patches/Abnormal(Ulcer)/49.jpg,7b95545e012cbcf2ce5f52034bbd88d4,ulcer,train,397
+dfu/train/ulcer/ulcer_0398.jpg,Patches/Abnormal(Ulcer)/490.jpg,2e5867f30db297f1b8cc84a03a579f96,ulcer,train,398
+dfu/train/ulcer/ulcer_0399.jpg,Patches/Abnormal(Ulcer)/491.jpg,8bfdeb363b904f090d48e62fda4430de,ulcer,train,399
+dfu/val/ulcer/ulcer_0400.jpg,Patches/Abnormal(Ulcer)/492.jpg,9c8c0ae8d043fe24a0278d3d34b2762c,ulcer,val,400
+dfu/train/ulcer/ulcer_0401.jpg,Patches/Abnormal(Ulcer)/493.jpg,f76ebd22440cb7d3df907fef0c5856ae,ulcer,train,401
+dfu/train/ulcer/ulcer_0402.jpg,Patches/Abnormal(Ulcer)/494.jpg,fe3f6da3f0ad7304a6999dbcaced5d2f,ulcer,train,402
+dfu/train/ulcer/ulcer_0403.jpg,Patches/Abnormal(Ulcer)/495.jpg,9fc65b2b292845a00b0219c150af0011,ulcer,train,403
+dfu/train/ulcer/ulcer_0404.jpg,Patches/Abnormal(Ulcer)/496.jpg,aa3c8aeac9a35ef8be580117d0e76fcb,ulcer,train,404
+dfu/train/ulcer/ulcer_0405.jpg,Patches/Abnormal(Ulcer)/497.jpg,32bf3e4405a9bd759b119f3ae3513956,ulcer,train,405
+dfu/test/ulcer/ulcer_0406.jpg,Patches/Abnormal(Ulcer)/498.jpg,7b5575468976370d7423ccf02119f9e7,ulcer,test,406
+dfu/test/ulcer/ulcer_0407.jpg,Patches/Abnormal(Ulcer)/499.jpg,25ed5f33bb7d3708294c52bb00dda70a,ulcer,test,407
+dfu/train/ulcer/ulcer_0408.jpg,Patches/Abnormal(Ulcer)/5.jpg,1b36a4a77d48ef7f4ee565b0d5e04413,ulcer,train,408
+dfu/train/ulcer/ulcer_0409.jpg,Patches/Abnormal(Ulcer)/50.jpg,6a6331a5e5b71f9bf14007b65bdd4df2,ulcer,train,409
+dfu/train/ulcer/ulcer_0410.jpg,Patches/Abnormal(Ulcer)/500.jpg,ff0da18fa697c75879e7261ebc84139b,ulcer,train,410
+dfu/train/ulcer/ulcer_0411.jpg,Patches/Abnormal(Ulcer)/501.jpg,09e9d83ea4586015a54940fdf140d742,ulcer,train,411
+dfu/train/ulcer/ulcer_0412.jpg,Patches/Abnormal(Ulcer)/502.jpg,954e606c481ce32722468dcd52bbd5c9,ulcer,train,412
+dfu/train/ulcer/ulcer_0413.jpg,Patches/Abnormal(Ulcer)/503.jpg,24cd9beafbc9da649bdcb738f7ff8bd7,ulcer,train,413
+dfu/train/ulcer/ulcer_0414.jpg,Patches/Abnormal(Ulcer)/504.jpg,327a7f9b8983d7e2c84fa543ddf2594e,ulcer,train,414
+dfu/test/ulcer/ulcer_0415.jpg,Patches/Abnormal(Ulcer)/505.jpg,51c5be608b574d5cedd2e93ddebc56be,ulcer,test,415
+dfu/val/ulcer/ulcer_0416.jpg,Patches/Abnormal(Ulcer)/506.jpg,94c62c36eccfd6d8d93aeeed8dc1f99d,ulcer,val,416
+dfu/test/ulcer/ulcer_0417.jpg,Patches/Abnormal(Ulcer)/507.jpg,725eeab80f132b55c93fc208d8106037,ulcer,test,417
+dfu/train/ulcer/ulcer_0418.jpg,Patches/Abnormal(Ulcer)/508.jpg,922225f1932160512bf77a6b702b330e,ulcer,train,418
+dfu/train/ulcer/ulcer_0419.jpg,Patches/Abnormal(Ulcer)/509.jpg,47c6ec7674ff55e6a44ffe67a21273a0,ulcer,train,419
+dfu/train/ulcer/ulcer_0420.jpg,Patches/Abnormal(Ulcer)/51.jpg,3a5e992ed0a4a2ffd47e20d8e4cdb20c,ulcer,train,420
+dfu/train/ulcer/ulcer_0421.jpg,Patches/Abnormal(Ulcer)/510.jpg,2bdf1d2cacb6e224e3a754a3188a96ce,ulcer,train,421
+dfu/train/ulcer/ulcer_0422.jpg,Patches/Abnormal(Ulcer)/511.jpg,741afa670cdf9540d4470c106e349685,ulcer,train,422
+dfu/train/ulcer/ulcer_0423.jpg,Patches/Abnormal(Ulcer)/512.jpg,add8f897dedc5b0582dc1789b005049f,ulcer,train,423
+dfu/train/ulcer/ulcer_0424.jpg,Patches/Abnormal(Ulcer)/513.jpg,1e4acdee71b727f027bfd431505bb69d,ulcer,train,424
+dfu/train/ulcer/ulcer_0425.jpg,Patches/Abnormal(Ulcer)/52.jpg,b3a1789840439a363de7c2bcb7e3628e,ulcer,train,425
+dfu/train/ulcer/ulcer_0426.jpg,Patches/Abnormal(Ulcer)/53.jpg,fb7da99ecb2de82db9d42d9549316fb8,ulcer,train,426
+dfu/train/ulcer/ulcer_0427.jpg,Patches/Abnormal(Ulcer)/54.jpg,a3614d963d41ebfe5a642a2f08a06d56,ulcer,train,427
+dfu/test/ulcer/ulcer_0428.jpg,Patches/Abnormal(Ulcer)/56.jpg,45f7e7b86de4431453e400ab7b322a47,ulcer,test,428
+dfu/val/ulcer/ulcer_0429.jpg,Patches/Abnormal(Ulcer)/57.jpg,067ef124d6dae1208792b24e547d8c15,ulcer,val,429
+dfu/train/ulcer/ulcer_0430.jpg,Patches/Abnormal(Ulcer)/59.jpg,23635429c34036de019f9def59d23fd9,ulcer,train,430
+dfu/train/ulcer/ulcer_0431.jpg,Patches/Abnormal(Ulcer)/6.jpg,b3f47dde35dab305e0385a87b6a86012,ulcer,train,431
+dfu/val/ulcer/ulcer_0432.jpg,Patches/Abnormal(Ulcer)/60.jpg,5837bfe58870ce87756af74233d10fd4,ulcer,val,432
+dfu/train/ulcer/ulcer_0433.jpg,Patches/Abnormal(Ulcer)/61.jpg,d82d87573b357e1a9347b85c13d54817,ulcer,train,433
+dfu/train/ulcer/ulcer_0434.jpg,Patches/Abnormal(Ulcer)/62.jpg,a2f7c3f2365cd999e7dd4965593966e3,ulcer,train,434
+dfu/train/ulcer/ulcer_0435.jpg,Patches/Abnormal(Ulcer)/63.jpg,a46f609a86c3592b01b2d17f151beb1c,ulcer,train,435
+dfu/train/ulcer/ulcer_0436.jpg,Patches/Abnormal(Ulcer)/64.jpg,834e9cfe57d489a857d53760a561cc1f,ulcer,train,436
+dfu/train/ulcer/ulcer_0437.jpg,Patches/Abnormal(Ulcer)/65.jpg,a615390290fd9b4d2a9856a4afb2afab,ulcer,train,437
+dfu/train/ulcer/ulcer_0438.jpg,Patches/Abnormal(Ulcer)/66.jpg,729e32257d1fd504f998be67312e8f13,ulcer,train,438
+dfu/train/ulcer/ulcer_0439.jpg,Patches/Abnormal(Ulcer)/67.jpg,ad320ba63c3399029cbfd8a8df1be352,ulcer,train,439
+dfu/train/ulcer/ulcer_0440.jpg,Patches/Abnormal(Ulcer)/68.jpg,0b5ac2942ba109eeca3a04b046aebf20,ulcer,train,440
+dfu/train/ulcer/ulcer_0441.jpg,Patches/Abnormal(Ulcer)/69.jpg,de5dff25524d466311cefb3854374d2b,ulcer,train,441
+dfu/train/ulcer/ulcer_0442.jpg,Patches/Abnormal(Ulcer)/7.jpg,349f8d06b80622b52b1b34a31003a713,ulcer,train,442
+dfu/val/ulcer/ulcer_0443.jpg,Patches/Abnormal(Ulcer)/70.jpg,3151e99e020c856ea0c3e7a45ed5c132,ulcer,val,443
+dfu/train/ulcer/ulcer_0444.jpg,Patches/Abnormal(Ulcer)/71.jpg,d19fdd593ca5b6bffa350d06eb25b765,ulcer,train,444
+dfu/train/ulcer/ulcer_0445.jpg,Patches/Abnormal(Ulcer)/72.jpg,6f361388b7b731c40cba36308e1afbc7,ulcer,train,445
+dfu/test/ulcer/ulcer_0446.jpg,Patches/Abnormal(Ulcer)/73.jpg,746c12b291c382fecd562b2eb4415104,ulcer,test,446
+dfu/val/ulcer/ulcer_0447.jpg,Patches/Abnormal(Ulcer)/74.jpg,69aeea5f2e7c309632b019099fa35403,ulcer,val,447
+dfu/train/ulcer/ulcer_0448.jpg,Patches/Abnormal(Ulcer)/76.jpg,20dcc852d5c4352fbbc816f038985fd3,ulcer,train,448
+dfu/train/ulcer/ulcer_0449.jpg,Patches/Abnormal(Ulcer)/77.jpg,ddb7702c6b2d2856b0937d22e8faf3be,ulcer,train,449
+dfu/train/ulcer/ulcer_0450.jpg,Patches/Abnormal(Ulcer)/78.jpg,cb81ce27afd6fa81bcabe90d5315ce30,ulcer,train,450
+dfu/test/ulcer/ulcer_0451.jpg,Patches/Abnormal(Ulcer)/79.jpg,438fe1ff64af4a72f9a9b6d7e55b5406,ulcer,test,451
+dfu/train/ulcer/ulcer_0452.jpg,Patches/Abnormal(Ulcer)/8.jpg,6cee39f34d0d69ac27d1ff1c43fb601b,ulcer,train,452
+dfu/train/ulcer/ulcer_0453.jpg,Patches/Abnormal(Ulcer)/80.jpg,2900e7c1eda27df47272dc685ed109c2,ulcer,train,453
+dfu/train/ulcer/ulcer_0454.jpg,Patches/Abnormal(Ulcer)/81.jpg,e69604f8285e1c810d1716bedb75f0fb,ulcer,train,454
+dfu/val/ulcer/ulcer_0455.jpg,Patches/Abnormal(Ulcer)/82.jpg,dad86e386172a325145ace938ba98a32,ulcer,val,455
+dfu/test/ulcer/ulcer_0456.jpg,Patches/Abnormal(Ulcer)/83.jpg,b166d8cd96d9807524cfe276255d3fe4,ulcer,test,456
+dfu/train/ulcer/ulcer_0457.jpg,Patches/Abnormal(Ulcer)/84.jpg,eb2d5b942085aeb2d1716f6fd33e4db0,ulcer,train,457
+dfu/train/ulcer/ulcer_0458.jpg,Patches/Abnormal(Ulcer)/85.jpg,71d1916bae22836e7b26fbe56cce630c,ulcer,train,458
+dfu/test/ulcer/ulcer_0459.jpg,Patches/Abnormal(Ulcer)/86.jpg,7fe6bd95f1fe2933f656b8afa7268282,ulcer,test,459
+dfu/test/ulcer/ulcer_0460.jpg,Patches/Abnormal(Ulcer)/88.jpg,d01ab44451c51c8d0a4c3451a8a1f01e,ulcer,test,460
+dfu/test/ulcer/ulcer_0461.jpg,Patches/Abnormal(Ulcer)/89.jpg,85b1226b373707d32ca475d36d362f6f,ulcer,test,461
+dfu/train/ulcer/ulcer_0462.jpg,Patches/Abnormal(Ulcer)/9.jpg,77f8dd29632963659ab37378fcd8f75b,ulcer,train,462
+dfu/val/ulcer/ulcer_0463.jpg,Patches/Abnormal(Ulcer)/90.jpg,892cbc7354970a286d22a0da102be11d,ulcer,val,463
+dfu/test/ulcer/ulcer_0464.jpg,Patches/Abnormal(Ulcer)/91.jpg,f5459ccae65258e6b6d300cc5f141686,ulcer,test,464
+dfu/train/ulcer/ulcer_0465.jpg,Patches/Abnormal(Ulcer)/92.jpg,793bb39a6e010edddc99291e0bf40262,ulcer,train,465
+dfu/train/ulcer/ulcer_0466.jpg,Patches/Abnormal(Ulcer)/93.jpg,3a4587c539fee0a56527928b8c4f746c,ulcer,train,466
+dfu/test/ulcer/ulcer_0467.jpg,Patches/Abnormal(Ulcer)/94.jpg,be621fa3fb92b57f88edb39c58f84763,ulcer,test,467
+dfu/train/ulcer/ulcer_0468.jpg,Patches/Abnormal(Ulcer)/95.jpg,97b674c40286decec0e815f1df568a8f,ulcer,train,468
+dfu/train/ulcer/ulcer_0469.jpg,Patches/Abnormal(Ulcer)/96.jpg,82f56fa33436dddac71746d4a35c40a4,ulcer,train,469
+dfu/train/ulcer/ulcer_0470.jpg,Patches/Abnormal(Ulcer)/97.jpg,8027fefcd84c363af4157a843e5fc344,ulcer,train,470
+dfu/train/ulcer/ulcer_0471.jpg,Patches/Abnormal(Ulcer)/98.jpg,4491ed95415a881f5356cc47136169e2,ulcer,train,471
+dfu/train/ulcer/ulcer_0472.jpg,Patches/Abnormal(Ulcer)/99.jpg,34d398418a4a0becfa707a03149d1e9a,ulcer,train,472
+dfu/test/healthy/healthy_0000.jpg,Patches/Normal(Healthy skin)/1.jpg,876f49694c75bb022e38044e44329b1c,healthy,test,0
+dfu/train/healthy/healthy_0001.jpg,Patches/Normal(Healthy skin)/10.jpg,b248a837900c94d377c4482d96889c0e,healthy,train,1
+dfu/train/healthy/healthy_0002.jpg,Patches/Normal(Healthy skin)/100.jpg,56832ba808814aea0ea329316b1c97e8,healthy,train,2
+dfu/train/healthy/healthy_0003.jpg,Patches/Normal(Healthy skin)/101.jpg,80dd3f7521fe823c089d726cfc95a9fb,healthy,train,3
+dfu/train/healthy/healthy_0004.jpg,Patches/Normal(Healthy skin)/102.jpg,1e320ff1188eda43f5832ece8b821e83,healthy,train,4
+dfu/train/healthy/healthy_0005.jpg,Patches/Normal(Healthy skin)/103.jpg,80a4c5c919b8adac1a9ba283fb945633,healthy,train,5
+dfu/val/healthy/healthy_0006.jpg,Patches/Normal(Healthy skin)/104.jpg,fc383488e05a8c90a6c75dda25c29cde,healthy,val,6
+dfu/val/healthy/healthy_0007.jpg,Patches/Normal(Healthy skin)/105.jpg,4c5167872dd54b489cc7298d9a0aefe1,healthy,val,7
+dfu/train/healthy/healthy_0008.jpg,Patches/Normal(Healthy skin)/106.jpg,c377aa7230b3b88cfa8f4c57d78f3248,healthy,train,8
+dfu/val/healthy/healthy_0009.jpg,Patches/Normal(Healthy skin)/107.jpg,f29b45cd8e19bcc5fe6ee157a801a354,healthy,val,9
+dfu/train/healthy/healthy_0010.jpg,Patches/Normal(Healthy skin)/108.jpg,ce8fec50ca78db8b811c06a0b5021f80,healthy,train,10
+dfu/test/healthy/healthy_0011.jpg,Patches/Normal(Healthy skin)/109.jpg,18d63b21ce80495f3f667ff499e77e8d,healthy,test,11
+dfu/train/healthy/healthy_0012.jpg,Patches/Normal(Healthy skin)/11.jpg,4a51c60ea83c5dcb5fb7bf3e20e0b0f7,healthy,train,12
+dfu/train/healthy/healthy_0013.jpg,Patches/Normal(Healthy skin)/110.jpg,52f091913bd67710a4f84845e5c27f81,healthy,train,13
+dfu/train/healthy/healthy_0014.jpg,Patches/Normal(Healthy skin)/111.jpg,7e828f410f8e307b2a1941d9357c7182,healthy,train,14
+dfu/train/healthy/healthy_0015.jpg,Patches/Normal(Healthy skin)/112.jpg,49cb8e73c681d90cbfb03ab80bf7cafd,healthy,train,15
+dfu/train/healthy/healthy_0016.jpg,Patches/Normal(Healthy skin)/113.jpg,8ffa4507f8c89a9f1a15be34e11ba5f1,healthy,train,16
+dfu/train/healthy/healthy_0017.jpg,Patches/Normal(Healthy skin)/114.jpg,ff4fa67438473ee4929a6c82684b7375,healthy,train,17
+dfu/train/healthy/healthy_0018.jpg,Patches/Normal(Healthy skin)/115.jpg,b7d51f5669b91599a175c6d6926f1b8e,healthy,train,18
+dfu/train/healthy/healthy_0019.jpg,Patches/Normal(Healthy skin)/116.jpg,969264b783d076230655b131580afc6c,healthy,train,19
+dfu/train/healthy/healthy_0020.jpg,Patches/Normal(Healthy skin)/117.jpg,279cbbe3ef0bfcf02244d15d9e80e435,healthy,train,20
+dfu/test/healthy/healthy_0021.jpg,Patches/Normal(Healthy skin)/118.jpg,c921504059f37c1ab1da88d139f1c24f,healthy,test,21
+dfu/train/healthy/healthy_0022.jpg,Patches/Normal(Healthy skin)/119.jpg,d249ad272697a52074ffee6a639a7667,healthy,train,22
+dfu/val/healthy/healthy_0023.jpg,Patches/Normal(Healthy skin)/12.jpg,ecbf03dbc719e5b55b03260da6db841d,healthy,val,23
+dfu/train/healthy/healthy_0024.jpg,Patches/Normal(Healthy skin)/120.jpg,585555aecea5b5cda22ed1fcedc312a6,healthy,train,24
+dfu/train/healthy/healthy_0025.jpg,Patches/Normal(Healthy skin)/121.jpg,6ed0fba9cadc415187d42479e35857e2,healthy,train,25
+dfu/train/healthy/healthy_0026.jpg,Patches/Normal(Healthy skin)/122.jpg,6a3f78ea8ad04493ca66174ba52326a0,healthy,train,26
+dfu/train/healthy/healthy_0027.jpg,Patches/Normal(Healthy skin)/123.jpg,27dc04ddb4344a69d6418f899c3e1c4e,healthy,train,35
+dfu/train/healthy/healthy_0028.jpg,Patches/Normal(Healthy skin)/124.jpg,7c68d933e051873c80f65fa7fd347b8d,healthy,train,28
+dfu/train/healthy/healthy_0029.jpg,Patches/Normal(Healthy skin)/125.jpg,4ad2ddec7c15263cd64b776dcdecc0e6,healthy,train,29
+dfu/train/healthy/healthy_0030.jpg,Patches/Normal(Healthy skin)/126.jpg,d5422448fb5294565058f503480ddb46,healthy,train,30
+dfu/test/healthy/healthy_0031.jpg,Patches/Normal(Healthy skin)/127.jpg,44a5538a583dc062f864772c270ca3a4,healthy,test,31
+dfu/test/healthy/healthy_0032.jpg,Patches/Normal(Healthy skin)/129.jpg,2fa4f8cf7048e8dd9491e813e6fc6247,healthy,test,32
+dfu/train/healthy/healthy_0033.jpg,Patches/Normal(Healthy skin)/13.jpg,7a413ff0eb397ab3f94768b97cdac065,healthy,train,33
+dfu/train/healthy/healthy_0034.jpg,Patches/Normal(Healthy skin)/131.jpg,ac7e4115fe78f5678176f55c5ca1689c,healthy,train,34
+dfu/train/healthy/healthy_0035.jpg,Patches/Normal(Healthy skin)/132.jpg,1708d59f298d7712be1258b7d8d5a223,healthy,train,35
+dfu/train/healthy/healthy_0036.jpg,Patches/Normal(Healthy skin)/134.jpg,b249e24842a920efbd6383eefc7e28eb,healthy,train,36
+dfu/train/healthy/healthy_0037.jpg,Patches/Normal(Healthy skin)/135.jpg,60bbbcd9ca0a2968fa967f665f089355,healthy,train,37
+dfu/test/healthy/healthy_0038.jpg,Patches/Normal(Healthy skin)/136.jpg,a9d828d5a693d961fe0be188727dcff1,healthy,test,38
+dfu/train/healthy/healthy_0039.jpg,Patches/Normal(Healthy skin)/137.jpg,0250605e455ad27ace574679fb46d10b,healthy,train,39
+dfu/train/healthy/healthy_0040.jpg,Patches/Normal(Healthy skin)/138.jpg,c426a70e7917093f82f1b235613b680b,healthy,train,40
+dfu/train/healthy/healthy_0041.jpg,Patches/Normal(Healthy skin)/139.jpg,4718df9e734418203b4d02c9dd5c5303,healthy,train,41
+dfu/train/healthy/healthy_0042.jpg,Patches/Normal(Healthy skin)/14.jpg,d801b67ab3fea3f91790c5eda72d76d9,healthy,train,42
+dfu/train/healthy/healthy_0043.jpg,Patches/Normal(Healthy skin)/140.jpg,52dacf1eb4c5d5064521d0875f9c5df3,healthy,train,43
+dfu/train/healthy/healthy_0044.jpg,Patches/Normal(Healthy skin)/141.jpg,dd12e8f5a5071cfd0c255ba99c4730b7,healthy,train,44
+dfu/val/healthy/healthy_0045.jpg,Patches/Normal(Healthy skin)/142.jpg,b5fa8fa430ec75a0eaaa9a21dc5ad71c,healthy,val,45
+dfu/val/healthy/healthy_0046.jpg,Patches/Normal(Healthy skin)/143.jpg,0c063af92d42044316084cc93762936a,healthy,val,46
+dfu/train/healthy/healthy_0047.jpg,Patches/Normal(Healthy skin)/144.jpg,88cba4cf9bbfc8753041739a9376e42e,healthy,train,47
+dfu/train/healthy/healthy_0048.jpg,Patches/Normal(Healthy skin)/145.jpg,585f69ae43a567b34cc265384264a66d,healthy,train,48
+dfu/val/healthy/healthy_0049.jpg,Patches/Normal(Healthy skin)/146.jpg,6ca2dced2fdb5c07c6d2f3a6571e147e,healthy,val,49
+dfu/test/healthy/healthy_0050.jpg,Patches/Normal(Healthy skin)/147.jpg,9a3dc623bad95e1b385441c8b80f786c,healthy,test,50
+dfu/test/healthy/healthy_0051.jpg,Patches/Normal(Healthy skin)/15.jpg,03680bb698bb9c07cae4d5ce5e4edba2,healthy,test,51
+dfu/train/healthy/healthy_0052.jpg,Patches/Normal(Healthy skin)/151.jpg,28b182e7d2f820047fc831323a2fa190,healthy,train,52
+dfu/train/healthy/healthy_0053.jpg,Patches/Normal(Healthy skin)/152.jpg,20906b53de451b2f2c83547ad9d4279f,healthy,train,53
+dfu/val/healthy/healthy_0054.jpg,Patches/Normal(Healthy skin)/153.jpg,c6415071b4b43fc1198a554dc02e1a4a,healthy,val,54
+dfu/train/healthy/healthy_0055.jpg,Patches/Normal(Healthy skin)/154.jpg,38cf50c949ddc34e039725908f41d8b1,healthy,train,55
+dfu/train/healthy/healthy_0056.jpg,Patches/Normal(Healthy skin)/155.jpg,404d7247583467e49258c0c473570ca9,healthy,train,56
+dfu/train/healthy/healthy_0057.jpg,Patches/Normal(Healthy skin)/156.jpg,5c2c6b16acae6df81e2a0db0a67acfb2,healthy,train,57
+dfu/test/healthy/healthy_0058.jpg,Patches/Normal(Healthy skin)/157.jpg,50fac20684fad57734215c1dabeaea5b,healthy,test,58
+dfu/train/healthy/healthy_0059.jpg,Patches/Normal(Healthy skin)/158.jpg,d330e3840dfec10c0d63e9ea571a7db8,healthy,train,59
+dfu/train/healthy/healthy_0060.jpg,Patches/Normal(Healthy skin)/159.jpg,c9162b55f575e01b0bef24a308994305,healthy,train,60
+dfu/train/healthy/healthy_0061.jpg,Patches/Normal(Healthy skin)/160.jpg,cbb01c950dbce4126d0f0c4156be09c2,healthy,train,61
+dfu/train/healthy/healthy_0062.jpg,Patches/Normal(Healthy skin)/161.jpg,537fb8e91f23514a897212a30594ba98,healthy,train,62
+dfu/train/healthy/healthy_0063.jpg,Patches/Normal(Healthy skin)/162.jpg,28bc35bb9dcb6d9697a249792ec4b671,healthy,train,63
+dfu/train/healthy/healthy_0064.jpg,Patches/Normal(Healthy skin)/163.jpg,65cab7a32aae0ed8afbbedf8dccf3e3d,healthy,train,64
+dfu/train/healthy/healthy_0065.jpg,Patches/Normal(Healthy skin)/164.jpg,e80e664affc4ee437369c62057530813,healthy,train,65
+dfu/train/healthy/healthy_0066.jpg,Patches/Normal(Healthy skin)/165.jpg,bb9adc1ef6a42632e07be42655ce8e3e,healthy,train,66
+dfu/test/healthy/healthy_0067.jpg,Patches/Normal(Healthy skin)/166.jpg,891fcfb46001b81003047352129ed370,healthy,test,67
+dfu/test/healthy/healthy_0068.jpg,Patches/Normal(Healthy skin)/167.jpg,6abf8e2161208d44cb2b5575dca2819b,healthy,test,68
+dfu/train/healthy/healthy_0069.jpg,Patches/Normal(Healthy skin)/168.jpg,6cddfc8e05d64e7a07dc8009b3ce7944,healthy,train,69
+dfu/train/healthy/healthy_0070.jpg,Patches/Normal(Healthy skin)/169.jpg,7a0c94fe45847cff4008920d63776d8e,healthy,train,70
+dfu/train/healthy/healthy_0071.jpg,Patches/Normal(Healthy skin)/170.jpg,12e2129fa819a3b12db09e36d5793274,healthy,train,71
+dfu/test/healthy/healthy_0072.jpg,Patches/Normal(Healthy skin)/171.jpg,d83ec13beb27179842a788422fdd07f6,healthy,test,72
+dfu/val/healthy/healthy_0073.jpg,Patches/Normal(Healthy skin)/172.jpg,7d2273127cce2864fe11cd6603cfc3a9,healthy,val,73
+dfu/test/healthy/healthy_0074.jpg,Patches/Normal(Healthy skin)/173.jpg,a068f06f0e88af9b579b12b7e46aa0be,healthy,test,74
+dfu/train/healthy/healthy_0075.jpg,Patches/Normal(Healthy skin)/174.jpg,036204ab556788e0db0a51653de3caaa,healthy,train,75
+dfu/val/healthy/healthy_0076.jpg,Patches/Normal(Healthy skin)/175.jpg,c852376d24df12974e3544b95a8479ef,healthy,val,76
+dfu/val/healthy/healthy_0077.jpg,Patches/Normal(Healthy skin)/176.jpg,c601896444423b829f265f26597b9571,healthy,val,77
+dfu/val/healthy/healthy_0078.jpg,Patches/Normal(Healthy skin)/177.jpg,73fb032f6b192c870fbab99bee833812,healthy,val,78
+dfu/val/healthy/healthy_0079.jpg,Patches/Normal(Healthy skin)/178.jpg,38f90e8b2b059d72934e587f288a720b,healthy,val,79
+dfu/test/healthy/healthy_0080.jpg,Patches/Normal(Healthy skin)/179.jpg,e09640ac5ff3bb5424cb5a6bbf288079,healthy,test,80
+dfu/test/healthy/healthy_0081.jpg,Patches/Normal(Healthy skin)/18.jpg,2844121954d7c35c39d3348f188fa29e,healthy,test,81
+dfu/train/healthy/healthy_0082.jpg,Patches/Normal(Healthy skin)/180.jpg,3b07b7223f26095e8dc67f69abb75a77,healthy,train,82
+dfu/val/healthy/healthy_0083.jpg,Patches/Normal(Healthy skin)/181.jpg,4f636003820534cbe0eba9ef3446ed3d,healthy,val,83
+dfu/train/healthy/healthy_0084.jpg,Patches/Normal(Healthy skin)/182.jpg,70b1edb2686920364cd1835671998ee9,healthy,train,84
+dfu/train/healthy/healthy_0085.jpg,Patches/Normal(Healthy skin)/183.jpg,e3101b5cf290a5fe907c88c1ea7c6b05,healthy,train,85
+dfu/test/healthy/healthy_0086.jpg,Patches/Normal(Healthy skin)/184.jpg,17802b0777a85bcf4e221e19e2a73d05,healthy,test,86
+dfu/train/healthy/healthy_0087.jpg,Patches/Normal(Healthy skin)/185.jpg,2133386221bd059546bbb0ca4a702df9,healthy,train,87
+dfu/train/healthy/healthy_0088.jpg,Patches/Normal(Healthy skin)/186.jpg,bcfbf11716628f02dc99eaf38680372a,healthy,train,88
+dfu/val/healthy/healthy_0089.jpg,Patches/Normal(Healthy skin)/187.jpg,4bfb837fe1fbb2b90f1bf9ccc4c02952,healthy,val,89
+dfu/test/healthy/healthy_0090.jpg,Patches/Normal(Healthy skin)/188.jpg,9f2de3e84363424749a6900883ad4aa5,healthy,test,90
+dfu/train/healthy/healthy_0091.jpg,Patches/Normal(Healthy skin)/189.jpg,15e04dd09763f9af35264a82b8353933,healthy,train,91
+dfu/train/healthy/healthy_0092.jpg,Patches/Normal(Healthy skin)/190.jpg,071529ffe64153184d31026f85ef0da7,healthy,train,92
+dfu/train/healthy/healthy_0093.jpg,Patches/Normal(Healthy skin)/191.jpg,b1c5715ccce3425afeeda0cce4bb58da,healthy,train,95
+dfu/val/healthy/healthy_0094.jpg,Patches/Normal(Healthy skin)/192.jpg,0a5a39c04e45b1e432c9d8a9ff5ad2ff,healthy,val,94
+dfu/train/healthy/healthy_0095.jpg,Patches/Normal(Healthy skin)/193.jpg,fd0122987dc5c2990d11bd958c9b1c91,healthy,train,95
+dfu/train/healthy/healthy_0096.jpg,Patches/Normal(Healthy skin)/194.jpg,9c3b8324687c8e04c0ab491a5cf2f02d,healthy,train,96
+dfu/train/healthy/healthy_0097.jpg,Patches/Normal(Healthy skin)/195.jpg,08fceaa8ce149997eaa29f8025600e2b,healthy,train,97
+dfu/train/healthy/healthy_0098.jpg,Patches/Normal(Healthy skin)/196.jpg,4b50e90f6bea7f1570eca1eaf40f4d80,healthy,train,98
+dfu/test/healthy/healthy_0099.jpg,Patches/Normal(Healthy skin)/197.jpg,3be55d0965493c4754d46678da46e5c3,healthy,test,99
+dfu/train/healthy/healthy_0100.jpg,Patches/Normal(Healthy skin)/198.jpg,f5a4e433776eba3faad8fdbd37a70e9c,healthy,train,100
+dfu/train/healthy/healthy_0101.jpg,Patches/Normal(Healthy skin)/199.jpg,6f058e4b4e2e0be0862be8749587349a,healthy,train,101
+dfu/train/healthy/healthy_0102.jpg,Patches/Normal(Healthy skin)/20.jpg,a82bc66cc1e2bcd9eff8fa130485f65c,healthy,train,102
+dfu/train/healthy/healthy_0103.jpg,Patches/Normal(Healthy skin)/200.jpg,a6578115b19a060e42477d3653939b12,healthy,train,103
+dfu/val/healthy/healthy_0104.jpg,Patches/Normal(Healthy skin)/201.jpg,022c668dc8ee67b00a3c937beed705df,healthy,val,104
+dfu/test/healthy/healthy_0105.jpg,Patches/Normal(Healthy skin)/202.jpg,92b48987c6bfc1a5fc556ca8ea84119b,healthy,test,105
+dfu/val/healthy/healthy_0106.jpg,Patches/Normal(Healthy skin)/203.jpg,c1c4d417a6d7602257b9f32d56aa44d2,healthy,val,106
+dfu/train/healthy/healthy_0107.jpg,Patches/Normal(Healthy skin)/204.jpg,2e6993d9421a70e75677f0f83bf30145,healthy,train,107
+dfu/train/healthy/healthy_0108.jpg,Patches/Normal(Healthy skin)/205.jpg,471a02925fa003063ac2f10a1442b405,healthy,train,108
+dfu/train/healthy/healthy_0109.jpg,Patches/Normal(Healthy skin)/206.jpg,009f4d8a375b04e4f495f2d30bbf4881,healthy,train,109
+dfu/train/healthy/healthy_0110.jpg,Patches/Normal(Healthy skin)/207.jpg,1925f65421bfacef039407e7dfd9b26d,healthy,train,110
+dfu/train/healthy/healthy_0111.jpg,Patches/Normal(Healthy skin)/208.jpg,afa6dab1e69fe649e5f3ee6529bb961a,healthy,train,111
+dfu/train/healthy/healthy_0112.jpg,Patches/Normal(Healthy skin)/209.jpg,09ad9eda76fa3bcd8514d5226dde5e21,healthy,train,112
+dfu/test/healthy/healthy_0113.jpg,Patches/Normal(Healthy skin)/210.jpg,2b347c0a036c4670fb20c11b2c4f8b04,healthy,test,113
+dfu/train/healthy/healthy_0114.jpg,Patches/Normal(Healthy skin)/211.jpg,50c52599737a1e44c7f00ee61bafa1ec,healthy,train,114
+dfu/test/healthy/healthy_0115.jpg,Patches/Normal(Healthy skin)/212.jpg,0fc1922422e6e98e83a61a1a11e981f4,healthy,test,115
+dfu/train/healthy/healthy_0116.jpg,Patches/Normal(Healthy skin)/213.jpg,dd60a6b4110b1c14e364ba40eab82b9c,healthy,train,116
+dfu/train/healthy/healthy_0117.jpg,Patches/Normal(Healthy skin)/214.jpg,e4d19bebfcb93a4dff748ee1ec887dc4,healthy,train,117
+dfu/train/healthy/healthy_0118.jpg,Patches/Normal(Healthy skin)/215.jpg,aa22f1cc3ae3e6d85eb110b9ac37f6c0,healthy,train,118
+dfu/train/healthy/healthy_0119.jpg,Patches/Normal(Healthy skin)/216.jpg,14fc09715648e61855e165573be76778,healthy,train,119
+dfu/train/healthy/healthy_0120.jpg,Patches/Normal(Healthy skin)/217.jpg,5ce6c2d12f10609b1eb2bbbf48bfc901,healthy,train,120
+dfu/train/healthy/healthy_0121.jpg,Patches/Normal(Healthy skin)/218.jpg,79f13c852f2cdf3effbdd610944d554b,healthy,train,121
+dfu/train/healthy/healthy_0122.jpg,Patches/Normal(Healthy skin)/219.jpg,2c549a29b63c04a4434c927d0a1e809e,healthy,train,122
+dfu/val/healthy/healthy_0123.jpg,Patches/Normal(Healthy skin)/220.jpg,684496eea57677366cb07c0bbaa001fe,healthy,val,123
+dfu/train/healthy/healthy_0124.jpg,Patches/Normal(Healthy skin)/221.jpg,40e481e19003a2b12560624528a510bf,healthy,train,124
+dfu/train/healthy/healthy_0125.jpg,Patches/Normal(Healthy skin)/222.jpg,661df2ef9fc7f35a7eb887144bcffaf6,healthy,train,125
+dfu/train/healthy/healthy_0126.jpg,Patches/Normal(Healthy skin)/223.jpg,864ecb25cd57006169fccaf7004c831d,healthy,train,126
+dfu/train/healthy/healthy_0127.jpg,Patches/Normal(Healthy skin)/224.jpg,4317a3482d3810b59ff7c272f1e64e39,healthy,train,127
+dfu/train/healthy/healthy_0128.jpg,Patches/Normal(Healthy skin)/225.jpg,c3893045fc12c1bcfff61c98b947651b,healthy,train,128
+dfu/train/healthy/healthy_0129.jpg,Patches/Normal(Healthy skin)/226.jpg,5b21a4bccfe35d674c360b254cc797b6,healthy,train,129
+dfu/train/healthy/healthy_0130.jpg,Patches/Normal(Healthy skin)/227.jpg,7a9ad2c6a408d1525d1f023713222c2c,healthy,train,130
+dfu/train/healthy/healthy_0131.jpg,Patches/Normal(Healthy skin)/228.jpg,c69ac0e8037c71765029edb54f3147d8,healthy,train,131
+dfu/val/healthy/healthy_0132.jpg,Patches/Normal(Healthy skin)/229.jpg,d536cdfc1ae23210ba62d34598637356,healthy,val,132
+dfu/train/healthy/healthy_0133.jpg,Patches/Normal(Healthy skin)/230.jpg,7aa635a9dc752bdfcae9539cee86db21,healthy,train,133
+dfu/train/healthy/healthy_0134.jpg,Patches/Normal(Healthy skin)/231.jpg,bd664e3deac07d3f9802a5b1f2ebd249,healthy,train,134
+dfu/val/healthy/healthy_0135.jpg,Patches/Normal(Healthy skin)/232.jpg,1e201bff2b42e8d25b7c0e892ef415c1,healthy,val,135
+dfu/train/healthy/healthy_0136.jpg,Patches/Normal(Healthy skin)/233.jpg,6148d4d0e62d818d69ee7119089035c4,healthy,train,136
+dfu/train/healthy/healthy_0137.jpg,Patches/Normal(Healthy skin)/234.jpg,765b631e9fb2e5871ea216278a377324,healthy,train,137
+dfu/train/healthy/healthy_0138.jpg,Patches/Normal(Healthy skin)/235.jpg,a5e30949c7833abe5ef0757066463bee,healthy,train,138
+dfu/train/healthy/healthy_0139.jpg,Patches/Normal(Healthy skin)/236.jpg,cc48c61f90e2c8cf4f2f262b9a4ae02b,healthy,train,139
+dfu/train/healthy/healthy_0140.jpg,Patches/Normal(Healthy skin)/237.jpg,d4dfaa21640944dfdbd91d263e4299f1,healthy,train,140
+dfu/train/healthy/healthy_0141.jpg,Patches/Normal(Healthy skin)/238.jpg,15d0c4b220fe6ee4a85977141b24093c,healthy,train,141
+dfu/test/healthy/healthy_0142.jpg,Patches/Normal(Healthy skin)/239.jpg,af47237aeb4ba2fc0938418bdf88938a,healthy,test,142
+dfu/train/healthy/healthy_0143.jpg,Patches/Normal(Healthy skin)/240.jpg,012a9c1992ae85ae82ba6143eb61f402,healthy,train,143
+dfu/train/healthy/healthy_0144.jpg,Patches/Normal(Healthy skin)/241.jpg,a1553ae5fcc3c61cd94201bf9de230fb,healthy,train,144
+dfu/train/healthy/healthy_0145.jpg,Patches/Normal(Healthy skin)/242.jpg,bd098642813c1b77b11f2e4147848eb1,healthy,train,145
+dfu/train/healthy/healthy_0146.jpg,Patches/Normal(Healthy skin)/243.jpg,49338d6e3c2e857eaeb2d9dc6bfb9e85,healthy,train,146
+dfu/test/healthy/healthy_0147.jpg,Patches/Normal(Healthy skin)/244.jpg,fb43a45b6db0ae5a78bd430cc82e491c,healthy,test,147
+dfu/val/healthy/healthy_0148.jpg,Patches/Normal(Healthy skin)/245.jpg,c139fa3e4bc17af7217959a3873ad65c,healthy,val,148
+dfu/test/healthy/healthy_0149.jpg,Patches/Normal(Healthy skin)/246.jpg,e796f5cf7cbb8bcf86877fc5fe80e03e,healthy,test,149
+dfu/train/healthy/healthy_0150.jpg,Patches/Normal(Healthy skin)/247.jpg,c92be4325c586f9749e153464a7924d0,healthy,train,150
+dfu/train/healthy/healthy_0151.jpg,Patches/Normal(Healthy skin)/248.jpg,faf851cbc5b318e591b777ec714622d4,healthy,train,151
+dfu/train/healthy/healthy_0152.jpg,Patches/Normal(Healthy skin)/249.jpg,d96dbef0d5a4ac225ee52deb9117c65e,healthy,train,152
+dfu/train/healthy/healthy_0153.jpg,Patches/Normal(Healthy skin)/250.jpg,a17813d251ffcc3fe1ac32f9bd9d16fc,healthy,train,153
+dfu/train/healthy/healthy_0154.jpg,Patches/Normal(Healthy skin)/251.jpg,26181f1ed2bfd3a613957c913b2e11a8,healthy,train,154
+dfu/train/healthy/healthy_0155.jpg,Patches/Normal(Healthy skin)/252.jpg,d412b068d1fd9154f18a3f77f1cb9924,healthy,train,155
+dfu/train/healthy/healthy_0156.jpg,Patches/Normal(Healthy skin)/253.jpg,21a9b1ac125e766a594c5bd859bfcfa0,healthy,train,156
+dfu/train/healthy/healthy_0157.jpg,Patches/Normal(Healthy skin)/254.jpg,8e80a04972ff2acf968ffd1e05654694,healthy,train,157
+dfu/train/healthy/healthy_0158.jpg,Patches/Normal(Healthy skin)/255.jpg,5e8f60e0ce6bc18d14b0cd2e558b2b9d,healthy,train,158
+dfu/train/healthy/healthy_0159.jpg,Patches/Normal(Healthy skin)/256.jpg,61c9c53cb6cc1fc1c7b7ff5fdac29809,healthy,train,159
+dfu/train/healthy/healthy_0160.jpg,Patches/Normal(Healthy skin)/257.jpg,4aea499024ea2d4bc8688380f1593f17,healthy,train,160
+dfu/test/healthy/healthy_0161.jpg,Patches/Normal(Healthy skin)/258.jpg,7a2c4f1ddf10c23dcba23cad827eba66,healthy,test,161
+dfu/train/healthy/healthy_0162.jpg,Patches/Normal(Healthy skin)/259.jpg,f7ef4593ba268a1af437ad12fcc00d57,healthy,train,162
+dfu/train/healthy/healthy_0163.jpg,Patches/Normal(Healthy skin)/260.jpg,b9d385bab0dd2a3833ad9582cd3c68f7,healthy,train,163
+dfu/train/healthy/healthy_0164.jpg,Patches/Normal(Healthy skin)/261.jpg,40b6cf19231375bce53fad3f5862bffa,healthy,train,164
+dfu/train/healthy/healthy_0165.jpg,Patches/Normal(Healthy skin)/262.jpg,452675be88d1f3384718ed5f9b4baf91,healthy,train,165
+dfu/test/healthy/healthy_0166.jpg,Patches/Normal(Healthy skin)/263.jpg,aca69e3ad78bbbd7d1696f1c17df89d4,healthy,test,166
+dfu/train/healthy/healthy_0167.jpg,Patches/Normal(Healthy skin)/264.jpg,f77cabcd605e982fb5b79dc11b781969,healthy,train,167
+dfu/train/healthy/healthy_0168.jpg,Patches/Normal(Healthy skin)/265.jpg,3e7834e4c58baa76d08ec57fed8a6c10,healthy,train,168
+dfu/train/healthy/healthy_0169.jpg,Patches/Normal(Healthy skin)/266.jpg,8d30aa5e7218915f463851a71a48f2c2,healthy,train,169
+dfu/train/healthy/healthy_0170.jpg,Patches/Normal(Healthy skin)/267.jpg,67b4e5b82375d3e60db52a6adf482288,healthy,train,170
+dfu/train/healthy/healthy_0171.jpg,Patches/Normal(Healthy skin)/268.jpg,745ded43ebf45a033e165b81fee4157a,healthy,train,171
+dfu/val/healthy/healthy_0172.jpg,Patches/Normal(Healthy skin)/269.jpg,d9b6d34372de66631a47008e447ffb2c,healthy,val,172
+dfu/train/healthy/healthy_0173.jpg,Patches/Normal(Healthy skin)/27.jpg,676312f7ef98bde75b21d8eedb9fccca,healthy,train,173
+dfu/train/healthy/healthy_0174.jpg,Patches/Normal(Healthy skin)/270.jpg,b9d22bb47534248832d87671232b5275,healthy,train,174
+dfu/test/healthy/healthy_0175.jpg,Patches/Normal(Healthy skin)/271.jpg,42fefa591aca156ad51d7ee2a3f5ddbd,healthy,test,175
+dfu/train/healthy/healthy_0176.jpg,Patches/Normal(Healthy skin)/272.jpg,7b15469c029062142ce4986d7457bf34,healthy,train,176
+dfu/test/healthy/healthy_0177.jpg,Patches/Normal(Healthy skin)/273.jpg,75ebbe44a678ead3647a241c020641ac,healthy,test,177
+dfu/train/healthy/healthy_0178.jpg,Patches/Normal(Healthy skin)/274.jpg,0050c4e2d8d82d99589bce8abac7ea49,healthy,train,178
+dfu/train/healthy/healthy_0179.jpg,Patches/Normal(Healthy skin)/275.jpg,af5e182a1e35c2148a12bc1bb4d2509b,healthy,train,179
+dfu/test/healthy/healthy_0180.jpg,Patches/Normal(Healthy skin)/276.jpg,a48863d8f6ba2cde6a0ea2d363293f1b,healthy,test,180
+dfu/train/healthy/healthy_0181.jpg,Patches/Normal(Healthy skin)/277.jpg,87a40ab1972c7f6177ac6bbb73fd584c,healthy,train,181
+dfu/train/healthy/healthy_0182.jpg,Patches/Normal(Healthy skin)/278.jpg,a3c872471ebe10674bbc95c4b5b5e663,healthy,train,182
+dfu/val/healthy/healthy_0183.jpg,Patches/Normal(Healthy skin)/279.jpg,e21d19c589892728c4dce39114aa9682,healthy,val,183
+dfu/train/healthy/healthy_0184.jpg,Patches/Normal(Healthy skin)/28.jpg,36bb190d70a93d25d14e287a5a2e7946,healthy,train,184
+dfu/train/healthy/healthy_0185.jpg,Patches/Normal(Healthy skin)/280.jpg,c755f84674a6e2852a73a5b6dc1eac58,healthy,train,185
+dfu/val/healthy/healthy_0186.jpg,Patches/Normal(Healthy skin)/286.jpg,e5a7c44e56d6baf2192a390b6f52e8f5,healthy,val,186
+dfu/train/healthy/healthy_0187.jpg,Patches/Normal(Healthy skin)/29.jpg,0dabc27021db14867048b060a20b0b3c,healthy,train,187
+dfu/train/healthy/healthy_0188.jpg,Patches/Normal(Healthy skin)/311.jpg,7e3502da21f0d3fe3dff1b55509009db,healthy,train,188
+dfu/train/healthy/healthy_0189.jpg,Patches/Normal(Healthy skin)/315 - Copy.jpg,ffab68a79d846d8d43505db2dd96f6c3,healthy,train,189
+dfu/val/healthy/healthy_0190.jpg,Patches/Normal(Healthy skin)/316 - Copy.jpg,d6c9dc8957e62e10dcc939a009e03b46,healthy,val,190
+dfu/train/healthy/healthy_0191.jpg,Patches/Normal(Healthy skin)/318 - Copy.jpg,c4c5484589e4e489c609aeb55ac94d90,healthy,train,191
+dfu/train/healthy/healthy_0192.jpg,Patches/Normal(Healthy skin)/319.jpg,d64af6f99c19e6a07dafbe38dfcf1b5e,healthy,train,192
+dfu/train/healthy/healthy_0193.jpg,Patches/Normal(Healthy skin)/320.jpg,eaee71ae7394bf767377aa7014b2f148,healthy,train,193
+dfu/train/healthy/healthy_0194.jpg,Patches/Normal(Healthy skin)/321 - Copy.jpg,51d08f83328cebe2a82c01de63032e05,healthy,train,194
+dfu/train/healthy/healthy_0195.jpg,Patches/Normal(Healthy skin)/322 - Copy.jpg,43f052247bd11d9f7874cf44c7a9abc0,healthy,train,195
+dfu/train/healthy/healthy_0196.jpg,Patches/Normal(Healthy skin)/323 - Copy.jpg,2c378c01d38329bd2078169cced1700b,healthy,train,196
+dfu/train/healthy/healthy_0197.jpg,Patches/Normal(Healthy skin)/324.jpg,2b3e1e0e1bd7d3aa297335b036151007,healthy,train,197
+dfu/train/healthy/healthy_0198.jpg,Patches/Normal(Healthy skin)/325 - Copy.jpg,0bf881eaf5c1e57ef772ccf5233d69e5,healthy,train,198
+dfu/test/healthy/healthy_0199.jpg,Patches/Normal(Healthy skin)/326.jpg,0131f5ef4fb42e6944e684d2838b3828,healthy,test,199
+dfu/train/healthy/healthy_0200.jpg,Patches/Normal(Healthy skin)/329.jpg,43a3ca224fbde8c44d7f1bac813acbd6,healthy,train,200
+dfu/train/healthy/healthy_0201.jpg,Patches/Normal(Healthy skin)/330.jpg,11f2111f777e648e0546b091797578f7,healthy,train,201
+dfu/val/healthy/healthy_0202.jpg,Patches/Normal(Healthy skin)/331 - Copy.jpg,7c847bc86ee32aa7e2501753901979b9,healthy,val,202
+dfu/train/healthy/healthy_0203.jpg,Patches/Normal(Healthy skin)/332.jpg,dba1f0e96caa90935240a6423f5870b8,healthy,train,203
+dfu/train/healthy/healthy_0204.jpg,Patches/Normal(Healthy skin)/336.jpg,478e292c6854fbebaff20d591fd24ba1,healthy,train,204
+dfu/test/healthy/healthy_0205.jpg,Patches/Normal(Healthy skin)/337.jpg,f27cd239ca1b8d9b20f14621743f2d15,healthy,test,205
+dfu/train/healthy/healthy_0206.jpg,Patches/Normal(Healthy skin)/339.jpg,4870ce16da2a8ce52cb0b6853f07f5e8,healthy,train,206
+dfu/train/healthy/healthy_0207.jpg,Patches/Normal(Healthy skin)/341.jpg,1877a51edcc395e1abb937ce33e2c39e,healthy,train,207
+dfu/train/healthy/healthy_0208.jpg,Patches/Normal(Healthy skin)/342.jpg,bb199a4b432822b311b66797ffc5c9f8,healthy,train,208
+dfu/train/healthy/healthy_0209.jpg,Patches/Normal(Healthy skin)/343.jpg,717d547cae149ee2bc8228afdd278e40,healthy,train,209
+dfu/test/healthy/healthy_0210.jpg,Patches/Normal(Healthy skin)/344.jpg,c71ff36c9044e9e61fdfb121ec284b7c,healthy,test,210
+dfu/train/healthy/healthy_0211.jpg,Patches/Normal(Healthy skin)/345.jpg,70233f4b6c43e5008b6447fc2f2976d6,healthy,train,211
+dfu/train/healthy/healthy_0212.jpg,Patches/Normal(Healthy skin)/346.jpg,6dbfa51faa0c6265df7263010c548436,healthy,train,212
+dfu/val/healthy/healthy_0213.jpg,Patches/Normal(Healthy skin)/347.jpg,2f32740c8a57a218cd05813677e696ee,healthy,val,213
+dfu/train/healthy/healthy_0214.jpg,Patches/Normal(Healthy skin)/349.jpg,edf6ce5c5f6cb294d04f9c4b26e8a01d,healthy,train,214
+dfu/train/healthy/healthy_0215.jpg,Patches/Normal(Healthy skin)/350.jpg,b1dfc10f1e19367ffc16331f0efe19d7,healthy,train,215
+dfu/train/healthy/healthy_0216.jpg,Patches/Normal(Healthy skin)/353.jpg,5ee0d290ba658301f009f60e14b9d9ca,healthy,train,216
+dfu/val/healthy/healthy_0217.jpg,Patches/Normal(Healthy skin)/354.jpg,3fd2e736dff1b5a4a7566c880b0b4747,healthy,val,217
+dfu/train/healthy/healthy_0218.jpg,Patches/Normal(Healthy skin)/355.jpg,a2a9122efdd1c2bb58ab0564634b2e3b,healthy,train,218
+dfu/train/healthy/healthy_0219.jpg,Patches/Normal(Healthy skin)/358.jpg,e14c8e825625e3e675f9fbb59e1e41e8,healthy,train,219
+dfu/test/healthy/healthy_0220.jpg,Patches/Normal(Healthy skin)/359.jpg,33e6e04c442af427673384ba25dbe203,healthy,test,220
+dfu/train/healthy/healthy_0221.jpg,Patches/Normal(Healthy skin)/361.jpg,12635215917f80623527d28594fa83d8,healthy,train,221
+dfu/train/healthy/healthy_0222.jpg,Patches/Normal(Healthy skin)/362.jpg,ca7430cb4d5a0805feecd3a1d82405fb,healthy,train,222
+dfu/val/healthy/healthy_0223.jpg,Patches/Normal(Healthy skin)/363.jpg,ba7c09b6c02c804b0b58082a371424e3,healthy,val,223
+dfu/test/healthy/healthy_0224.jpg,Patches/Normal(Healthy skin)/366.jpg,d44b9cc4eda7468298be124af81e9599,healthy,test,224
+dfu/val/healthy/healthy_0225.jpg,Patches/Normal(Healthy skin)/368.jpg,dd8f7c4a8b014b4608b8edc203c212c8,healthy,val,225
+dfu/train/healthy/healthy_0226.jpg,Patches/Normal(Healthy skin)/370.jpg,e455e2c4f6075044adcee501efa409fd,healthy,train,226
+dfu/val/healthy/healthy_0227.jpg,Patches/Normal(Healthy skin)/40.jpg,b848ef819e92dc55f46e39e7d87f41ba,healthy,val,227
+dfu/test/healthy/healthy_0228.jpg,Patches/Normal(Healthy skin)/41.jpg,6f9a3a1d978ec2b5328d49f8ba48aa67,healthy,test,228
+dfu/train/healthy/healthy_0229.jpg,Patches/Normal(Healthy skin)/43.jpg,be3186a89be83e2620eb6f98f93480fe,healthy,train,229
+dfu/val/healthy/healthy_0230.jpg,Patches/Normal(Healthy skin)/44.jpg,8d85d962890ef62932c7ae3c7aaef0e5,healthy,val,230
+dfu/train/healthy/healthy_0231.jpg,Patches/Normal(Healthy skin)/45.jpg,89cd2aea21166caa362d9cd2cb437a4a,healthy,train,231
+dfu/val/healthy/healthy_0232.jpg,Patches/Normal(Healthy skin)/55.jpg,afd62bd01d95d73e77c24c9674134167,healthy,val,232
+dfu/val/healthy/healthy_0233.jpg,Patches/Normal(Healthy skin)/59.jpg,40a491504e1d9af2646b0d429cdd14af,healthy,val,233
+dfu/train/healthy/healthy_0234.jpg,Patches/Normal(Healthy skin)/61.jpg,5fbc53ccccbe59e253cd2647a897eea9,healthy,train,234
+dfu/test/healthy/healthy_0235.jpg,Patches/Normal(Healthy skin)/79.jpg,c1f56d2a91a2e6ef2c6c1173b210e7a1,healthy,test,235
+dfu/val/healthy/healthy_0236.jpg,Patches/Normal(Healthy skin)/85.jpg,a40960aa3568448801a4bee3d6c14aea,healthy,val,236
+dfu/train/healthy/healthy_0237.jpg,Patches/Normal(Healthy skin)/88.jpg,e43926952da916d036269f096f7afa10,healthy,train,237
+dfu/train/healthy/healthy_0238.jpg,Patches/Normal(Healthy skin)/89.jpg,91d31ce3d72ec8ddc4f7ca367aeea641,healthy,train,238
+dfu/train/healthy/healthy_0239.jpg,Patches/Normal(Healthy skin)/90.jpg,da66f68c46925d18e3bef9b97f961211,healthy,train,239
+whole_foot_ulcer/original/original_0000.jpg,Original Images/1.jpg,80a57b0c9f43c57f91abe0bbb88256c0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0001.png,Original Images/1.png,932f20036d9f2a8bf85fb4c6b59f6b84,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0002.jpg,Original Images/10.jpg,d8478d68bd017be512e074d1262f7a7d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0003.jpg,Original Images/1054877509612379438.jpg,504fcc81907015af9c60fdae18ea0b2d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0004.jpg,Original Images/1076771990506636278.jpg,fa43c2badfaec74936c5833450433565,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0005.jpg,Original Images/11.jpg,f7767740c6e4de0b6875ce1d9367a2c3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0006.jpg,Original Images/12.jpg,f3af9331af55384296396dadca852e3d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0007.jpg,Original Images/13.jpg,4eb6c12fc73b27f51c991409cbcf216c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0008.jpg,Original Images/14.jpg,0afc36c0543d17c7ea5aedd8e3fa51ba,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0009.jpg,Original Images/1430965400006561945.jpg,c1d17aaca6bd09672f6e2e4095488300,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0010.jpg,Original Images/15.jpg,44a904b96e99f521704c5ebb6526d49f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0011.jpg,Original Images/16.jpg,9f8328be37809b68636ab321bb7ce399,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0012.jpg,Original Images/17.JPG,1b186de96a052b5f28465214f8db1e2b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0013.jpg,Original Images/18.jpg,3d0ad399463b2a0a106f77e8fd7f9874,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0014.jpg,Original Images/19.jpg,2f2897c3c8aa82a42ae75dcb133a8659,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0015.jpg,Original Images/2 (2).jpg,76084402f7fff7ce46662a6e7c3f12ed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0016.jpg,Original Images/2.jpg,5ea11f8f11ca2c55e81e94709e88c716,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0017.png,Original Images/2.png,473415d49d39a3c1ff2f72421d1fcd0b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0018.jpg,Original Images/20.jpg,5fe902a6d37bda7aec8f3e86ea359c44,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0019.jpg,Original Images/21.jpg,3523fea52b05ab123b2b24b7d89b0d4d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0020.jpg,Original Images/2100472819858240689.jpg,441ddc09342894e9051bb14292ae4b21,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0021.jpg,Original Images/2120045598224772295.jpg,27f8b017102e7038bdda80a1a42631ec,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0022.jpg,Original Images/2166365910321328840.jpg,bb61ccdd6c57e3b4d6d99502628a06a2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0023.jpg,Original Images/22.JPG,3641c6fa539d140d0a9bb6172afa88a9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0024.jpg,Original Images/2248535364383155415.jpg,0935b87dfba40ca6587e2c9e8dd582fd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0025.jpg,Original Images/23.jpg,cdeb06559368794ff182fca32000e6e4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0026.jpg,Original Images/2331076783926122268.jpg,f60f8544f1b5861418d21478b1db3bf4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0027.jpg,Original Images/24.jpg,b46b4f844beb423ab03955d8331bf153,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0028.jpg,Original Images/25.jpg,4be89f38e1b790b3329876bc0174f791,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0029.jpg,Original Images/254523_439097456171562_1128600796_n.jpg,d520f60559b733316f08066d015e1d60,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0030.jpg,Original Images/26.jpg,6fcc11af6bfabfc7f40a349899f00d40,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0031.jpg,Original Images/27.jpg,a1243aeabeab715a951e445edb624a4a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0032.jpg,Original Images/28.jpg,88dd29588ddacff1e17998dc193cd39d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0033.jpg,Original Images/29.jpg,a4e4677b592834e5662891dcb85f55b6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0034.jpg,Original Images/3 (2).jpg,49875402d289142937460681c74ded48,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0035.jpg,Original Images/3.jpg,3ef18b52d31da40f3f8536031123f1ce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0036.png,Original Images/3.png,3b122ee4460a63b39e45fe920fe0ffca,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0037.jpg,Original Images/30.jpg,409a03be779ee78f417072794cade816,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0038.jpg,Original Images/3013862228767377321.jpg,74a120d674fd02d9f5a6022a5e93c679,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0039.jpg,Original Images/301502_439096869504954_1816155530_n.jpg,04a13a6f645e5b265621584c7f778d40,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0040.jpg,Original Images/31.jpg,da0c58ff49b8deea24d7194ac0bcdba9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0041.jpg,Original Images/32.jpg,cb0cb24532578b129739303b4f415efa,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0042.jpg,Original Images/33.jpg,1946c7c9643bbfa6923f27d9f68d076e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0043.jpg,Original Images/34.JPG,0bb209860b40785b53f17cddc01d1353,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0044.jpg,Original Images/3460354257920857474.jpg,c579e8041d69a17a7092aa1b5e220f4d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0045.jpg,Original Images/35.jpg,aec8f9233bcaaa564b65198d44c28ed6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0046.jpg,Original Images/36.jpg,9c605ad5ab93dbb6d1326a5751d9dcbe,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0047.jpg,Original Images/3698745687576686280.jpg,97fc56fe82d458bbbe5669527278621e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0048.jpg,Original Images/37.jpg,61a1155b000493a4e4f0af57d197eb8b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0049.jpg,Original Images/374382_439097302838244_616116898_n.jpg,01b74990bdc1ac2251a99cd63d56f259,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0050.jpg,Original Images/38.JPG,4a5f3f4191b9d098cab7ae7ca9b8e64e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0051.jpg,Original Images/3849135830295494223.jpg,83a5c53eda7752e4488f1135e35aaf20,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0052.jpg,Original Images/39.jpg,f19b854c74cba65e94359e737c829afc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0053.jpg,Original Images/4.jpg,9e17b699086e9fb10b15a6df2f12959f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0054.png,Original Images/4.png,6fea4d0ef69d7561b9ceb23941862f6d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0055.jpg,Original Images/40.jpg,8f31566b51c598a230c13e0bf8262fb9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0056.jpg,Original Images/40028797_951340565052511_6248779048873361408_n.jpg,a14671bbdc89116ce7a1584ab29e84ce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0057.jpg,Original Images/40058516_281069489386956_2617358048049496064_n.jpg,293f3f4e010982c49f9510de44d90856,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0058.jpg,Original Images/40100061_529428137498855_850798648714330112_n.jpg,1005855ba2f787fff167349825993b22,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0059.jpg,Original Images/40100070_680143972353035_3819643939661545472_n.jpg,0c77b797978802cc3ac630786a7143ac,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0060.jpg,Original Images/40102024_1872496076152851_2833052289202126848_n.jpg,26e6866f71741177660bc6d2871b5b8a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0061.jpg,Original Images/40111620_512775102497985_2972172627881230336_n.jpg,fe894c5b20352f27a6ec249677a68395,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0062.jpg,Original Images/40112747_2192041194373899_7270408969519104000_n.jpg,a03eadefe2cf1a40ef150a731d02d480,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0063.jpg,Original Images/40114337_2155498331385904_4730891749101142016_n.jpg,40cb2211828b7ca35176121f073a2d7d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0064.jpg,Original Images/40114739_930696397117211_8663736780278726656_n.jpg,0074caeba2657fd047fea4f6837f48a4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0065.jpg,Original Images/40116280_2131550607163470_7835917413483806720_n.jpg,95e720104ba3eba768d20af67bd06105,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0066.jpg,Original Images/40122541_323962865037457_6905035766640934912_n.jpg,102584293f2125359904d75954c66e9a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0067.jpg,Original Images/40129674_237308763622443_2401877807937355776_n.jpg,bf2d8c9c29d218f40e3ff753e070a7c0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0068.jpg,Original Images/40137890_269878540526898_3348610881989640192_n.jpg,fdb0739e58e1440f70cbaf68f5ea28e1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0069.jpg,Original Images/40139050_685559721842812_6825745043949617152_n.jpg,de98245c289bf5f152cf2431ca623772,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0070.jpg,Original Images/40139648_328648607701012_4716641386915430400_n.jpg,0512507aa970516abf85de12d16a5093,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0071.jpg,Original Images/40141547_284116888846742_3137652812943458304_n.jpg,e2b5c0aef61b9e7e500585fb344f0819,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0072.jpg,Original Images/40142146_273586783471270_7001044211445268480_n.jpg,6a75f146a031309c8e61c1c4152b97a6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0073.jpg,Original Images/40145541_244486966209794_1973029927636697088_n.jpg,4ff1400dfdcf5c8d7df9f371036de631,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0074.jpg,Original Images/40145569_722511494772907_3583758047933104128_n.jpg,45f292dea66540abd985f0f8d482fd30,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0075.jpg,Original Images/40152198_324618121608506_490743860889124864_n.jpg,7ae73daf3a5077fc7e9fda4912d904b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0076.jpg,Original Images/40152324_676265276071443_3891772576753516544_n.jpg,50fec3cd423224f8f1d376b167d58380,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0077.jpg,Original Images/40158037_506977779774764_3071165572445110272_n.jpg,863dc9d81bad03b529046027c83812c0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0078.jpg,Original Images/40158421_449891638854805_1632192867898228736_n.jpg,120e247ba1eeac5e3b5320816a52f0ac,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0079.jpg,Original Images/40160114_561447687605812_704463112870297600_n.jpg,d95185d093f07fb306e138163a94f99c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0080.jpg,Original Images/40160148_1009679235868898_597659929192431616_n.jpg,61ee6fa8200c7aad75045c58dadb360f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0081.jpg,Original Images/40161743_470925433411584_5592644707608952832_n.jpg,62ef23d39e4e5af207ac0177bf2ca8db,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0082.jpg,Original Images/40202761_2200092363606091_776051438781464576_n (1).jpg,88f50c4741b76b54a24a639c18321760,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0083.jpg,Original Images/40215272_481705972328238_3946081626462617600_n.jpg,251545b55b0572d42fcb40ca32a75cc9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0084.jpg,Original Images/40228450_2037623212939851_3496508368590209024_n.jpg,dcd72aa01b6f5cb24d8a935655a09fdc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0085.jpg,Original Images/40233537_608439979551518_67612844052447232_n.jpg,42b08e85b1ffc12b60475b1244d299a4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0086.jpg,Original Images/40233571_252687522242453_978256712370749440_n.jpg,b808dfb42fda910859355467da809d05,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0087.jpg,Original Images/40234212_2207900922822299_5921388664155275264_n.jpg,21e6c6062553d2580b369a39fad439ce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0088.jpg,Original Images/40258795_1346050688830912_1791840130890203136_n.jpg,018c3d8b071198ebd4e2e8bb80bf8524,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0089.jpg,Original Images/40282914_2086264411689589_9196527000901124096_n.jpg,12eb61541f7b9817d88eacf1e3e34ede,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0090.jpg,Original Images/40314955_1935276476531919_5633947462474399744_n.jpg,a04834ef5d8f31e6c3aa5e0ee9ed9a85,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0091.jpg,Original Images/40326668_1042551515918758_6846386046888837120_n.jpg,b4cc3450c6d56859432b2e4452dd709c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0092.jpg,Original Images/4039916766432702719.jpg,67c2aa979d21e421a6df723e0b0aec9a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0093.jpg,Original Images/404949128851572507.jpg,4e71e41e2189dbabddb8416daacb22cf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0094.jpg,Original Images/40684615_299807990608690_1229482346084827136_n.jpg,23473f81c0323395fbf85560af044ae7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0095.jpg,Original Images/40943308_459418787874895_7749403947370020864_n.jpg,e1ffd0f556d245b87ed45c1e2cdac74e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0096.jpg,Original Images/41.jpg,0d7976a3b10dcb88d8a0882d6b6d744a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0097.jpg,Original Images/41040158_361581324382392_357989346642493440_n.jpg,fbc8d8749910bbfefe854d4d4540b00e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0098.jpg,Original Images/42.jpg,eacb351d499939f9a48b24878885de65,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0099.jpg,Original Images/43.jpg,0bd5f67c114d498af1762071f39fc3ac,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0100.jpg,Original Images/44.jpg,4dbbb03244d915b0951390be78fcf7f6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0101.jpg,Original Images/4493578528152659698.jpg,4b184813024e3239e13dcb3a4bb24f7c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0102.jpg,Original Images/45.jpg,a74401a60b123a9c9ad2b1482328dc93,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0103.jpg,Original Images/4544301067582589520.jpg,65e83e2584fbc7e3692756bace441364,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0104.jpg,Original Images/46.jpg,a7f3ed4c0a0c8f44f42da59ee4de6ced,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0105.jpg,Original Images/4682576138405030872.jpg,17b373411ee8a38f81ff129583020aab,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0106.jpg,Original Images/4686223241583583502.jpg,8291b3e59e7be24204ece1b789ba7b46,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0107.jpg,Original Images/47.jpg,93575b10bcafde07d0d612d87aca4634,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0108.jpg,Original Images/48.jpg,25d4b9747498c4e522f64a30553d9007,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0109.jpg,Original Images/49.JPG,a2b69a794e626c4507f3626ca7709409,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0110.jpg,Original Images/4916270068439552632.jpg,d3f926cf2709930b328b42c18b3bed9f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0111.jpg,Original Images/5.jpg,204dbd0633c87028fc8be86cc1907acf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0112.png,Original Images/5.png,8e7b6490a35e121567a3c28b5af8c042,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0113.jpg,Original Images/50.JPG,ac2f08bb7d91c1d6e0eecdbb52161959,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0114.jpg,Original Images/51.jpg,7452926c90a85d95ec18675134ef4fa0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0115.jpg,Original Images/51333509_426297717912233_2068367120592273408_n.jpg,3b2ccb3369c40aaee1a12785793f1bc1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0116.jpg,Original Images/51361417_390073928235564_6976026271759204352_n.jpg,931128ea17ad0cd58838bc462ad41905,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0117.jpg,Original Images/51434285_972754406251789_5931771700348715008_n.jpg,8fb51d5bb8bdde4eb3215287e880230a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0118.jpg,Original Images/51567868_1024401847743690_2713987841477574656_n.jpg,bb549f11b6fb05ed88ef14f9db4aa3d0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0119.jpg,Original Images/51603050_631379107291077_7939632421186568192_n (1).jpg,93e022980a8a93d2ad86a715f8970715,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0120.jpg,Original Images/51608202_540873169654642_8922852337635033088_n.jpg,536cd30fc3d1ae836075445b0d10d0be,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0121.jpg,Original Images/51658825_2085124721595527_5212553583815294976_n.jpg,fbd2a30e9122e6a609ce7e3125746c58,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0122.jpg,Original Images/51664948_353656301890219_8952929980724019200_n.jpg,55a1ebaf1715b740ab62e8fec1d8b813,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0123.jpg,Original Images/51675451_800582506943762_1704939503539453952_n.jpg,53e06d320d7e5de45514f8ca04e6e285,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0124.jpg,Original Images/51677707_318598352100507_1141860632379785216_n.jpg,1698ad3416575e015a41abfc90541bd5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0125.jpg,Original Images/5167991403605347967.jpg,d0a51dfc92b9f2d0e352fd42d9e1b2ff,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0126.jpg,Original Images/51682765_394214241345105_6740431475734216704_n.jpg,05f9050e5773bcfad013544a2a510780,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0127.jpg,Original Images/51689193_522751128217477_714138566086623232_n.jpg,04bd48f47f5b9f8088c4e2cada874f4e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0128.jpg,Original Images/51692372_2254313728154951_4357764987792392192_n.jpg,d4dba392242fe581752d38a44b26ab84,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0129.jpg,Original Images/51716688_2323852047665716_1256992870041124864_n.jpg,5c190a7a021abafcaa440b7af55bb1b4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0130.jpg,Original Images/51720810_758956971142287_7952566388780957696_n.jpg,3952179af7fe16d343e82bbc13d04869,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0131.jpg,Original Images/51730857_2553003918104690_4228732071297679360_n.jpg,53c9aacbad359d4021a117d4b46f5a08,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0132.jpg,Original Images/51747317_817848398551001_8819094917130223616_n.jpg,dae617c2b20eb8980c099edda401b489,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0133.jpg,Original Images/51747343_2030908093673796_1552613274296516608_n.jpg,ed4413365c3ff6c7b84c978caff73533,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0134.jpg,Original Images/51754591_2131917850178589_3095084442885029888_n.jpg,139bb85765aa5175420c1b146e400ad2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0135.jpg,Original Images/51758582_415577519214366_6109635929687719936_n.jpg,65d6196d19b842e4a77a597473cb9893,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0136.jpg,Original Images/51758604_536049470222332_2162260324068098048_n.jpg,abf4bfb7eeb4c5e1fd43a45c5dd27677,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0137.jpg,Original Images/51759656_378276979636564_4642156840002519040_n.jpg,9772ccbac23c08b58b3508c1c431def9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0138.jpg,Original Images/51767686_476700676197326_7091932960743489536_n.jpg,2ec1023316852044eff5ecf9419012dc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0139.jpg,Original Images/51768447_623677341391977_766185130103406592_n.jpg,b5bf8617d54aeee6833a57e854e20322,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0140.jpg,Original Images/51769677_646861145773446_5466967758300250112_n.jpg,4672df11e9a5e5850f335829f7b7c2a2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0141.jpg,Original Images/51769731_2221636438091228_58097593116262400_n.jpg,87e39766f647fb4c39643cf611c6d894,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0142.jpg,Original Images/51775219_404847317015532_202993206814572544_n.jpg,a4480034109128d5e9111638ce917ee0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0143.jpg,Original Images/51779240_262309301386242_3005011501149847552_n.jpg,f59d698fa6632a37699a8dc22f5160ed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0144.jpg,Original Images/51781087_412031686046224_3554042230069002240_n.jpg,bfbc7a8f664ff9899ad4409ac4874150,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0145.jpg,Original Images/51781295_368915057023205_2944666510561378304_n.jpg,9a686d75f0a97e29af388a5b9992b56e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0146.jpg,Original Images/51782168_402619400511453_6551872988281569280_n.jpg,8e697c843734cd0a450ea1e15b63c0b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0147.jpg,Original Images/51783571_1934254266684087_6944160535000645632_n.jpg,01f932d0d4ecdb4e028fe30c48be4ccf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0148.jpg,Original Images/51785915_589212104928718_1047173770487267328_n.jpg,ed459ac77087f7daa5ddcca6fc273b0a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0149.jpg,Original Images/51793334_1180076592168559_694132724385972224_n.jpg,40bfa514a22bf17c152271db87191811,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0150.jpg,Original Images/51794166_799170277109280_3033704365178224640_n.jpg,6f4a5c036eca9346f2dba9f5d7518a1b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0151.jpg,Original Images/51794288_362004674390520_3430611793469243392_n.jpg,a2fe5f73ab4442882cc071c207577da0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0152.jpg,Original Images/51795551_387825175429049_5388304199618396160_n.jpg,e45eea2579c86dfbd26eadf91ea13810,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0153.jpg,Original Images/51797944_254790468769500_1401433397594685440_n.jpg,26ed71127ef165b2d8365a90ae4c85c5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0154.jpg,Original Images/51800923_402404833902939_2858222923565498368_n.jpg,d727388cd0ae85a6fa1d97985d30eace,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0155.jpg,Original Images/51803980_593831664398532_7610312118683828224_n.jpg,4ab61180965edcd438a362efe6774e3d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0156.jpg,Original Images/51807866_518159225254663_1461266681484541952_n (1).jpg,f54e1775ea4e297aaa033bdd997ed275,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0157.jpg,Original Images/51812027_546646505830839_9183257347252813824_n.jpg,970a1e5ee8a444f3aa1f0afb9533ea0a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0158.jpg,Original Images/51813427_413740355860528_579357505881112576_n.jpg,51a75251c58fb3103321530afb575012,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0159.jpg,Original Images/51814847_548907345629031_1716986440128135168_n.jpg,100d4a3993ad24baccbb4827bfa21fa4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0160.jpg,Original Images/51816564_2379319005686670_6785059965510877184_n.jpg,1ac4b96a7ac1858f5ae5c01349369b09,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0161.jpg,Original Images/51818564_149624805963865_6193084524318949376_n.jpg,a669dfb0c12dab882b5aa91237a88516,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0162.jpg,Original Images/51820014_412392489525783_8714311587852189696_n (1).jpg,56e7b8d4a846c5b3880cac3f537be594,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0163.jpg,Original Images/51823941_2217754844912408_4592328961601568768_n.jpg,e3498839910158414097b9bda4d74fda,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0164.jpg,Original Images/51823968_410965536373623_7594717998670151680_n.jpg,ae9019dc2727f4e51590418d65cfd314,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0165.jpg,Original Images/51824005_250337185899577_8630780469719334912_n.jpg,65001a9655e1eed7433a89a7179ed7ca,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0166.jpg,Original Images/51828252_1926211384175067_24937331739852800_n.jpg,c4c1c481d7172c9abdd142157d271b11,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0167.jpg,Original Images/51828322_1996656233961387_5287593504359317504_n (1).jpg,3e08c537e9ee6205adbda2f55dd9d956,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0168.jpg,Original Images/51832525_935104653547011_7953118377977839616_n.jpg,3b30445d4f46551ead4f35ec431a5336,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0169.jpg,Original Images/51836838_974338649422772_1634626215979515904_n.jpg,a6d95b89e5140e11957c120ab7df45dd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0170.jpg,Original Images/51838804_649531738810572_1860739644065316864_n.jpg,de3dde12f81005b6daeb168dcf966324,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0171.jpg,Original Images/51838815_301450487231195_875085228484329472_n.jpg,7deea10fa53d08bf7c217faaed25f4af,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0172.jpg,Original Images/51840659_426240614785171_8912564220218834944_n.jpg,eb44a323f5890b8450be840d65e50be2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0173.jpg,Original Images/51842320_2103300119956121_104957898223779840_n.jpg,135f94a2d7ae7582f4c62e0c9776c5ba,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0174.jpg,Original Images/51842370_560309807805119_6735023119771107328_n.jpg,32cd3b4b10b7e70195646d72e206c971,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0175.jpg,Original Images/51847159_1281628641993421_7737370621532700672_n.jpg,eafb0c5c101d72b459bccf3b354700ec,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0176.jpg,Original Images/51847193_1198079097034739_7666106518407741440_n.jpg,c76ae1fc2f5e956c7ff6c9a227e2f30d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0177.jpg,Original Images/51848097_2191241644520820_6788096464439476224_n.jpg,63e5c35bdff96e8277a9aac117d64416,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0178.jpg,Original Images/51849566_311388729727613_873060413397270528_n.jpg,130adcedc2790b2a29e0baf6dd4bed92,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0179.jpg,Original Images/51851179_360650897859331_2470243976368619520_n.jpg,1066fdd21436f3f224de9ca1e5245709,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0180.jpg,Original Images/51851228_2319386861651500_9211483666163695616_n.jpg,3685e6cdaefd0d1be660321c5424a449,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0181.jpg,Original Images/51854155_2050144488395616_7843512749614170112_n.jpg,ab4b1c3ba5e074ed0357befcbe4ef017,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0182.jpg,Original Images/51855821_2291824434475322_7031402762575282176_n.jpg,77eb72bacbc815ab3cbbefbf3ad60177,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0183.jpg,Original Images/51858111_2120697521351716_1932841652360052736_n.jpg,8b648a646f6ab7ce4807e3982a4d5c28,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0184.jpg,Original Images/51861080_2325051964179990_6425063374492532736_n.jpg,8e8c627c6ba025ea66b3b04afe6d28b3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0185.jpg,Original Images/51861080_625329731228854_6781253988831461376_n.jpg,70b8fcea8165b32113ba15c094278244,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0186.jpg,Original Images/51865935_2162079877146845_8516770051745906688_n.jpg,0139f4af5f3cdb772a4af942fb77881c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0187.jpg,Original Images/51868870_357686028409102_6840358502670532608_n.jpg,7cce42abef3f7790296908815ce22e2e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0188.jpg,Original Images/51868941_1219669258192652_2805120179845988352_n.jpg,48fe065b88eb56eeb3c54804603f0d5b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0189.jpg,Original Images/51868979_330453704231381_6910405991884390400_n.jpg,f72d9e1a099b9255b42e717f34f866d2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0190.jpg,Original Images/51874704_403560757078876_8340635259708112896_n.jpg,10b0b9da2608a7d07d05a49a8fc642b2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0191.jpg,Original Images/51874747_2065109713558566_4555611457986756608_n.jpg,4f0526a3b12243abde9e76a03097a830,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0192.jpg,Original Images/51874792_364990657668581_6623361877109899264_n.jpg,15317da8eb81fc5f372366808be03dc1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0193.jpg,Original Images/51885866_413368505873807_1761157911024762880_n.jpg,2bc79adb1fa60a389af690174fa79743,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0194.jpg,Original Images/51887589_380909832692888_6361764245268332544_n.jpg,9d0c09e58368714a655e32ceaffeb27b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0195.jpg,Original Images/51890275_245412066368582_7977788150435020800_n.jpg,3dad8cad5b241ea161ca10db9c6a0082,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0196.jpg,Original Images/51890381_312204789646892_4292665541421694976_n.jpg,e93812b338723989f9ed5813023b3f96,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0197.jpg,Original Images/51892091_2294525234126386_8861674969499697152_n.jpg,76b8162ffea66d8544d8853a4797e584,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0198.jpg,Original Images/51895316_394413094658056_7495371569707876352_n.jpg,2d8720dbfde3a8158514e867c96dd5ff,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0199.jpg,Original Images/51900608_395526834574574_2427950239403999232_n.jpg,6345e91e8aad86e1c869243f22a81acd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0200.jpg,Original Images/51904351_2273306822953856_3457711791566487552_n.jpg,700f5b593e2bd93a242ce53732bec1d5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0201.jpg,Original Images/51910911_287818391911001_1029812761057558528_n.jpg,1f6f223e94197581a6ddd5ee681b3468,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0202.jpg,Original Images/51912982_241135563458603_3968353248095502336_n.jpg,2a3f09f525a70aa91792f59928440195,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0203.jpg,Original Images/51914319_607718429670827_8504055196203089920_n.jpg,56da3e0fa40c55313adecfe655b6b245,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0204.jpg,Original Images/51915472_2244264532567594_8193072471318986752_n.jpg,1c900c2d8feb54491ff27844c6eb85c7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0205.jpg,Original Images/51915519_1982447778471205_3884023704132255744_n.jpg,d7f93fe7f0b1d9ee6629a741f4358d21,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0206.jpg,Original Images/51917049_261143791482563_8377598890718789632_n.jpg,7fd2ae0febe904cf1210cd5dadc6341f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0207.jpg,Original Images/51918251_293238454657922_2007295962703200256_n.jpg,e9b1298c4db19b06d6e36f3400c5e1d2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0208.jpg,Original Images/51918260_336274030317255_1368793192333312000_n.jpg,4d8e7f9853a01a1c350e599cdf8f8d35,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0209.jpg,Original Images/51919736_394394284704357_2518685533815701504_n.jpg,605a9fe7eb277744c041a304763226a0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0210.jpg,Original Images/51922935_231036374518531_2891190345205284864_n.jpg,51267d35a95a45b2af8879c0b244d0ed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0211.jpg,Original Images/51929218_1956769404378340_7096619173790351360_n.jpg,5325140d8de15d080fe13cfa5e947d79,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0212.jpg,Original Images/51933269_376656019558212_8631627634838601728_n.jpg,f2d17130dec8aa8070c5ec7c8e8e39e6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0213.jpg,Original Images/51933353_349747832295249_4827005223035731968_n.jpg,6f87dba70fcb0ef0bb0bca616ffa1094,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0214.jpg,Original Images/51934347_306889799966267_736459747347136512_n.jpg,1949a68881b5436774ff280208dca98d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0215.jpg,Original Images/51935314_320775835227582_6486983462732431360_n.jpg,18cc111a27279166d8ce60032915f9d5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0216.jpg,Original Images/51935341_306287766905193_4977057735246872576_n.jpg,fd9000562f9286dd547b32b683743c70,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0217.jpg,Original Images/51936865_632913127129274_5548242919091077120_n.jpg,17a7043cf009b3b92b8e6ace64bdee09,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0218.jpg,Original Images/51936885_786801928379396_5314115825060282368_n.jpg,aa4131a734c19592eb67bb5c52013a51,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0219.jpg,Original Images/51939211_410528999491601_6958912287373524992_n.jpg,dde83aa1ac2307baad33aeaf359ff6dc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0220.jpg,Original Images/51942461_2071504799808098_7480052404910555136_n.jpg,7b8cc0a8e89d6e2d2b86419d4d6d92c1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0221.jpg,Original Images/51943266_399663237484306_377165314762211328_n.jpg,d4869b138b85f9d5f3adeeeac4a62c15,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0222.jpg,Original Images/51944617_1251120925012801_6369983949384450048_n.jpg,ef7b7ed3ae99c381e4ff09fd610e1bcc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0223.jpg,Original Images/51946501_807020342964506_328645503010996224_n.jpg,81c9f4253e44f13c3e603bbfc06f3c29,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0224.jpg,Original Images/51953778_258058231752175_195657097730326528_n.jpg,3e4ca29f45b429fe386c8d98e0929281,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0225.jpg,Original Images/51953792_1193181274178777_1301085618482184192_n.jpg,5a8cdd43277810ec61c6898afe0e62a3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0226.jpg,Original Images/51954203_774954762861095_1392107799529390080_n.jpg,06328fa50a91eb57155cb854b5ee7bf1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0227.jpg,Original Images/51956089_2101203003290846_9120892802912223232_n.jpg,53ab02510258add0b9552f12ff93a867,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0228.jpg,Original Images/51964319_390759328325320_311758709510373376_n.jpg,b9a17823dde44e97a1da948c091cc765,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0229.jpg,Original Images/51968826_247658706123820_8761291138431713280_n.jpg,b55472d29192d2d6666979ce21a53e3c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0230.jpg,Original Images/51968894_393614504725915_5061697362963988480_n.jpg,55f1430bbf163f2b15ee5a85eb0d4520,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0231.jpg,Original Images/51970702_406217973518093_8210891375802056704_n.jpg,7a237e4a564a89d9436327b3b24b05a4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0232.jpg,Original Images/51978504_555724031611811_5912875588003037184_n.jpg,8901efaf2422d11843023df946d31662,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0233.jpg,Original Images/51982036_286573932015752_1624345558921510912_n.jpg,2e0c0b06421e101214f22f5ed4ed8a9d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0234.jpg,Original Images/51983515_1152340711592949_2875032725482373120_n.jpg,2506bbf4e496e1bf6fb0870937873fe0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0235.jpg,Original Images/51984865_422823171787068_6820525851231125504_n.jpg,78661ce1a21f173ae0c38c45ee28c63f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0236.jpg,Original Images/51989112_2386140148273476_2606128847464169472_n.jpg,bf2a00359642765a88301870084178b9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0237.jpg,Original Images/51993319_396952441071793_4103488497074044928_n.jpg,dd463fdb2f6ecfac7053d77d7912d700,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0238.jpg,Original Images/51993406_286583665369688_6040739470234353664_n.jpg,a4b72532427ec2806c31aabb5f628921,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0239.jpg,Original Images/52.jpg,0fa466acb2f5184007da5307e09438b6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0240.jpg,Original Images/52001294_314960835800000_6704481942336700416_n.jpg,7c6438cb7a3131993633d6edf6fcace0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0241.jpg,Original Images/52005936_2319974101354348_9122050614426075136_n.jpg,aab0957201a33972cf823aa8cb430da4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0242.jpg,Original Images/52008460_553618491781396_6915093308737847296_n.jpg,2b0f732a4dbd829f39aa71dbc94a72ce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0243.jpg,Original Images/52011346_2215509382097950_1564727031986388992_n.jpg,4e721640b6bfed935321797756af7031,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0244.jpg,Original Images/52011364_529376444137004_7607761543765164032_n.jpg,9aa091c7dbe3dbb985701843780092ee,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0245.jpg,Original Images/52014002_527813941074243_8846235348049592320_n.jpg,185069008a3cfe7e0cdf40b746cfa7b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0246.jpg,Original Images/52020587_782464015472470_1572675362888876032_n.jpg,c3d4f0613c7aeb5071f91630a8377b24,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0247.jpg,Original Images/52024230_293426397988900_6645870752736215040_n.jpg,faf08835454d90fe9bcd2a07ace76f25,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0248.jpg,Original Images/52025726_211867466352912_6714163292543123456_n.jpg,8dce061872c00484ddb67e831c5e28db,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0249.jpg,Original Images/52025824_405006303396387_6772514009556975616_n.jpg,dbaa6c9c3d5a8f0efd5f8295f3787b41,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0250.jpg,Original Images/52029314_408531686621617_4598688811734532096_n.jpg,8c922b1ebe5be6554d75a8526e13bb64,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0251.jpg,Original Images/52033778_426541731420218_8692609504652558336_n.jpg,7947d57186ee1d5ece7ad69b67c9ca0a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0252.jpg,Original Images/52038570_377260716185453_3124551839840731136_n.jpg,d73cf958760cfe373f9b2e6c2c0a8770,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0253.jpg,Original Images/52057005_2011087388987505_2125245561471762432_n.jpg,1cc268842cd0b15b5a9bfca8fe3c113c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0254.jpg,Original Images/52063592_327746397836027_7699621088816267264_n.jpg,e6628357a27384472f1348ff4afb34cb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0255.jpg,Original Images/52072563_2291715137752736_7641927226920796160_n.jpg,8068c3c07e24689c0e9c7a6e38c289bc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0256.jpg,Original Images/52105034_238230050394719_8462553318063865856_n (1).jpg,576507945307da075c9cf00801ec4c66,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0257.jpg,Original Images/52109842_405285516886601_4290415047278067712_n.jpg,5e339849b8ea8c2f0cb7708acc2c706b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0258.jpg,Original Images/52109868_331988894096172_8494518217027354624_n.jpg,caf3b0b689bfe5b2388ef06441c1069b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0259.jpg,Original Images/52117938_814622648937232_500011498370760704_n.jpg,9b9ff43595954f60175ff1ac4b234541,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0260.jpg,Original Images/52123761_320182518622865_2722884148971700224_n.jpg,83fa47236ad6155107240382b84f28f9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0261.jpg,Original Images/52123789_534569490369665_6431483830909009920_n.jpg,f9ec01fc2a292c2f6551230c2ef675a9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0262.jpg,Original Images/52126812_2498739196833934_5156182593321828352_n.jpg,d8edd2795d64730bb60b5b28a037e814,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0263.jpg,Original Images/52126813_378644112868082_5056348157290479616_n.jpg,ecbcf1de4dcca1265ab732c4315a674f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0264.jpg,Original Images/52126823_569326576907389_4299836813956087808_n.jpg,9b56b8cceb8f7b2f74717c64cc421fb7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0265.jpg,Original Images/52126881_1471327799673926_5898452769995489280_n.jpg,775dc23db0a90bf80447caba20eb7629,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0266.jpg,Original Images/52136271_621888174916309_65523883628822528_n.jpg,ca27f20b58f6758a00dbaa4afbbd960f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0267.jpg,Original Images/52144319_559825034522907_3922162987950931968_n.jpg,3e70952738993ae70987d333ae6eec54,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0268.jpg,Original Images/52146386_345366842984053_5078370735244705792_n.jpg,7d1e593212aafbf1b5738a3d43bfc178,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0269.jpg,Original Images/52151375_2362088160678153_4055269135465054208_n.jpg,b507b93dda67d94dffcf8846fdc3259b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0270.jpg,Original Images/52151431_372362023316655_3796507801241518080_n.jpg,6dca44a4e19209b3fdcf2deca28bf2fb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0271.jpg,Original Images/52151480_258969031663450_6318131934501273600_n.jpg,5a3196f6078f13bf994555e68adc5680,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0272.jpg,Original Images/52156688_262325001328063_4488024718745534464_n.jpg,38fff56091a3e62d459a5df0a8a6e6b9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0273.jpg,Original Images/52161595_744752005897031_2296705449111584768_n.jpg,42f613874673c1b73d3d88c35b950fce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0274.jpg,Original Images/52165006_2262698180676442_7339693668246224896_n.jpg,2c6b88017b0fe98b61fa7b0e4fe5b0b9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0275.jpg,Original Images/52165036_2040551592646611_5150163458649489408_n.jpg,40e753d51af7f86d6e7d04904e910450,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0276.jpg,Original Images/52170499_391827064960754_1759080332264472576_n.jpg,959fec259bd65d1622915a18c1e188d6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0277.jpg,Original Images/52173573_638264496586628_647066183538835456_n.jpg,5bd35656ed56677c1d8b4a421fc89b9b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0278.jpg,Original Images/52253082_299719400741304_8791359366952386560_n.jpg,57a93ef4f939d63122a73d509325818b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0279.jpg,Original Images/52258743_375729263208984_992451725312917504_n.jpg,90bacf4ead16f1900985e2c484013294,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0280.jpg,Original Images/52259339_771986766503759_5407247603848970240_n.jpg,e62381ce1c1c3d2cb83c09c29cba274c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0281.jpg,Original Images/52262020_380164036117173_1332013467527282688_n.jpg,379ca4a9f4b1df09fd308cc2855d02e4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0282.jpg,Original Images/52268892_250003012595587_8772358139577106432_n.jpg,d89b30f1a64bddf4c107b1a0ac3886df,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0283.jpg,Original Images/52269858_679885332408072_4126378993429512192_n.jpg,058b9189dff86f4c2505b62d9ef13c88,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0284.jpg,Original Images/52269886_348112629367663_4188016850778456064_n.jpg,d8862dc68a146d7c38fd850ae80a464c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0285.jpg,Original Images/52269898_383008418944029_8891776844794167296_n.jpg,08c77031e125170f7c7512a3c9238161,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0286.jpg,Original Images/52274812_306671686705427_2792011626125983744_n.jpg,1075f87e07408120d90360a367f0e901,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0287.jpg,Original Images/52281229_612213579249093_6164069606462849024_n.jpg,0abd283e09ccab41ce1741106315eb0f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0288.jpg,Original Images/52281293_337922530152377_7755374471602503680_n.jpg,4e4b293af145badc291dd8580289c237,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0289.jpg,Original Images/52290072_288278388503662_4626597947310604288_n.jpg,0f2a75bfbf08aaf4184f92007d9565f6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0290.jpg,Original Images/52292245_2372443949652292_9184654616078319616_n.jpg,a3dae9dbbddc295a07012e6ebebd4e33,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0291.jpg,Original Images/52297607_405013570042479_5187390323910770688_n.jpg,e0157aee0b548ba148ba64076a51a895,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0292.jpg,Original Images/52326943_2118930968144942_2448288545933099008_n.jpg,2f073708ed440498854dbc4fa79c2497,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0293.jpg,Original Images/52328256_332029277444667_3976285039078932480_n.jpg,4e275008d7775a9585634b89a1bc5cfb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0294.jpg,Original Images/52328299_627184581069561_6374597354145710080_n.jpg,2fa22fb4d9f769ded2d04b150373260f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0295.jpg,Original Images/52333371_1602356613200527_9073263226212319232_n.jpg,056452ed2e4473a36198c6f6dad87383,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0296.jpg,Original Images/52335264_780777285613445_8055000650120953856_n.jpg,ebb1cffac675d8acee203757b3479251,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0297.jpg,Original Images/52337569_796952097316171_559675985750917120_n.jpg,7f3f24d5130ec912680d2a26212ae51e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0298.jpg,Original Images/52337607_403722620196678_7804209920500301824_n.jpg,4bc1e68d489b35223748241330054b91,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0299.jpg,Original Images/52338482_2334888246530827_204155412079968256_n.jpg,d9a4c7aba2bbe42769478a2a65b7c253,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0300.jpg,Original Images/52345689_345717262699571_7517594937383190528_n.jpg,c9bfe3a59b89ff66b665d234d1d42d2b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0301.jpg,Original Images/52348570_626155941156530_5031750883881254912_n.jpg,75cdc995585a13af40103798b2833805,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0302.jpg,Original Images/52365720_652591511824432_1461259560428765184_n.jpg,902edcf6cab41c42bf1040e1a6fa6fda,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0303.jpg,Original Images/52373453_1135239593302921_4835848423259242496_n.jpg,e714b11ebc3bcebc46f576870bd8e6bf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0304.jpg,Original Images/52391278_146599099620197_4746907682147926016_n.jpg,230ed9643349ab450549d7a837f8bc7c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0305.jpg,Original Images/52392495_2352041565030092_7415485474355019776_n.jpg,3b38f111faa9fdfc6f8d6af59332b7b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0306.jpg,Original Images/52397719_1208678432614645_4216011198505680896_n.jpg,cf5af0153ea3cd970c5ad3e6d9a81ed1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0307.jpg,Original Images/52417149_349957019193282_2737287334683738112_n.jpg,c3211e85c21dc88ebaaed8648acfd920,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0308.jpg,Original Images/52421007_343307159859587_2513761993760964608_n.jpg,b0b8c2e91a69c713e137c64b6e57698a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0309.jpg,Original Images/52422130_1234691190012440_8915378171122024448_n.jpg,160d3373d604935cb4f7cd67140a8e64,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0310.jpg,Original Images/52422137_2022895101098713_5086185033102786560_n.jpg,ce64b1d45eb0218f203e316056cfa862,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0311.jpg,Original Images/52426208_2281296765528376_463499977092497408_n.jpg,70df3fe93c77b9e70a10451b57f04c23,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0312.jpg,Original Images/52426874_615010885578468_404463860607614976_n.jpg,6f24e68556512ca695870c198f0eaa9e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0313.jpg,Original Images/52427921_788743391505332_9028806221594886144_n.jpg,7ecab37471db6f0d3838a16b7cf5fe2e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0314.jpg,Original Images/52427967_351451689042289_4831389229298745344_n.jpg,7cce2f6d78dab36c58057ac6ab57cab5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0315.jpg,Original Images/52432291_381578262657257_8747448673585070080_n.jpg,8270a6b36d5a99f1a718415899dbb542,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0316.jpg,Original Images/52432330_2224384854547553_5385738566544392192_n.jpg,5755cbc197b3c8274ffbb4c63361d234,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0317.jpg,Original Images/52436883_522899691564377_498827582045683712_n.jpg,44896e2043c95da3a7258147ab5ed38e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0318.jpg,Original Images/52439580_303060813746178_42485588858765312_n.jpg,0a72743ddb96d2ce5fa396bbf271784a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0319.jpg,Original Images/52439582_979398088931804_2150466519966941184_n.jpg,eaf50aa51538986eb53721b83750bc5d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0320.jpg,Original Images/52454246_306640870202957_5990941716734017536_n.jpg,e57a4e758c422dbaedff7b86254b78a5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0321.jpg,Original Images/52454270_2318533448179409_5499316451246342144_n.jpg,91ddc12d2b25273d7b68638c29072bfd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0322.jpg,Original Images/52454283_618567861935423_5966922438548652032_n.jpg,f1583364e23a2e1edb1d68d61a7504e2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0323.jpg,Original Images/52458979_2720501497976646_2445585946352025600_n.jpg,a736bed31701e397525444ca2802e898,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0324.jpg,Original Images/52470651_2139870272740090_692753911034937344_n.jpg,d363011d657cc7323709aabd8f2349ab,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0325.jpg,Original Images/52470677_2501097609904666_3413045600566902784_n.jpg,048875c462a3993a5781d57763992dff,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0326.jpg,Original Images/52487969_1996701737299983_5797285399453761536_n.jpg,f7f87624a0b269159fab76aa65536436,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0327.jpg,Original Images/52528713_302307793812625_690891179423694848_n.jpg,9a078c77322d65cc6ccf90348d5d6be7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0328.jpg,Original Images/52536848_381340669319450_6783140647705509888_n.jpg,72d814e00d0ffbcddfd54dc281dcddd8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0329.jpg,Original Images/52545261_2332237320142864_293622299569946624_n.jpg,91d48925450856ac80d74655840be063,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0330.jpg,Original Images/52553604_246819646237286_562344848363880448_n.jpg,a52165d0cb557ac08f029098c57f9ac1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0331.jpg,Original Images/52590332_933677237022401_4422700044289835008_n.jpg,362d6f4672cae917fb038adf9e0db908,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0332.jpg,Original Images/52595810_1014501805416572_8447854350839054336_n.jpg,a3724eedb3b2c172278c22073f428ecf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0333.jpg,Original Images/52599232_780100075678361_6364670709767077888_n.jpg,8f15e75573a1e72763b3a0fb99a3a3d8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0334.jpg,Original Images/52602678_2035901099812024_4298910114632433664_n.jpg,6f8575f44ffcf9d1c06ec7d5de118a2d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0335.jpg,Original Images/52605175_2036653519784616_4603193373434576896_n.jpg,0f9ba492045d919e8f5c0262f7606588,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0336.jpg,Original Images/52605345_598894833905832_4980128645453447168_n.jpg,09d4b3573534b2011cefbfbcd18d3e9c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0337.jpg,Original Images/52609028_2277834325581089_3465908624981753856_n.jpg,4d21db3cd18c0eee68e3f862536b10df,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0338.jpg,Original Images/52646419_2560007067350036_1372879102096179200_n.jpg,72d2c4bc95a0b467c49301034ac578e6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0339.jpg,Original Images/52666743_2068132596608014_2901770443088199680_n.jpg,f9de61b3622f1b8faeb1f5063dc69192,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0340.jpg,Original Images/52669909_292819728074291_6340199583842304000_n.jpg,3cc984610303c53187146c5e31e8bdb2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0341.jpg,Original Images/52696033_298924264128196_4032774948626890752_n (1).jpg,7c85bb39e0631d966286f649c93645db,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0342.jpg,Original Images/52712870_1048758511985794_3224426184708194304_n.jpg,6de848965f574f943d53d7d7b98b86e9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0343.jpg,Original Images/52713800_356031544995319_6047195025123573760_n.jpg,af49c2058136375910b01022c7e28ad0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0344.jpg,Original Images/52717508_296261441061855_8639498046444404736_n.jpg,2eb4b00ae9f5c7bd70d014ddeac9bd07,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0345.jpg,Original Images/52732945_2286394278066773_181165079209705472_n.jpg,5bb7f0a55d57be28f469432fa8acaa0c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0346.jpg,Original Images/52743152_2371028079583630_6699077043822264320_n.jpg,0da8ab9d9d3d466daa4ac7a810b5cc4c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0347.jpg,Original Images/52757120_1755919394536957_6489692010843209728_n.jpg,edc534c3ddab3ec581d52af97151c6ca,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0348.jpg,Original Images/52766842_553738755138733_4660913657968852992_n.jpg,44b0adfa429bd0f38173699fff02c441,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0349.jpg,Original Images/52769400_2289082084749692_2368844041937747968_n.jpg,06f775ba4836f1baac1f0eb79b289feb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0350.jpg,Original Images/52788198_2253557298298548_2588709654112501760_n.jpg,d67700ad07ead8ed93f35d499847e313,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0351.jpg,Original Images/52801033_1943192979141207_9089006600634499072_n.jpg,a2a6793f0db24fba8e914e26dcf65c83,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0352.jpg,Original Images/52854595_382965332284967_3491419575373791232_n.jpg,1ff2fd3ee8d7e7dd165ac50203bd2db3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0353.jpg,Original Images/52877815_1701412646823950_1220694692673355776_n.jpg,3910c84a1629f868f36b2354543c7a0a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0354.jpg,Original Images/52893683_309124839801524_5592826745502826496_n.jpg,1eaa0b294c2ef3ad5651e00a1c5d07f8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0355.jpg,Original Images/52898452_459803781222228_8818480199935983616_n.jpg,440763200777283152976359944c7360,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0356.jpg,Original Images/52911754_347594812512424_8160855049753329664_n.jpg,5b6206446e3dc1e552f9b9d731d4ebb4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0357.jpg,Original Images/52926433_392472798195885_3648880223270731776_n.jpg,78e3e0f26f998c5bde492fe273b899ba,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0358.jpg,Original Images/52926505_673999489716443_8799253933454262272_n (1).jpg,e9b0dcb2671aec36b3e657e336264031,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0359.jpg,Original Images/52927498_378124226358533_6907191887468167168_n.jpg,82b7ddd8847ea9adb378ad3052f5d276,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0360.jpg,Original Images/52933335_498580497213680_2310160507908128768_n.jpg,6bdfaad97d556a00f802b2855416ec82,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0361.jpg,Original Images/52938226_2182295241860267_6877901593488916480_n.jpg,c0b0c8ef9a4531bea29253e293ee1582,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0362.jpg,Original Images/52940660_966274583562322_8984757067071881216_n.jpg,4ff3fde43577b7eee076d16e2eb142c6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0363.jpg,Original Images/52942185_1110186872498861_1302660806327926784_n.jpg,713aa9f258b97076799ba445bfa66b47,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0364.jpg,Original Images/52947203_2002480693380731_7008819313431805952_n.jpg,1f8fac7910436fd3401fb039ac2f670f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0365.jpg,Original Images/52947210_414065422490686_606605362522488832_n.jpg,df0f0df0693a1a45e231aa7f7dbcf681,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0366.jpg,Original Images/52953564_1224061387745809_986999367409860608_n (1).jpg,8fbfb77180b13c5da9d6370fe6f8fc51,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0367.jpg,Original Images/52956309_2293937097352804_1370826348246859776_n.jpg,f1f8314a15215553f05202a5e287bfc4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0368.jpg,Original Images/52960008_1924209517701020_3629279332561584128_n.jpg,b1fa820e87f7955af4572aa3968977e9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0369.jpg,Original Images/52961247_2194451404217943_374951598423539712_n.jpg,d291f235771707442eefad36684ae5d3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0370.jpg,Original Images/52970970_321371835394563_73232954788151296_n.jpg,e4b2c9ce6749eab21e237a711a8e6fd7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0371.jpg,Original Images/52970995_426417371436683_7545621660573892608_n.jpg,bebd2101ce6b4d07b42cd494eacb2e75,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0372.jpg,Original Images/52983137_324624261499391_1465986803298205696_n.jpg,26357988b17284e2bbadd4a60c459df2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0373.jpg,Original Images/52984136_2013003765660977_8028312092710797312_n.jpg,112121ca81c5f397c2ad88f8a5c2c69c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0374.jpg,Original Images/52985842_2191114764444546_3837081889135394816_n.jpg,448885e63d4cee5e375d4dd74159c5cc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0375.jpg,Original Images/52987333_332205867411199_3486060117613346816_n.jpg,44defad453b31fd7b35905a2ea90ae26,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0376.jpg,Original Images/52991341_1945728018858430_6555245138904350720_n.jpg,9ec0fb75c7de3f2814eb8329d99fdfd7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0377.jpg,Original Images/52997039_412246326193645_394115063893458944_n.jpg,8f6615b6befc44a48973d752c21b655e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0378.jpg,Original Images/53014691_458948907976829_1922204865203798016_n.jpg,2132a905ff42db6da908f85fadabb1b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0379.jpg,Original Images/53016153_2096582277095458_230791944551268352_n.jpg,fa9d6e3bdfd9063ef2b579e614aa1dca,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0380.jpg,Original Images/53046584_377413096144935_7654043608835686400_n.jpg,524b208d40725e788e0ea60146e7fb67,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0381.jpg,Original Images/53048566_1255292304636547_7388907383503716352_n.jpg,d74baf4da72e1bd064739a4d6296407e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0382.jpg,Original Images/53052521_343038989683002_5083835071811551232_n.jpg,f51b5a793a27313f227f0963a5e8faed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0383.jpg,Original Images/53055705_2319146521637967_7113294045014654976_n.jpg,029c95078ee0780d84488d79bd01a753,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0384.jpg,Original Images/53065721_312584159461037_8391634242546696192_n.jpg,4753bc14095bee2b1aefc556ccd32077,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0385.jpg,Original Images/53065724_556509794855795_1292984953679642624_n.jpg,105b2da09f54f3e3bd7afc6a5140b95c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0386.jpg,Original Images/53066231_2093588970759476_1296426390714843136_n.jpg,1c273a8b908dacb403788883badeb8c2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0387.jpg,Original Images/53082608_424965868275199_151537544398372864_n.jpg,dae43bc46b16f6cf070acd3a18eaea94,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0388.jpg,Original Images/53084622_1543060975838394_486984067993042944_n.jpg,44c43cc54ac8ccae340c2c5451bafc67,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0389.jpg,Original Images/53086065_358423098094601_3022686232170725376_n.jpg,f6f7085f44d17fcde041751742450493,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0390.jpg,Original Images/53088127_692343391180047_5921980639497682944_n.jpg,3ef8158f62a6e4c0f00af896c3f565cd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0391.jpg,Original Images/53110850_2018412201618337_68468693595586560_n.jpg,7e20c6298a0147154636149a15cebb81,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0392.jpg,Original Images/53112108_764639480577903_8301929057386233856_n.jpg,2518c1d9c0330e95bfb319265e96d914,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0393.jpg,Original Images/53117785_2460643370672500_861234714868973568_n.jpg,831928a9cb6b0590caee6285f22c9782,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0394.jpg,Original Images/53142129_1217138005102619_1275089985325760512_n.jpg,483e46e9444a1780aea32f046f49f071,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0395.jpg,Original Images/53145704_569593656784915_1153431257095340032_n.jpg,4be14cdac60ecd640b27b7b98ca1e85e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0396.jpg,Original Images/53146073_2137924073184830_9170379390326931456_n.jpg,49a17b379c6afd439c38cdcbfe82cd73,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0397.jpg,Original Images/53147928_568130150335275_7178173443030908928_n.jpg,fea987ac06d5ccb37a247b75a81446ee,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0398.jpg,Original Images/53160178_359927964599139_1408267485131571200_n.jpg,7c38c55df822d72d5c3bd979c725e399,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0399.jpg,Original Images/53178322_991406074378351_2435687412534345728_n.jpg,3650f20998e8d1334afe0a1a666d5aa0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0400.jpg,Original Images/53179919_154525295479872_6450325311270682624_n.jpg,d7d63d161ca200048f50e6008414fda9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0401.jpg,Original Images/53181561_342865159661053_6451397940698152960_n.jpg,c63f8a1769af040590e1093617feba2f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0402.jpg,Original Images/53183609_2013668332263682_5810425843305938944_n.jpg,ee08b2ce427780e757c07b7bbebea2a1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0403.jpg,Original Images/53194166_616192742176884_8949661987353133056_n.jpg,cb6e84a371444a0c6443ea29d170e53d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0404.jpg,Original Images/53196719_281587859403019_8958318807470833664_n.jpg,540fcec19ac7ed9d103bf755246bb577,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0405.jpg,Original Images/53224137_796426724058574_183433474777022464_n.jpg,ab7890f58e538bc9470fd2cd0bc233b3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0406.jpg,Original Images/53233411_2504959636398374_6773303098128465920_n.jpg,421e034d105f3820aec8cd8654581e62,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0407.jpg,Original Images/53243819_385386908942817_6787201801276882944_n.jpg,068faeb0d7c4ec9bd2fc262b18f1fd76,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0408.jpg,Original Images/53278984_386206525263210_739017005234913280_n.jpg,a45396636633f0d0f03687c62341432f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0409.jpg,Original Images/53280695_317573982110066_582895008449822720_n.jpg,0714af1e9bc4d72bec7890f572fd7007,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0410.jpg,Original Images/53287686_2316384568645782_7415316630600679424_n.jpg,81ed8ebf8d772c9dced4dd1e807c2224,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0411.jpg,Original Images/53300076_254225392125600_5362870429788667904_n.jpg,ab5364932657ffb40df6cc98bd44c185,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0412.jpg,Original Images/53303523_378157766298552_3968345697542995968_n.jpg,3a5da1d6bbc3eaa0677337efbe3a6b9d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0413.jpg,Original Images/53305501_332722904034159_4869527091483246592_n.jpg,763fdf4b1e09d413cdebe662fb0c6a28,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0414.jpg,Original Images/53306460_351795955419517_1052700465684283392_n (1).jpg,a577a8a0557f54f4a58e1c20947b4a43,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0415.jpg,Original Images/53323459_2396396807256877_8878559465192816640_n.jpg,cfa8b9358a52414d01af16c2b4aec193,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0416.jpg,Original Images/53327531_1197921353722624_7613460613179637760_n.jpg,99315f9a176f2ef9175c40ef14e7ccd9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0417.jpg,Original Images/53347539_352257618712273_3879663058196365312_n.jpg,f349cea359f0518fda423c7df2afae70,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0418.jpg,Original Images/53362464_2221754268142922_4720321413678891008_n.jpg,5e81ed7a4fde8e5b5166eda26fe9b3a1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0419.jpg,Original Images/53366413_337613673627474_3404452887131062272_n.jpg,f2d9835db9a2be3d0f66395c0c31cdd4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0420.jpg,Original Images/53367917_677474642650374_4835653311484919808_n.jpg,56adbc23518ac71bda1ae9419f1c081b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0421.jpg,Original Images/53381757_2467609363268296_3932223940251877376_n.jpg,7d95c8a318f33541860560581d4789e6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0422.jpg,Original Images/53405439_1236234176534483_2747693142793781248_n.jpg,58ff14e5e1534558ad5bc8f3cee2e0f7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0423.jpg,Original Images/53419647_584835548660899_1683561312413548544_n.jpg,cb47e77a118412d73e7b1c88549c7c65,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0424.jpg,Original Images/5346503271897679863.jpg,9eb26008184c8c9227c94466725caed1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0425.jpg,Original Images/53476425_578346712629510_4629946037526593536_n.jpg,477c9746043325591b8c1a5a5cf351b0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0426.jpg,Original Images/53478419_566182507230235_8348464280714084352_n (1).jpg,f59bb7686311dca176feefcc3abf1578,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0427.jpg,Original Images/53492948_357925914799563_2994111673016516608_n.jpg,8fc5c6c53778b58cfff18c78adab0d27,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0428.jpg,Original Images/53499923_746670339052417_1142751713539653632_n.jpg,1983b202271d7fd2c04077b0cb00537a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0429.jpg,Original Images/53509473_2142419722735378_2914221158142312448_n (1).jpg,6dc6f08654e8100c4ef3442e7af6e4f9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0430.jpg,Original Images/53527672_2251219591813858_2253228577505935360_n.jpg,0a633f8f633d382b01d96eb70ecdf3d6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0431.jpg,Original Images/53580542_400656534032999_5771111392010567680_n.jpg,af00e2b94e21b9ac47942274708b6849,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0432.jpg,Original Images/53588487_651824911915410_1098462775287480320_n.jpg,619d0fe23f1324f3d5b21ffecf368dc8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0433.jpg,Original Images/53596218_624391381307646_589015955321913344_n.jpg,27a58bec8a06016ac0d2b2644c9d8e51,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0434.jpg,Original Images/53604432_626880137780372_4905413385782296576_n.jpg,b13eb2445b977c8b9a6bd42767675045,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0435.jpg,Original Images/53619779_1503534259778369_9090326676012793856_n.jpg,fce1059708125cb542a2c3945a6de392,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0436.jpg,Original Images/53678725_2361119687255293_7023792471368794112_n (1).jpg,f5563cc14737a4f1933cb74738ac5aa3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0437.jpg,Original Images/53892559_160636234812364_529734123758026752_n.jpg,c0472cd8900c7eaaac921f21b0fc2ca2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0438.jpg,Original Images/5413851144773139443.jpg,3e826897052bf6165364e49abfbccb49,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0439.jpg,Original Images/549693149870721240.jpg,71d6f119adf7501946c04d18461cec0e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0440.jpg,Original Images/5783976681780577736.jpg,4b77082401b9e899ee3e369e2bd93bf9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0441.jpg,Original Images/581790_439096922838282_1254552393_n.jpg,245143d597f04faf99fb985bf865d6db,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0442.jpg,Original Images/6.jpg,e2c24fcb70846fd20f7432396a5982f4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0443.jpg,Original Images/6002209373847188042.jpg,7c79033353d70b7afafba4249904284b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0444.jpg,Original Images/6142943397711757937.jpg,fd5f042e9dc62d269e6ab56b6f1734ce,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0445.jpg,Original Images/65526_439100616171246_579815602_n.jpg,66304d5b206d890e65fd593d8a044cd6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0446.jpg,Original Images/6949272499065318324.jpg,220ab571ddf4f3196d1ed9e085c85804,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0447.jpg,Original Images/7.jpg,81a6cf6e47762b583372e9429570c852,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0448.jpg,Original Images/7203658691827770090.jpg,51da075718f03d6d03a6075e101ecef3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0449.jpg,Original Images/8.jpg,33bb843cf3d645779bcbecaff9026a05,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0450.jpg,Original Images/802875375276942228.jpg,463a80142af85e2651493f89552f0ffa,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0451.jpg,Original Images/8157352762939970875.jpg,561e7589afba5c780ace880866c10a2f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0452.jpg,Original Images/8651138269792987978.jpg,ef1c4b9f2a84af76a91a9e1e303ce0f6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0453.jpg,Original Images/9.jpg,75333f9b903e83c3a5659373a89a9fc4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0454.jpg,Original Images/910177778608630611.jpg,1009b620ddf035bb1cf59fd3799ad462,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0455.jpg,Original Images/9101777786086306111.jpg,ad500bf90bb87b77ea1ff228cba47a92,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0456.jpg,Original Images/rrrrdddd.jpg,9934fecc6d07c682c642aae52e776311,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0457.jpg,Original Images/thumbnail_IMG_2667.jpg,64bdc0090d1f1c09389dfae76bfbb45d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0458.jpg,Original Images/thumbnail_IMG_3048.jpg,2ce62c78897066d8aee927d7375971a5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0459.jpg,Original Images/thumbnail_IMG_3225.jpg,88a76564c36dd342673ded9189e77f03,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0460.jpg,Original Images/القدم 3.jpg,0386917d8c4793976eeaa28472478e91,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0461.jpg,Original Images/بابل.jpg,e0af62f7c33ff3151ccd4987e5e4134f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0462.jpg,Original Images/باصبع.jpg,f1ed95ebce3858a9513b0e62e81928f4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0463.jpg,Original Images/بدون عنوان-1نسخ.jpg,e6e7d742feecf078f7056aed855c5cf3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0464.jpg,Original Images/بدون عنوان-1نسخ.jpg33444444.jpg,b1aa13cec7ac18478930c9f2063fcb08,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0465.jpg,Original Images/ذبوح.jpg,45cfc6f52ae51f124e890779922d7d01,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0466.jpg,Original Images/رشيد عبد سلطان.jpg,25a28cd2d34c891b57fd42f6df5c12ef,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0467.jpg,Original Images/رشيدة مراح.jpg,c2e70b0186b6305df84912f260ccd4f9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0468.jpg,Original Images/ساهرة بريسم.jpg,e0766ccb3e7c89dd6660799df078be66,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0469.jpg,Original Images/سكنة.jpg,ea5d954b21e2f93dbc45c95b9ad9fd5a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0470.jpg,Original Images/شريف.jpg,afe7bc5e8e8ed1277d54eec3ca3797ac,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0471.jpg,Original Images/شعلان.jpg,2b2387291cf4946c82f4480ad5d61c62,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0472.jpg,Original Images/علي فاضل.jpg,c548cd459484bff3407837a39c9c94e2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0473.jpg,Original Images/قرحة.jpg,4018b7e3e0f5aee459a1acb4259e9252,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0474.jpg,Original Images/كنطارة.jpg,5dec548090917570938c88fda8e901df,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0475.jpg,Original Images/محفلنسخ.jpg,b55ee7c766c0c833a7b8bbe82ad58ebf,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0476.jpg,Original Images/هادي كباشي.jpg,43e0d6cc735ee92041f2ebc838d30cb9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/original/original_0477.jpg,Original Images/هيلة.jpg,639080336c97f9953b0998c348f2c16f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0000.jpg,TestSet/0.jpg,d67814c4d7c248c65bc772d61f1d9374,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0001.jpg,TestSet/0cbt67mm0fr01.jpg,3a994da305505746e5487f7dcd6face1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0002.jpg,TestSet/1 .jpg,796960e4eab035123c0728077198d300,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0003.jpg,TestSet/1.jpg,8aa4d417865fbe6596d4dbd7a5d2f336,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0004.jpg,TestSet/10.jpg,956aae8d6c1d1653f015e0c0a46a6cc1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0005.jpg,TestSet/11.jpg,0ad87abdd53d9f279507c9de8c042d73,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0006.jpg,TestSet/1167 (1).jpg,db2c6dd0678b88d3b76d29283f374841,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0007.jpg,TestSet/1167.jpg,730c4182d72398dc404b9d06d9736f77,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0008.jpg,TestSet/12.jpg,bc5516ad7e5a626b32f4e84b07327f37,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0009.jpg,TestSet/13.jpg,de47136ee73462ec98943a2442de9804,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0010.jpg,TestSet/14.jpg,760973570f95066235624ce1bab40529,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0011.jpg,TestSet/15.jpg,e5626fefd804e3153a67473649c115fa,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0012.jpg,TestSet/16.jpg,1bee9738b213fdf71d1917b9f4dedad0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0013.jpg,TestSet/17.jpg,1c2f5c1ebe213daa086b78171bb92e82,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0014.jpg,TestSet/18.jpg,64c50120e5b4b6406ed80dc2c2f63b5f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0015.jpg,TestSet/1882_19-Effective-Home-Remedies-For-Corns-And-Calluses (1).jpg,48ad7e91e109acc7c99576be234409e4,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0016.jpg,TestSet/1882_19-Effective-Home-Remedies-For-Corns-And-Calluses.jpg,a13694294c1cca5f2fc7950eb3279706,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0017.jpg,TestSet/19.jpg,520d27ac5d300544e663367941f55dd1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0018.jpg,TestSet/2.jpg,dbbadca38eb9ef9dd140c02ebbdbdf7d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0019.jpg,TestSet/20.jpg,73992fb1933cf9418e5b82e3fa06a909,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0020.jpg,TestSet/21.jpg,58bd0afeb7158b7ad428dbda8fe48a91,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0021.jpg,TestSet/22.jpg,30d57ed2fa1dd56a812a0dd7aafb725a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0022.jpg,TestSet/222748d9f97a36c08da91dc46f6f5200.jpg,e842a3f8fa5dbaf8732944992aad6f1f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0023.jpg,TestSet/23.jpg,74faaa2428948db1a4a81b3f02372a3e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0024.jpg,TestSet/240_F_214198906_xKY39M1gdfq0dhoyLlik7dSrIRdiacQO.jpg,ead74ba7635e561da62d0ed935db2ddc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0025.jpg,TestSet/25.jpg,f696059464c0cff227534ee5600b3efd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0026.png,TestSet/2854.fig.1.png,8a3045aae90d0f7940d0bbfc36faaf60,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0027.jpg,TestSet/2cyruuzga5e01.jpg,3cd14d2cef4fe4334f79221a71741f36,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0028.jpg,TestSet/3.jpg,43eaffd40cf1dcec272994343b213518,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0029.jpg,TestSet/30.jpg,f0c7b2684ff49a7cca9b7af800fa6733,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0030.jpg,TestSet/36.jpg,042d69d5cfe4edcd2f3cabceebae332c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0031.jpg,TestSet/37.jpg,e1a7cf6a019f66fac64e778c8f837bdd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0032.jpg,TestSet/38.jpg,1dc1294ab529b88d97e10ad646afea20,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0033.jpg,TestSet/3809525079_71eabf91b5_z.jpg,4e0b540111be5c1380f6545fbf3dd323,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0034.jpg,TestSet/4 (2).jpg,8cfdd9493812dd388ffa88af67b6355b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0035.png,TestSet/4-Figure3-used.png,3b2a47490774029998a7ab3c08aa42c1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0036.jpg,TestSet/4.jpg,dbb00629070842c33934f62316bb9b33,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0037.jpg,TestSet/46683AFD00000578-5088439-image-a-7_1510827626291.jpg,b1cfdc7dde7946037bff44208c0fbeb5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0038.jpg,TestSet/47.jpg,601c38f1bd87229f7ef13d4d8ba781f6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0039.jpg,TestSet/48.jpg,a699a2dfd202fc54e942891baf9b4810,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0040.jpg,TestSet/5.jpg,35e6f4f18de9d72dbae39b247586d7e7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0041.jpg,TestSet/50.jpg,144c969617f2e1b6430b2faf665872cd,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0042.jpg,TestSet/6.jpg,b46df9f1036d22d1a783e44565eabe2b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0043.png,TestSet/62e0142009a44d1a98f41d8d8874cced.png,e7d89608f89970ea296ad15e2d057a63,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0044.jpg,TestSet/642x361_Foot_Corn_SLIDE_2.jpg,57e2c1373dc05d14479a296eefd60838,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0045.jpg,TestSet/7.jpg,cd7030bf706795adf5d84c12434971f7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0046.jpg,TestSet/7527tn.jpg,6915f63969f94c3f265773f27def41f2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0047.jpg,TestSet/7a5e12fa15.jpg,373df26955eed3fa15efb73e4d84b0c0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0048.jpg,TestSet/7e88c7_71fd61f6ac3d48cab475dfa44ea94017.jpg,db09fe1aad0935bc0b458c0dd270740e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0049.jpg,TestSet/8.jpg,f93e9b480a6f42bbdc091c8f29c9ef0a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0050.jpg,TestSet/9.jpg,9cb5e3e85382016e6610e8ded5aae5f9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0051.jpg,TestSet/A-diabetic-foot-ulcer-presents-significant-morbidity-and-mortality-to-patients-Proper_Q320.jpg,f93e3cd9210bd2b68356ea4e50ec0c95,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0052.jpg,TestSet/B9780323072427000279_f027-008-9780323072427.jpg,80f5d2488289cc8e118726b330c1823d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0053.jpg,TestSet/C0365633-Diabetic_Heel_Ulcer.jpg,2df8f0ab0aa39a39a625abac259e7378,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0054.jpg,TestSet/C1.jpg,c9b4f5d9171c7d70d744edea0a7eed74,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0055.jpg,TestSet/C2.jpg,09923e5379cdff2df54a40e8fe919c25,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0056.jpg,TestSet/C3.jpg,cf2a3d3eb8fabd37fd078fa87c5b0ebe,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0057.jpg,TestSet/Callus-Formation1.jpg,c998931dd4d73094bfc648d0d62699c1,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0058.png,TestSet/Class-1-Foot-at-risk-a-and-b-Foot-with-callus-but-no-ulcer-b-a (1).png,03f15f872556d3b4cce73ce2187a5723,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0059.jpeg,TestSet/DSC00319.jpeg,6fb6024370f6772a228aab7bd09952ef,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0060.jpg,TestSet/Diabetic foot ulcer.jpg,34488eb457467e8c811909243f0fe755,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0061.jpg,TestSet/Diabetic-amputation-rates-continue-to-be-a-problem.jpg,8976bcd0f2eebca334c07483d3288bd8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0062.png,TestSet/Diabetic-neuropathic-feet-Callus-formation-as-a-presentation-of-neuropathy.png,63f1a42841b72f828ea8db683ecd3f2b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0063.jpg,TestSet/DiabeticPicture4.jpg,f612a7c42835db07c14f9cbdbfee6dc9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0064.jpg,TestSet/F3.large.jpg,6d0f703a6dfb610de1babf4e013fd775,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0065.png,TestSet/Foot-ulcer-600x399.png,0bf41c17aca5918a9fb7ab4fd834c867,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0066.jpg,TestSet/Footpuncture-blog2.jpg,a761b8b33d8c3ba40ea5dfecc4d206bc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0067.jpg,TestSet/GettyImages-840167308-1-650x450.jpg,47164d2583e6f5f1d631a7653fa69ea5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0068.png,TestSet/Initial-presentation-of-the-diabetic-ulcer-at-the-left-lateral-foot.png,381e22e263e9286c668b03cd81769897,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0069.jpg,TestSet/M2800025-Diabetic_neuropathy_ulceration_of_sole_of_foot-SPL_popup.jpg,abacc4529933fadc7dbb2720d9b78284,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0070.jpg,TestSet/PRF_071312_FIG1.jpg,42893f8a1194e75c31a6f5ea0dc02cda,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0071.png,TestSet/Painless-ulcer-on-plantar-surface-of-her-right-big-toe.png,5fede673a6d9350c0194091984acc5f0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0072.jpg,TestSet/RTEmagicC_017_FP0216_F1.jpg.jpg,234bafadf656d4874451344574d1e443,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0073.jpg,TestSet/Seed-Corn-under-Ball-of-Foot.jpg,bb7d49435199fa662b87e5c82c40c560,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0074.png,TestSet/a-Plantar-hallux-subungual-ulcer-b-ulcer-healing-after-tenotomy-of-the-flexor.png,41bca1ffe9cf10e161a049d1f52d2966,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0075.jpg,TestSet/a39266877b6897fad51e9383d93daa05--diabetes-weird.jpg,1adca77ea5529b9aa3acabb36b64650b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0076.jpg,TestSet/afp19980315p1325-f4.jpg,244c6e67010424811608d7b5f459a10a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0077.jpg,TestSet/b4b2e1341a7bf627a58f6ac32212ed93.jpg,41dd3643ecf6c27838e2372d36c56d6e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0078.jpg,TestSet/bleeding-under-callus-preulcerative (1).jpg,6ba636f7c81b5c93d8e4b1c87466db97,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0079.jpg,TestSet/complex_wound_management.jpg,5acd4c100db73bf58cb86e0db53ec8a0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0080.jpg,TestSet/corn-1200x820.jpg,e8ca1f3f1d5cd29c5c54140c9e2685ca,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0081.jpg,TestSet/corns.jpg,69312f644c4fafc379f5db397fe54306,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0082.jpg,TestSet/diabetic foot ulcer..jpg,cbd48f51a8e706c8cac83e0ab4f55d34,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0083.jpg,TestSet/diabetic-foot-ulcer (1).jpg,06cdf368138a6f972484f2ab1568bea0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0084.jpg,TestSet/diabetic-foot-ulcer-pictures-5 (1).jpg,281c04c8d93223b2e5b70b2a54ff652e,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0085.jpg,TestSet/diabetic-foot-ulcer-pictures-5.jpg,e8590e6e5548a9fd312d7c44a51bcf10,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0086.jpg,TestSet/diabetic-foot-ulcer-pictures.jpg,e15e38e961e9559593c8727fe7a7321f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0087.jpg,TestSet/diabetic-foot-ulcer.jpg,a41b3b8bd0226944b7135f4651acf29c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0088.jpg,TestSet/diabetic-foot-ulcer_opt.jpg,651461f2e553cbe823b1fff491a7f365,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0089.jpg,TestSet/diabetic-ulcer-diseases-feet-CT3FE6.jpg,687b91e0180c041c767fb42dadb7cf72,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0090.jpg,TestSet/diabetic_foot_ulcer.jpg,8e932d302eaede7cd8ad41a65cd8b907,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0091.jpg,TestSet/diabetische.jpg,cb6c888e29a8be1dcd961347a91a3a66,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0092.jpg,TestSet/diabetoc-foot-ulcer.jpg,a915eaa3606a73b38aade6ce6495227d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0093.jpg,TestSet/display.jpg,519e1fd173b935f761c7533b2e4dd3d2,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0094.jpg,TestSet/download (1).jpg,0e9265512bc8644b18f65f16608182f7,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0095.jpg,TestSet/download.jpg,52c795141c108c98f1f4e63fc88c3647,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0096.jpg,TestSet/e8511b3d622ba7d21d0b7749ff2111b9.jpg,78d5938cc43dc6fcd29f6aaa01334f22,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0097.jpg,TestSet/fca6301733db7bae3970f6a2db215b30.jpg,c25cc7695afc6f14a01ef1e8e1449541,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0098.jpg,TestSet/feat_footulcer_cellul_1110_127752_127753.jpg,0f72f4a6c175b4b3e4276c723f6769b9,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0099.jpg,TestSet/feat_footulcer_necro_1110_127573.jpg,ecd43e011a4cd253862d855e7075949b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0100.jpg,TestSet/fig1.jpg,2d248dfe69b8b03dc3dfb99110b9c94f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0101.png,TestSet/foot-doctor-for-corn-callus-treatment.png,bd86776d0756a42227c033396030fdba,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0102.jpg,TestSet/foot-ulcer-217x300.jpg,a26c96213864e0487d5dce58f7431160,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0103.png,TestSet/foot-ulcer-pic (1).png,bc98a3a26af7f019b27ddf87d2f674c6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0104.png,TestSet/foot-ulcer-pic.png,dc3394f3e464068a80b490d035b0adf6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0105.jpg,TestSet/foot_ulcer_5.jpg,745b81e39f13dbd0f13e4de14b0991ff,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0106.jpg,TestSet/hallux-IPJ-ulcer-post1A.jpg,d664f0c279997ed203c822f4f823d755,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0107.jpg,TestSet/honey1.jpg,502722a9daec77e9ca83c4c371b77032,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0108.jpg,TestSet/how-to-heal-a-diabetic-foot-ulcer-700393-2.jpg,5cc6e9ac8e03ccea8cbc412081a6fa9a,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0109.jpeg,TestSet/image1.jpeg,6a8761577d4ee8c4754b12c0d70cb4f5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0110.jpeg,TestSet/image3.jpeg,b4fb45016db0ad4f97f983e32d1c022d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0111.jpeg,TestSet/image4.jpeg,f46f4d55edac4d37476bdefc0b6ef2e0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0112.jpg,TestSet/images (1).jpg,a5dcd187321b26aa8c5658c3fe2f2c7f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0113.jpg,TestSet/images (10).jpg,624e69f9f4db3b0a90aef472b8506da5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0114.jpg,TestSet/images (11).jpg,5c74fc0deb977459315436592ba0bd4b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0115.jpg,TestSet/images (12).jpg,659b01610d998f9772b1ed6b031653a5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0116.jpg,TestSet/images (13).jpg,3e98b8c3f68f3b39fe5c286c9481448f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0117.jpg,TestSet/images (14).jpg,a02c9eb1fab67cc896729c20195831cb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0118.jpg,TestSet/images (15).jpg,7fe7e6f896c8492fe46aaabdbea0b08b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0119.jpg,TestSet/images (16).jpg,9e289d7b218dbd56f1073ea7bc433eeb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0120.jpg,TestSet/images (17).jpg,d3a660251dfda9be4322235324b77ed3,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0121.jpg,TestSet/images (18).jpg,48a0177a3a597f96ea5ec6b0a4d7b467,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0122.jpg,TestSet/images (19).jpg,256b8a2fce7fabca44052be4c5d16a3f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0123.jpg,TestSet/images (2).jpg,3d2c92ccb78b9a3e94f05dc31cc6eaed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0124.jpg,TestSet/images (20).jpg,6b1cfaf4a09a6707fd61c230646429a8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0125.jpg,TestSet/images (21).jpg,5b74fafca0986cfdd34eae1f153ac354,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0126.jpg,TestSet/images (22).jpg,81c9b1102d20087ec4d3e28c448de325,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0127.jpg,TestSet/images (23).jpg,a3ad5a24067eae0290fd20271759cd3d,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0128.jpg,TestSet/images (24).jpg,ebbfa20f99da24e7b05f2e5e1d6cc0c5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0129.jpg,TestSet/images (25).jpg,fb100242b5bbdb4084d727c4bb2e8c59,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0130.jpg,TestSet/images (26).jpg,abd266e2aa4ed5c813c32262c9472e34,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0131.jpg,TestSet/images (27).jpg,87f39d94861c543339d65362a57026e6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0132.jpg,TestSet/images (28).jpg,9e0d7c482e04685698ec9aeaa5439717,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0133.jpg,TestSet/images (29).jpg,6c1c51ca79b7c49bba46ffe1cf6743b8,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0134.jpg,TestSet/images (3).jpg,bf1796941b5e845bd101f61403fd0ebb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0135.jpg,TestSet/images (30).jpg,38fcced7532babad47fce49d92f4df7c,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0136.jpg,TestSet/images (31).jpg,b902f7b7589e9eff8b3cf81cfac51a35,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0137.jpg,TestSet/images (32).jpg,84e3a6997582d8257018f4521ddad2c5,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0138.jpg,TestSet/images (33).jpg,3353e6f601074d2e380db93c26e6ba4b,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0139.jpg,TestSet/images (34).jpg,5910ba2cec012091d0d8f2a13ce6abed,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0140.jpg,TestSet/images (35).jpg,d884f56cfc834ea9db2979826a0d1b19,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0141.jpg,TestSet/images (4).jpg,fab072ad40e23516b2c8c6d8eefdda65,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0142.jpg,TestSet/images (5).jpg,8d080e5522e3f79e3bafe7e7d7388022,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0143.jpg,TestSet/images (6).jpg,b5b4164b16cee190d10a40a359359215,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0144.jpg,TestSet/images (7).jpg,38386dba5fbe5dfe6c52457083dd58cb,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0145.jpg,TestSet/images (8).jpg,4a65519f53eec5cd063573fa9417d8ea,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0146.jpg,TestSet/images (9).jpg,8804f3966bc14f38779f43c76d27328f,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0147.jpg,TestSet/images.jpg,7c8d29cb360bcc92eb724b57a2e5cfaa,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0148.jpg,TestSet/lesioni-piede-diabetico_01.jpg,2d04539035b885be8ea1471f7998d1fc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0149.jpg,TestSet/m5_05.jpg,75aac0de072fe398eafda9deb4605979,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0150.jpg,TestSet/maxresdefault.jpg,1f080cd9b8ef13db9d602697fa661f13,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0151.jpg,TestSet/pre-ulceration (1).jpg,bfce6257a99204ca310f1671164f7bf0,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0152.jpg,TestSet/pt08cover4_0.jpg,37a04e6548426148e5bed5eae4859ae6,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0153.png,TestSet/pt1114diabetes_1.png,0de3fafccbd8f25369fe398dde7454fc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0154.jpg,TestSet/soft-corn-between-toes.jpg,a2306e2a255182e32b618643ab98cc50,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0155.jpg,TestSet/tungiasis-3.jpg,2cbdeee4efcf02812ff469bf23da06dc,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0156.jpg,TestSet/ulcers (1).jpg,8bece64e182c332f6c05d2ae78c175ac,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0157.jpg,TestSet/ulcers_before.jpg,20295bfd419a00ebf961793be2939fbe,ulcer_whole_foot_unverified,demo_only,
+whole_foot_ulcer/testset/testset_0158.jpg,TestSet/wc_121102_diabetic_foot_ulcer_wound_200x151.jpg,df104740b74bb48238387731ed878388,ulcer_whole_foot_unverified,demo_only,
