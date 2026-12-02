@@ -1,0 +1,90 @@
+{
+  "best_val_auc": 1.0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3171330587359851,
+      "val_auc": 0.9996087636932708
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.13158539527344082,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04736145346879003,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.027346282633756828,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03177316278547705,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.017774013014797696,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.013679233632556242,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.006610333830405601,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.013956710121376004,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.006132948230989352,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.004013284323699698,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.002890703177829842,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0035806156531347703,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.011485517088217448,
+      "val_auc": 1.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0033515310989280338,
+      "val_auc": 1.0
+    }
+  ],
+  "args": {
+    "data": "data/dfu",
+    "epochs": 15,
+    "size": 224,
+    "bs": 32,
+    "lr": 0.0001,
+    "target_sens": 0.9,
+    "out": "models/foot_cls.pt",
+    "seed": 0
+  }
+}
