@@ -9,9 +9,10 @@ import uuid
 from datetime import datetime, timedelta, timezone
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from . import foot_change, glucose
+from . import foot_change, glucose, model
 
 DB_PATH = os.environ.get("DB_PATH", "data/app.db")
 UPLOAD_DIR = os.environ.get("UPLOAD_DIR", "data/uploads")
@@ -39,6 +40,20 @@ class GlucoseIn(BaseModel):
     unit: str = "mg/dL"
     meal_tag: str = "other"
     ts: datetime | None = None
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return FileResponse(os.path.join(os.path.dirname(__file__), "static", "index.html"))
+
+
+@app.get("/glucose/{patient_id}")
+def glucose_list(patient_id: str, days: int = 14):
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
+    with conn() as c:
+        return [dict(r) for r in c.execute(
+            "SELECT ts,mgdl,meal_tag FROM glucose WHERE patient_id=? AND ts>=? ORDER BY ts",
+            (patient_id, since))]
 
 
 @app.post("/glucose")
@@ -88,6 +103,11 @@ async def add_photo(patient_id: str, side: str, file: UploadFile = File(...)):
         else:
             result = foot_change.compare(foot_change.load(prev["path"]), cur)
         if result["status"] != "retake_photo":
+            ml = model.assess(prev["path"] if prev else None, path)
+            if ml:                       # ML score is added evidence; either signal triggers review
+                result["model"] = ml
+                if ml["flag_review"] and result["status"] in {"baseline_saved", "no_notable_change"}:
+                    result["status"] = "appearance_flagged_review_with_clinician"
             c.execute("INSERT INTO photos(patient_id,ts,side,path,result) VALUES(?,?,?,?,?)",
                       (patient_id, datetime.now(timezone.utc).isoformat(), side, path,
                        json.dumps(result)))
