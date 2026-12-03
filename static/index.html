@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FootSense</title>
+<style>
+:root{--bg:#eef3f1;--card:#fff;--ink:#12302d;--mute:#5d7471;--line:#d9e4e1;--pine:#0d4a45;--leaf:#13836a;--mint:#dff1ea;
+--amber:#a15c07;--amber-bg:#fdf0d5;--blue:#1d5f99;--blue-bg:#e3effa;--red:#b3401e;--red-bg:#fbe4dc;--r:18px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px 110px}
+header{background:var(--pine);color:#fff;margin:0 -16px;padding:22px 20px 56px;border-radius:0 0 28px 28px}
+header h1{margin:0;font-size:26px;letter-spacing:-.02em;font-weight:700}
+header p{margin:4px 0 0;color:#b9d8d1;font-size:14px}
+.who{display:flex;gap:8px;align-items:center;margin-top:14px;font-size:14px;color:#b9d8d1}
+.who input{background:#ffffff1f;border:1px solid #ffffff44;border-radius:10px;color:#fff;padding:6px 10px;width:120px;font:inherit}
+main{margin-top:-36px}
+.card{background:var(--card);border-radius:var(--r);padding:18px;margin-bottom:14px;box-shadow:0 6px 24px #0d4a4514}
+h2{font-size:18px;margin:0 0 12px;letter-spacing:-.01em}
+.hero{display:flex;align-items:baseline;gap:10px}
+.big{font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.unit{color:var(--mute)}
+.pill{display:inline-block;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:600}
+.ok{background:var(--mint);color:var(--pine)}.warn{background:var(--amber-bg);color:var(--amber)}
+.info{background:var(--blue-bg);color:var(--blue)}.bad{background:var(--red-bg);color:var(--red)}
+label{display:block;font-size:14px;color:var(--mute);margin:12px 0 6px}
+.row{display:flex;gap:10px}
+input[type=number],select{width:100%;font:inherit;font-size:20px;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:#fff}
+.btn{width:100%;margin-top:16px;border:0;border-radius:14px;padding:15px;font:inherit;font-weight:700;font-size:17px;background:var(--leaf);color:#fff;cursor:pointer}
+.btn.alt{background:var(--mint);color:var(--pine)}
+.btn:disabled{opacity:.5}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.stats div{background:var(--bg);border-radius:12px;padding:10px;text-align:center}
+.stats b{display:block;font-size:22px}.stats span{font-size:12px;color:var(--mute)}
+svg{width:100%;height:auto;display:block}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.list small{color:var(--mute)}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.drop{display:block;border:2px dashed #9dc3b8;border-radius:16px;text-align:center;padding:22px 10px;color:var(--pine);font-weight:600;cursor:pointer;margin-top:14px;overflow:hidden}
+.drop img{max-width:100%;max-height:260px;border-radius:10px;display:block;margin:0 auto 8px}
+.result{border-radius:14px;padding:14px;margin-top:14px}
+.result h3{margin:0 0 4px;font-size:18px}.result p{margin:0;font-size:15px}
+.fine{font-size:12.5px;color:var(--mute);margin-top:8px}
+.msg{font-size:14px;margin-top:10px;color:var(--red)}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fffffff0;backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+nav div{display:flex;width:100%;max-width:520px}
+nav button{flex:1;border:0;background:none;padding:10px 4px 12px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}
+nav button span{display:block;font-size:22px}
+nav button[aria-selected=true]{color:var(--pine);font-weight:700}
+.tab{display:none}.tab.on{display:block}
+@media print{header,nav,.noprint{display:none}main{margin:0}.card{box-shadow:none;border:1px solid var(--line)}}
+@media(prefers-reduced-motion:no-preference){.result{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style></head><body>
+<div class="wrap">
+<header><h1>FootSense</h1><p>Daily glucose and foot check</p>
+<div class="who"><label for="pid" style="margin:0;color:inherit">Patient ID</label><input id="pid" value="demo" autocomplete="off"></div></header>
+<main>
+<section id="t-glu" class="tab on">
+ <div class="card"><div id="last"><p class="unit">No readings yet. Add your first one below.</p></div></div>
+ <div class="card"><h2>Add a reading</h2>
+  <div class="row"><div style="flex:2"><label for="val">Glucose</label><input id="val" type="number" step="0.01" inputmode="decimal" placeholder="e.g. 1.20"></div>
+  <div style="flex:1.2"><label for="unit">Unit</label><select id="unit"><option>g/L</option><option>mg/dL</option><option>mmol/L</option></select></div></div>
+  <label>When</label>
+  <div class="chips" id="tags"></div>
+  <button class="btn" id="save">Save reading</button><div class="msg" id="gmsg" role="alert"></div>
+ </div>
+ <div class="card"><h2>Last 14 days</h2><div id="chart"></div><div class="stats" id="stats"></div>
+ <p class="fine" id="rangenote"></p></div>
+</section>
+<section id="t-foot" class="tab">
+ <div class="card"><h2>Today's foot check</h2>
+  <p class="unit" style="margin:0 0 10px">Same angle and good light each day, so photos can be compared.</p>
+  <div class="sides" id="sides"></div>
+  <label class="drop" id="drop"><span id="droptxt">Tap to take or choose a photo</span>
+   <input id="file" type="file" accept="image/*" capture="environment" hidden></label>
+  <button class="btn" id="send" disabled>Check this photo</button><div class="msg" id="fmsg" role="alert"></div>
+  <div id="res"></div></div>
+</section>
+<section id="t-rep" class="tab">
+ <div class="card"><h2>Summary for your doctor</h2><div id="repglu"></div></div>
+ <div class="card"><h2>Foot checks</h2><ul class="list" id="repfoot"></ul></div>
+ <button class="btn alt noprint" onclick="print()">Print or save as PDF</button>
+ <p class="fine">Decision support only. This app does not diagnose and never changes treatment. A photo with nothing flagged is not a reassurance. When in doubt, ask your doctor.</p>
+</section>
+</main></div>
+<nav><div role="tablist">
+<button role="tab" aria-selected="true" data-t="glu"><span>🩸</span>Glucose</button>
+<button role="tab" aria-selected="false" data-t="foot"><span>🦶</span>Feet</button>
+<button role="tab" aria-selected="false" data-t="rep"><span>📋</span>Report</button></div></nav>
+<script>
+const $=s=>document.querySelector(s),pid=()=>encodeURIComponent($('#pid').value.trim()||'demo');
+const TAGS={fasting:'Fasting',before_meal:'Before a meal',after_meal:'After a meal',bedtime:'Bedtime',other:'Other'};
+const SIDES={left_sole:'Left sole',right_sole:'Right sole',left_top:'Left top',right_top:'Right top'};
+let tag='fasting',side='left_sole',file=null;
+$('#pid').value=localStorage.pid||'demo';$('#pid').onchange=()=>{localStorage.pid=$('#pid').value;refresh()};
+function chips(el,obj,get,set){el.innerHTML='';for(const k in obj){const b=document.createElement('button');b.className='chip';b.textContent=obj[k];
+ b.setAttribute('aria-pressed',get()===k);b.onclick=()=>{set(k);chips(el,obj,get,set)};el.appendChild(b)}}
+chips($('#tags'),TAGS,()=>tag,k=>tag=k);chips($('#sides'),SIDES,()=>side,k=>side=k);
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id==='t-'+b.dataset.t));
+ if(b.dataset.t==='rep')report()});
+const api=async(u,o)=>{const r=await fetch(u,o);const j=await r.json();if(!r.ok)throw new Error(typeof j.detail==='string'?j.detail:'Something went wrong. Check the values and try again.');return j};
+const G=v=>(v/100).toFixed(2),inR=(v,r)=>v>=r[0]&&v<=r[1];
+function chart(rows,r){
+ if(!rows.length){$('#chart').innerHTML='<p class="unit">Your chart appears after the first reading.</p>';return}
+ const W=480,H=210,L=34,B=18,T=8,lo=40,hi=Math.max(300,...rows.map(x=>x.mgdl)),
+ X=i=>L+(rows.length<2?(W-L)/2:i*(W-L-8)/(rows.length-1)),Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Glucose readings over 14 days"><rect x="${L}" y="${Y(r[1])}" width="${W-L}" height="${Y(r[0])-Y(r[1])}" fill="#dff1ea"/>
+ <text x="${L+4}" y="${Y(r[1])+13}" font-size="11" fill="#0d4a45">target ${G(r[0])}–${G(r[1])} g/L</text>`;
+ for(const v of [50,100,150,200,250,300]) if(v<hi)s+=`<text x="0" y="${Y(v)+4}" font-size="10" fill="#5d7471">${G(v)}</text>`;
+ s+=`<polyline fill="none" stroke="#12302d" stroke-width="2" points="${rows.map((x,i)=>X(i)+','+Y(x.mgdl)).join(' ')}"/>`;
+ rows.forEach((x,i)=>s+=`<circle cx="${X(i)}" cy="${Y(x.mgdl)}" r="5" fill="${inR(x.mgdl,r)?'#13836a':'#b3401e'}" stroke="#fff" stroke-width="2"><title>${G(x.mgdl)} g/L</title></circle>`);
+ $('#chart').innerHTML=s+'</svg><p class="fine">Green dots are inside the target, red dots outside. Values shown in g/L.</p>'}
+async function refresh(){
+ try{const [rows,s]=await Promise.all([api(`/glucose/${pid()}`),api(`/glucose/${pid()}/summary`)]);
+ const r=s.range_used_mgdl||[70,180];chart(rows,r);
+ if(!rows.length){$('#last').innerHTML='<p class="unit">No readings yet. Add your first one below.</p>';$('#stats').innerHTML='';return}
+ const l=rows[rows.length-1],ok=inR(l.mgdl,r);
+ $('#last').innerHTML=`<div class="hero"><span class="big">${G(l.mgdl)}</span><span class="unit">g/L</span></div>
+ <p style="margin:8px 0 0"><span class="pill ${ok?'ok':'warn'}">${ok?'Inside your target range':'Outside your target range'}</span>
+ <span class="unit"> ${TAGS[l.meal_tag]||''}</span></p>${ok?'':'<p class="fine">Check the value and note it for your doctor. This app cannot advise on treatment.</p>'}`;
+ $('#stats').innerHTML=`<div><b>${G(s.mean_mgdl)}</b><span>average g/L</span></div><div><b>${s.pct_in_range}%</b><span>in target</span></div><div><b>${s.count}</b><span>readings</span></div>`;
+ $('#rangenote').textContent='Target range is a default (0.70–1.80 g/L) until your doctor sets yours.'}catch(e){}}
+$('#save').onclick=async()=>{$('#gmsg').textContent='';const v=parseFloat($('#val').value);
+ if(!v){$('#gmsg').textContent='Enter your glucose value first.';return}
+ try{await api('/glucose',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({patient_id:$('#pid').value.trim()||'demo',value:v,unit:$('#unit').value,meal_tag:tag})});
+ $('#val').value='';refresh()}catch(e){$('#gmsg').textContent=e.message}};
+$('#file').onchange=e=>{file=e.target.files[0];if(!file)return;$('#drop').innerHTML=`<img alt="Selected photo" src="${URL.createObjectURL(file)}"><span>Tap to change photo</span><input id="file" type="file" accept="image/*" capture="environment" hidden>`;
+ $('#drop').querySelector('input').onchange=$('#file').onchange;$('#send').disabled=false;$('#res').innerHTML=''};
+const FRIENDLY={image_blurry:'the photo is blurry',too_dark:'it is too dark',overexposed:'it is too bright'};
+function verdict(r){
+ const q=(r.quality&&r.quality.issues||[]).map(i=>FRIENDLY[i]||i).join(', ');
+ if(r.status==='retake_photo')return['info','Please retake the photo',`Not usable: ${q||'low quality'}. Use daylight and hold the phone steady.`];
+ if(r.status==='baseline_saved')return['ok','First photo saved','Tomorrow’s photo of this side will be compared with this one.'];
+ if(r.status==='no_notable_change')return['ok','No notable change','Nothing flagged compared with your last photo. Keep checking every day, and look between your toes too.'];
+ return['warn','Something looks different','Show your foot to your doctor or podiatrist soon. This is not a diagnosis.']}
+$('#send').onclick=async()=>{$('#fmsg').textContent='';$('#send').disabled=true;$('#send').textContent='Checking…';
+ try{const fd=new FormData();fd.append('file',file);const r=await api(`/foot/${pid()}/${side}`,{method:'POST',body:fd});
+ const[c,t,p]=verdict(r);const m=r.model?`<p class="fine">Appearance score ${r.model.p_lesion_like} (flag at ${r.model.threshold}).</p>`:'';
+ $('#res').innerHTML=`<div class="result ${c}"><h3>${t}</h3><p>${p}</p>${m}</div>`}
+ catch(e){$('#fmsg').textContent=e.message}
+ $('#send').textContent='Check this photo';$('#send').disabled=false};
+async function report(){try{const r=await api(`/report/${pid()}`);const g=r.glucose;
+ $('#repglu').innerHTML=g.count?`<div class="stats"><div><b>${G(g.mean_mgdl)}</b><span>average g/L</span></div><div><b>${g.pct_in_range}%</b><span>in target</span></div><div><b>${g.pct_above}%</b><span>above</span></div></div>
+ <ul class="list">${Object.entries(g.mean_by_meal_tag).map(([k,v])=>`<li>${TAGS[k]||k}<b>${G(v)} g/L</b></li>`).join('')}</ul>`:'<p class="unit">No glucose readings yet.</p>';
+ $('#repfoot').innerHTML=r.foot_checks.length?r.foot_checks.map(f=>{const[c,t]=verdict(f.result);
+ return`<li><span>${SIDES[f.side]||f.side}<br><small>${new Date(f.ts).toLocaleString()}</small></span><span class="pill ${c}">${t}</span></li>`}).join(''):'<li class="unit">No foot checks yet.</li>'}catch(e){}}
+refresh();
+</script></body></html>
