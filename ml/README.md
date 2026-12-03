@@ -6,18 +6,16 @@ review**. It is not a diagnostic tool.
 ## 1. Get data (you must do this; it cannot be bundled)
 Use a public diabetic foot ulcer dataset, e.g. the DFUC challenge data or a Kaggle
 healthy-vs-ulcer foot/skin patch dataset. **Verify its license and access terms first** and
-cite it in `docs/model_card.md`. Arrange it as:
-```
-raw/healthy/*.jpg
-raw/ulcer/*.jpg
-```
+cite it in `docs/model_card.md`. For the DFU download (folders `Patches/Normal(Healthy skin)` and `Patches/Abnormal(Ulcer)`),
+`ml/prepare_dfu.py` does everything: duplicate removal, near-duplicate grouping, split, and a
+`manifest.csv`. For another dataset arranged as `raw/healthy`, `raw/ulcer`, use `ml/split_dataset.py`.
 If the dataset only has bounding-box labels (detection), crop ulcer regions as `ulcer` and
 ulcer-free skin as `healthy`, and say so in the model card.
 
 ## 2. Run (Colab GPU recommended)
 ```bash
 pip install -r requirements-ml.txt
-python -m ml.split_dataset --src raw --dst data/dfu       # split by patient if IDs are available
+python -m ml.prepare_dfu --src path/to/DFU --dst data    # dedupe + group-aware split -> data/dfu/
 python -m ml.train --data data/dfu --epochs 15            # -> models/foot_cls.pt
 python -m ml.evaluate --data data/dfu                     # -> models/metrics_test.json
 ```

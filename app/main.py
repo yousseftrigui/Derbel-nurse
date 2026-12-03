@@ -12,7 +12,7 @@ from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from . import foot_change, glucose, model
+from . import diet, foot_change, glucose, model, nurse
 
 DB_PATH = os.environ.get("DB_PATH", "data/app.db")
 UPLOAD_DIR = os.environ.get("UPLOAD_DIR", "data/uploads")
@@ -30,6 +30,11 @@ def conn():
       id INTEGER PRIMARY KEY, patient_id TEXT, ts TEXT, mgdl REAL, meal_tag TEXT);
     CREATE TABLE IF NOT EXISTS photos(
       id INTEGER PRIMARY KEY, patient_id TEXT, ts TEXT, side TEXT, path TEXT, result TEXT);
+    CREATE TABLE IF NOT EXISTS meals(
+      id INTEGER PRIMARY KEY, patient_id TEXT, ts TEXT, meal_type TEXT, description TEXT);
+    CREATE TABLE IF NOT EXISTS activities(
+      id INTEGER PRIMARY KEY, patient_id TEXT, ts TEXT, kind TEXT, minutes INTEGER, intensity TEXT);
+    CREATE TABLE IF NOT EXISTS plans(patient_id TEXT PRIMARY KEY, text TEXT, updated TEXT);
     """)
     return c
 
@@ -131,3 +136,93 @@ def report(patient_id: str, days: int = 14):
         "foot_checks": photos,
         "disclaimer": foot_change.DISCLAIMER,
     }
+
+
+# ---------- meals, activity, doctor plan, daily suggestions, Derbel Nurse ----------
+MEAL_TYPES = {"breakfast", "lunch", "dinner", "snack", "other"}
+INTENSITIES = {"light", "moderate", "vigorous"}
+
+
+class MealIn(BaseModel):
+    patient_id: str
+    description: str
+    meal_type: str = "other"
+    ts: datetime | None = None
+
+
+class ActivityIn(BaseModel):
+    patient_id: str
+    kind: str
+    minutes: int
+    intensity: str = "moderate"
+    ts: datetime | None = None
+
+
+class PlanIn(BaseModel):
+    text: str
+
+
+class ChatIn(BaseModel):
+    patient_id: str
+    message: str
+    history: list[dict] = []
+
+
+@app.post("/meals")
+def add_meal(m: MealIn):
+    if not m.description.strip() or m.meal_type not in MEAL_TYPES:
+        raise HTTPException(422, f"description required; meal_type must be one of {sorted(MEAL_TYPES)}")
+    ts = (m.ts or datetime.now(timezone.utc)).isoformat()
+    with conn() as c:
+        c.execute("INSERT INTO meals(patient_id,ts,meal_type,description) VALUES(?,?,?,?)",
+                  (m.patient_id, ts, m.meal_type, m.description.strip()[:200]))
+    return {"ok": True}
+
+
+@app.post("/activities")
+def add_activity(a: ActivityIn):
+    if not a.kind.strip() or not 1 <= a.minutes <= 600 or a.intensity not in INTENSITIES:
+        raise HTTPException(422, "kind required; minutes 1-600; intensity light, moderate or vigorous")
+    ts = (a.ts or datetime.now(timezone.utc)).isoformat()
+    with conn() as c:
+        c.execute("INSERT INTO activities(patient_id,ts,kind,minutes,intensity) VALUES(?,?,?,?,?)",
+                  (a.patient_id, ts, a.kind.strip()[:80], a.minutes, a.intensity))
+    return {"ok": True}
+
+
+@app.put("/plan/{patient_id}")
+def set_plan(patient_id: str, p: PlanIn):
+    with conn() as c:
+        c.execute("INSERT INTO plans(patient_id,text,updated) VALUES(?,?,?) ON CONFLICT(patient_id) "
+                  "DO UPDATE SET text=excluded.text, updated=excluded.updated",
+                  (patient_id, p.text.strip()[:1000], datetime.now(timezone.utc).isoformat()))
+    return {"ok": True}
+
+
+def day_data(patient_id: str) -> dict:
+    today = datetime.now(diet.TZ).date()
+    with conn() as c:
+        q = lambda sql: [dict(r) for r in c.execute(sql, (patient_id,))]
+        g = q("SELECT ts,mgdl,meal_tag FROM glucose WHERE patient_id=? ORDER BY ts DESC LIMIT 200")
+        m = q("SELECT ts,meal_type,description FROM meals WHERE patient_id=? ORDER BY ts DESC LIMIT 100")
+        a = q("SELECT ts,kind,minutes,intensity FROM activities WHERE patient_id=? ORDER BY ts DESC LIMIT 100")
+        foot = c.execute("SELECT result FROM photos WHERE patient_id=? ORDER BY id DESC LIMIT 1", (patient_id,)).fetchone()
+        plan = c.execute("SELECT text FROM plans WHERE patient_id=?", (patient_id,)).fetchone()
+    keep = lambda rows: [r for r in rows if diet.parse_ts(r["ts"]).astimezone(diet.TZ).date() == today][::-1]
+    return {"date": today.isoformat(), "glucose": keep(g), "meals": keep(m), "activities": keep(a),
+            "foot_status": json.loads(foot["result"])["status"] if foot else None,
+            "plan": plan["text"] if plan else ""}
+
+
+@app.get("/suggestions/{patient_id}")
+def suggestions(patient_id: str):
+    day = day_data(patient_id)
+    return {"day": day, "suggestions": diet.suggest(day),
+            "disclaimer": "General suggestions only. They never replace your doctor's plan and never change treatment."}
+
+
+@app.post("/nurse/chat")
+def nurse_chat(c: ChatIn):
+    if not c.message.strip():
+        raise HTTPException(422, "message required")
+    return nurse.chat(c.message, c.history, day_data(c.patient_id), glucose_summary(c.patient_id))

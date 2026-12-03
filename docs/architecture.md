@@ -7,6 +7,8 @@ flowchart LR
   API --> V[Validation / units]
   API --> Q[Photo quality check]
   Q --> C[Change detection vs previous photo]
+  Q --> M[ML scorer, optional]
+  M --> DB
   V --> DB[(SQLite)]
   C --> DB
   DB --> R[Report endpoint]
